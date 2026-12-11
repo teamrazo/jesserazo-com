@@ -1,0 +1,86 @@
+{
+  "slug": "local-marketing-hacks-targeting-the-right-message-audience-and-timing",
+  "title": "The Right Message, to the Right Audience, at the Right Time",
+  "description": "Why online ads fail and how to fix it: match a strong message to the right audience using interests, demographics and buying stage, and time it to the customer lifecycle.",
+  "category": "Local Marketing and SEO",
+  "published": "2021-06-19",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "l4dQPAs47ic" },
+  "durationMinutes": 20,
+  "intro": [
+    "Why do so many businesses fail at advertising online? Usually one of three things is off: the message, the audience or the timing.",
+    "In this local marketing hack I show how to put all three together. We have covered how to write a strong message with the HERO framework. This training focuses on getting that message in front of the right people at the right moment."
+  ],
+  "takeaways": [
+    "Advertising works when message, audience and timing line up.",
+    "Use the HERO framework for the message: hook, empathy, response, over-deliver.",
+    "Target by interests, affinities, demographics, searches and buying patterns.",
+    "Think about where people are in the buying lifecycle.",
+    "Reach people before and after you in the chain of providers they use."
+  ],
+  "sections": [
+    {
+      "id": "three-parts",
+      "heading": "Message, audience, timing",
+      "paragraphs": [
+        "A great message shown to the wrong people does nothing. The right people seeing a weak message do nothing. And even the right message to the right people can miss if it shows up at the wrong time.",
+        "Plan all three together."
+      ]
+    },
+    {
+      "id": "audience",
+      "heading": "Find the right audience",
+      "paragraphs": [
+        "Ask where your prospective customers spend time, what they are interested in and what they buy. Ad platforms let you target by demographics, interests and affinities, recent searches, websites they visit and the influencers they follow.",
+        "Combine a few of these to describe your ideal customer in the platform's terms."
+      ],
+      "prompt": {
+        "label": "Audience builder",
+        "text": "Using my Company OS ideal customer, build 3 ad audiences for Google and Meta. For each, list demographics, interests or affinities, search terms, websites or influencers they likely follow, and the location radius. Explain which audience is closest to buying."
+      }
+    },
+    {
+      "id": "timing",
+      "heading": "Time it to the buying lifecycle",
+      "paragraphs": [
+        "People move through a buying lifecycle. Some are just noticing a problem. Some are comparing providers. Some are ready to buy today. Each stage needs a different message.",
+        "Think about the providers people use before and after you. A homeowner buys a house, then needs inspections, repairs and remodels. Reaching people at the step right before they need you is often the best timing of all."
+      ],
+      "prompt": {
+        "label": "Lifecycle timing map",
+        "text": "Using my Company OS, map my customer's buying lifecycle: what happens before they need us, the moment they need us, and what they need after. List the other providers they use at each step, the signals that show they are close to needing us, and one ad message for each stage."
+      }
+    },
+    {
+      "id": "put-together",
+      "heading": "Put it together",
+      "paragraphs": [
+        "Write a HERO message for each audience and each stage. Start with the audience closest to buying, then add earlier stages as budget allows.",
+        "Review results weekly and adjust whichever part is weakest: message, audience or timing."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Check your current ads: who they target, what stage they speak to, and whether the message fits both.",
+    "optimize": "Build audiences by buying stage and write one HERO message for each.",
+    "measure": "Track cost per lead and conversion rate by audience and stage.",
+    "refill": "Spend less on ads that miss and more on the moments that matter."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "Why do online ads fail?",
+      "a": "Usually the message, audience or timing is off. All three need to line up for an ad to work."
+    },
+    {
+      "q": "What are affinity audiences?",
+      "a": "Groups ad platforms build from people's long-term interests and habits, which you can use to reach your ideal customer."
+    },
+    {
+      "q": "How do I get the timing right?",
+      "a": "Map your customer's buying lifecycle and the providers they use before you, then reach them just before they need you."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/local-marketing-hacks-targeting-the-right-message-audience-and-timing/",
+  "fromTranscript": true
+}

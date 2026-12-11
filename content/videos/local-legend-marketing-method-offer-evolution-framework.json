@@ -1,0 +1,91 @@
+{
+  "slug": "local-legend-marketing-method-offer-evolution-framework",
+  "title": "The Offer Evolution Framework: Core Offers and Supporting Offers",
+  "description": "Stop competing on price. Build your core offer around your process, then add supporting offers like gated content, entry offers and bonuses across the customer lifecycle.",
+  "category": "Offers and Sales",
+  "published": "2021-06-09",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "LRGxrjkdX08" },
+  "durationMinutes": 25,
+  "intro": [
+    "If you sell the same products and services as everyone else, the only way to compete is price. It rarely pays to be the low-cost leader.",
+    "In this Friday wrap-up I cover the Offer Evolution Framework: how to build your core offer around your process, and the supporting offers that bring people in and move them through the customer lifecycle."
+  ],
+  "takeaways": [
+    "Differentiate by your process, not your price.",
+    "Make a clear promise about the result, then spend your marketing proving it.",
+    "Your core offer is your main process for solving the customer's problem.",
+    "Supporting offers include gated content, entry offers and bonuses.",
+    "Map each offer to a stage of the customer lifecycle."
+  ],
+  "sections": [
+    {
+      "id": "process",
+      "heading": "Sell your process, not just a product",
+      "paragraphs": [
+        "Describe how you solve people's problems as a simple, named process. That sets you apart and moves you from commodity to premium provider.",
+        "Then make a clear promise about the result your process delivers, and spend your marketing showing proof of it over and over: reviews, case studies and before and afters."
+      ]
+    },
+    {
+      "id": "core",
+      "heading": "Build your core offer",
+      "paragraphs": [
+        "Your core offer is the main way you deliver results. For a remodeler, it might be a full bathroom remodel delivered through a clear step-by-step process.",
+        "Define what is included, the steps, the timeline and the outcome, in language your ideal customer uses."
+      ],
+      "prompt": {
+        "label": "Core offer builder",
+        "text": "Using my Company OS, define my core offer: the name of our process, the 4 to 6 steps, what is included, the typical timeline, the result the customer gets, and how we reduce their risk. Write a one-paragraph description for my website."
+      }
+    },
+    {
+      "id": "supporting",
+      "heading": "Add supporting offers",
+      "paragraphs": [
+        "Supporting offers bring people in and make it easier to say yes to the core offer."
+      ],
+      "bullets": [
+        "Gated content: a guide, checklist or worksheet in exchange for contact details.",
+        "Entry offers: a small, low-risk first purchase, like an assessment or consultation.",
+        "Bonuses: added value that makes the core offer more attractive.",
+        "Follow-on offers: maintenance, upgrades or memberships after the core work."
+      ],
+      "prompt": {
+        "label": "Supporting offer ideas",
+        "text": "Using my Company OS core offer, suggest one of each supporting offer: a gated content piece, an entry offer, 3 bonuses and a follow-on offer. For each, explain which customer lifecycle stage it serves and how it leads to the next step."
+      }
+    },
+    {
+      "id": "lifecycle",
+      "heading": "Map offers to the lifecycle",
+      "paragraphs": [
+        "Each offer fits a stage: gated content for lead generation, entry offers for acquisition, the core offer for fulfillment, and follow-on offers for retention and ascension.",
+        "When every stage has an offer, customers always have a clear next step with you."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "List every offer you have today and which lifecycle stage each one serves.",
+    "optimize": "Name your process, define your core offer and fill the empty lifecycle stages with supporting offers.",
+    "measure": "Track how many people move from each offer to the next.",
+    "refill": "Spend less time negotiating price and more time delivering results."
+  },
+  "inlineOffer": "coach",
+  "faq": [
+    {
+      "q": "What is a core offer?",
+      "a": "Your main product or service, packaged as a clear process that delivers a specific result."
+    },
+    {
+      "q": "What are supporting offers?",
+      "a": "Smaller offers like gated content, entry offers, bonuses and follow-on services that bring people in and move them toward and beyond the core offer."
+    },
+    {
+      "q": "How do I avoid competing on price?",
+      "a": "Package your work as a unique process, make a clear promise about the result, and keep showing proof."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/local-legend-marketing-method-offer-evolution-framework/",
+  "fromTranscript": true
+}
