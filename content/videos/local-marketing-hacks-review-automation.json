@@ -1,0 +1,92 @@
+{
+  "slug": "local-marketing-hacks-review-automation",
+  "title": "Customer Review Automation That Still Feels Personal",
+  "description": "Automate review requests while keeping every message human and personal, plus why every service business has an online revenue play.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2021-06-07",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "vZmGwR4zQqc" },
+  "durationMinutes": 30,
+  "intro": [
+    "Small business owners, trade professionals and nonprofit leaders all have one thing in common: they wear many hats. Asking every customer for a review is one more thing to remember, so it often gets missed.",
+    "In this Friday session I walk through review automation using a client project, and how to automate without sounding automated. Our goal is to bring enterprise-level automation to small businesses so they can lead in their communities."
+  ],
+  "takeaways": [
+    "Automation means you never have to remember to ask.",
+    "Humanize and personalize every automated message.",
+    "Trigger review requests from a real event, like a completed job or delivered order.",
+    "Stop the sequence as soon as someone responds.",
+    "Most service businesses also have an ecommerce or membership opportunity."
+  ],
+  "sections": [
+    {
+      "id": "why-automate",
+      "heading": "Why automate reviews",
+      "paragraphs": [
+        "The benefit of automation is simple: you do not have to remember to do things manually. Every customer gets asked, at the right time, every time.",
+        "That consistency is what turns reviews from an occasional bonus into a steady stream that builds trust and helps you rank locally."
+      ]
+    },
+    {
+      "id": "humanize",
+      "heading": "Automate, but keep it human",
+      "paragraphs": [
+        "Over-automated messages feel cold. Write each message the way you would say it in person. Use the customer's name and what you did for them, and send it from a real person.",
+        "Keep it short: thank them, ask for a review, give one link."
+      ],
+      "prompt": {
+        "label": "Personal review request",
+        "text": "Using my Company OS for voice, write an automated review request that sounds personal: from [owner or tech name], to [first name], mentioning [service] by name, under 60 words for text and under 120 words for email. Include one reminder message for 3 days later. No pressure and no incentives."
+      }
+    },
+    {
+      "id": "setup",
+      "heading": "Set up the flow",
+      "paragraphs": [
+        "In this example, the client sold a nutrition bar through an online store with a membership area for licensed healthcare professionals. The flow started when an order was delivered."
+      ],
+      "bullets": [
+        "Trigger: job completed or order delivered.",
+        "Wait a short time so the customer has experienced the result.",
+        "Send a personal text or email with one review link.",
+        "Send a gentle reminder if they have not responded.",
+        "Stop the sequence when they click, and thank them."
+      ]
+    },
+    {
+      "id": "revenue-streams",
+      "heading": "Think beyond the service",
+      "paragraphs": [
+        "Every service provider has an ecommerce or membership play: products customers use between visits, training that shares your expertise, or a membership for ongoing support.",
+        "These add revenue streams and new reasons for customers to engage, and every purchase is another chance to earn a review."
+      ],
+      "prompt": {
+        "label": "Online revenue ideas",
+        "text": "Using my Company OS, suggest 3 ecommerce and 2 membership ideas that fit my service business: what we would sell or offer, who it is for, how it supports our main service, and how we would deliver it. Rank them by ease of starting."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Count how many customers were asked for a review last month versus how many you served.",
+    "optimize": "Automate a personal review request triggered by each completed job or order.",
+    "measure": "Track ask rate, review rate and average rating monthly.",
+    "refill": "Take one more task off your plate and spend the time on customers."
+  },
+  "inlineOffer": "timeback-audit",
+  "faq": [
+    {
+      "q": "Will automated review requests feel impersonal?",
+      "a": "Not if you write them like a real person, use the customer's name and service, and send them from someone they know."
+    },
+    {
+      "q": "When should an automated review request go out?",
+      "a": "Shortly after the job is completed or the order is delivered, once the customer has experienced the result."
+    },
+    {
+      "q": "Can I offer a discount for reviews?",
+      "a": "Avoid it. Many platforms, including Google, do not allow incentives for reviews."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/local-marketing-hacks-review-automation/",
+  "fromTranscript": true
+}
