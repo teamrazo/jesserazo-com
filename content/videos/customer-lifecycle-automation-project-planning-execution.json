@@ -1,0 +1,86 @@
+{
+  "slug": "customer-lifecycle-automation-project-planning-execution",
+  "title": "Customer Lifecycle Automation Project Planning: How We Organize the Work",
+  "description": "How we organize projects in our project management software using the customer lifecycle framework: portfolios, projects, sub-tasks, reviews and approvals.",
+  "category": "AI Company OS",
+  "published": "2022-10-13",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "WkrPKyVnvQI" },
+  "durationMinutes": 10,
+  "intro": [
+    "It took us years to learn how to organize our work so we could execute well. In this training I show how we tie the customer lifecycle framework into our project management software, so sales, marketing and delivery all make sense in one place.",
+    "We used Asana at the time. The structure works in any tool with parent and child tasks, and it is the same idea behind the Operation and Execution layers of the Company OS today."
+  ],
+  "takeaways": [
+    "Use the customer lifecycle framework to organize projects, not just marketing.",
+    "One portfolio per client, with development, optimization and marketing projects inside it.",
+    "Every project starts with a task to build out the project itself.",
+    "Every project ends with a manager review and a final approval.",
+    "Each finished stage leads naturally into the next one in the lifecycle."
+  ],
+  "sections": [
+    {
+      "id": "structure",
+      "heading": "Portfolios, projects and tasks",
+      "paragraphs": [
+        "Each client is a portfolio. Inside the portfolio are projects, and we group them into three types: development, optimization and marketing.",
+        "Development holds design, pages, assets and recurring maintenance. Optimization holds search, performance and security work, which is large enough to be its own project. Marketing projects line up directly with the customer lifecycle."
+      ]
+    },
+    {
+      "id": "marketing-lifecycle",
+      "heading": "Marketing projects follow the lifecycle",
+      "paragraphs": [
+        "Inside marketing, each stage of the customer lifecycle becomes a category: lead generation, nurturing, acquisition, fulfillment, retention and ascension. Each category holds projects, and each project holds sub-tasks with dependencies.",
+        "For example, a lead generation campaign is a project under lead generation. Its sub-tasks cover creative, design, integration, development and deployment, each assigned to the right person."
+      ],
+      "prompt": {
+        "label": "Project template",
+        "text": "Using my Company OS, create a reusable project template for a [lead generation campaign]. List the sub-tasks in order, from building out the project through creative, design, integration, development, deployment, manager review and final approval. For each, give the owner role, a due-date offset from kickoff and what done looks like."
+      }
+    },
+    {
+      "id": "review",
+      "heading": "Build in review and approval",
+      "paragraphs": [
+        "The first task on every project is to build out the project. The second-to-last is a review by a project manager, who checks the integration and automation, reviews the copy and content, and looks at it from a conversion standpoint.",
+        "The last step is final approval by the project lead. Only then does it go to the client. Those two checkpoints are what keep quality steady as the team grows."
+      ]
+    },
+    {
+      "id": "next-stage",
+      "heading": "Move to the next stage",
+      "paragraphs": [
+        "When lead generation is complete, the natural next step is customer acquisition, then fulfillment, then retention. Organizing projects by lifecycle stage makes it obvious what comes next for every client.",
+        "It also makes it easy to see where a client is stuck and which stage needs attention."
+      ],
+      "prompt": {
+        "label": "Lifecycle status check",
+        "text": "Here is a list of my open projects: [paste]. Using my Company OS, sort them by customer lifecycle stage, flag anything missing a review or approval step, and tell me which stage each client should move to next."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Look at how projects are organized today and where work gets stuck between people.",
+    "optimize": "Set up portfolios and project templates by lifecycle stage, with built-in review and approval.",
+    "measure": "Track projects on time, revisions after review, and time from kickoff to delivery.",
+    "refill": "Use the time you stop spending on status updates to lead and sell."
+  },
+  "inlineOffer": "coach",
+  "faq": [
+    {
+      "q": "What project management tool should I use?",
+      "a": "Any tool with parent and child tasks works. We used Asana in this video; the structure matters more than the software."
+    },
+    {
+      "q": "How do I organize projects by customer lifecycle?",
+      "a": "Create a category for each stage, such as lead generation and acquisition, and put each campaign or build under the stage it serves."
+    },
+    {
+      "q": "Why add a review step to every project?",
+      "a": "A manager review and a final approval catch problems before the client sees them and keep quality steady as the team grows."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/customer-lifecycle-automation-project-planning-execution/",
+  "fromTranscript": true
+}
