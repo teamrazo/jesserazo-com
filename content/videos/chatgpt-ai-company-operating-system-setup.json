@@ -1,0 +1,122 @@
+{
+  "slug": "chatgpt-ai-company-operating-system-setup",
+  "title": "How to Set Up Your AI Company Operating System",
+  "description": "Set up a Company OS inside ChatGPT or Gemini: a master prompt, your Freedom Plan, AI playbooks and reminders that keep your goals on track.",
+  "category": "AI Company OS",
+  "published": "2026-01-06",
+  "updated": "2026-12-10",
+  "video": { "type": "loom", "id": "9b37c81751ae4d0e9bca698ca78f2657" },
+  "durationMinutes": 20,
+  "intro": [
+    "Most owners use AI like a search box. They ask a question, get an answer, and start from zero the next day. The AI never learns the business, so the owner keeps doing the thinking.",
+    "A Company Operating System fixes that. It gives AI the context it needs once: who you are, where you are going, and how work gets done. After that, every chat starts from your business, not from a blank page.",
+    "In this training I walk through how I set one up for client companies inside ChatGPT. The same approach works in Gemini and Claude. Below you will find the steps, the prompts I use, and how it fits the TimeBACK System."
+  ],
+  "takeaways": [
+    "Start with one master prompt that holds your company, your goals and your standards.",
+    "Load your Freedom Plan so AI can turn it into projects, benchmarks and weekly check-ins.",
+    "Build AI playbooks for each role or project: a persona, a clear outcome and a written process.",
+    "Capture processes by recording them once, then turn the transcript into a standard operating procedure.",
+    "Use it from your phone with voice. Context travels with you, so you can work away from the desk."
+  ],
+  "sections": [
+    {
+      "id": "what-it-is",
+      "heading": "What an AI Company OS is",
+      "paragraphs": [
+        "Your Company OS is your business written down for AI. It holds your brand, your voice, your offers, your goals and how work gets done. Your Freedom Plan says where you are going. Your Company OS is the guardrails that keep you on the road.",
+        "The setup is tool agnostic. In ChatGPT everything lives inside projects and project memory. In Gemini you keep the same files in shared Google Drive folders and pull them into the assistant. The structure matters more than the tool."
+      ],
+      "bullets": [
+        "A master prompt: the company, the founders, goals, code of conduct and standards.",
+        "Your Freedom Plan: the 30, 60, 90, 180 and 365 day view of where the business is going.",
+        "AI playbooks: one for each business unit or project, such as sales, marketing, operations or HR."
+      ]
+    },
+    {
+      "id": "master-prompt",
+      "heading": "Step 1: Write the master prompt",
+      "paragraphs": [
+        "Everything starts with the master prompt. It sets the context for every chat in the environment. Put in the company story, what the owners want to build, the code of honor, the standards and the tools you use.",
+        "In ChatGPT, create a project for it and choose the memory setting on purpose. Default memory lets the project and your other chats share context. Project-only memory keeps it sealed. I organize projects by business unit, then break units into sub-units, like advertising, social media and video scripts under marketing.",
+        "Treat the master prompt as a living document. When a goal changes, update it. A quick daily or weekly review keeps every chat working from the current truth."
+      ],
+      "prompt": {
+        "label": "Draft your master prompt",
+        "text": "Interview me one question at a time to build a master prompt for my business. Cover: what we do and for whom, our founders' goals for the next 12 months, our code of conduct and standards, our offers, the tools we use, and how we make decisions. When you have enough, write the master prompt in clear sections I can paste into a project. Keep it under 900 words."
+      }
+    },
+    {
+      "id": "freedom-plan",
+      "heading": "Step 2: Load your Freedom Plan",
+      "paragraphs": [
+        "The Freedom Plan is your true north. If you have one from a TimeBACK Audit, upload it to the project. If you do not, build a simple version: what has to be true in 30, 60, 90, 180 and 365 days.",
+        "Then ask AI to pull the plan apart into projects and tasks, from the low-hanging fruit in the next 30 days to the harder work over the year. Have it proof, polish and check that every task lines up with your goals before you accept it."
+      ],
+      "prompt": {
+        "label": "Turn your plan into projects",
+        "text": "Here is my Freedom Plan. Break it into a project list for the next 12 months. Group tasks into 30, 60, 90, 180 and 365 day horizons. For each task, give the goal it serves, the owner, and the first action. Start with the quickest wins. Flag anything in the plan that conflicts with my master prompt."
+      }
+    },
+    {
+      "id": "benchmarks",
+      "heading": "Step 3: Set benchmarks and reminders",
+      "paragraphs": [
+        "Goals drift without check-ins. For every goal, set benchmarks: where you need to be, and by when. If the goal is revenue, set a monthly number for each month leading up to the target date.",
+        "Then let AI check in with you. Scheduled tasks can remind you every week to review your 30-day progress. At each check-in, upload the real numbers, let AI compare them to the benchmark, and ask for recommendations. You see the gap early, while there is still time to close it."
+      ],
+      "prompt": {
+        "label": "Build your benchmarks",
+        "text": "Using my Freedom Plan, set a benchmark for each goal: the number or milestone, and the date it should be hit. For revenue goals, give a monthly target. Then write a weekly check-in I can run every Monday: what to upload, what to compare, and three questions you should ask me."
+      }
+    },
+    {
+      "id": "playbooks",
+      "heading": "Step 4: Build AI playbooks for each role",
+      "paragraphs": [
+        "Once the master prompt and plan are in place, build AI playbooks. A playbook has three parts: a persona, the outcome you want, and the process to get there. I keep a few standard ones for every client, like a productivity coach and a sales coach.",
+        "The process part comes from your standard operating procedures. The easiest way I have found to write them is to record the work once. Share your screen in a tool like Loom, walk through the process, and let the recording be transcribed. Bring that transcript back into your Company OS and have AI turn it into a clean SOP.",
+        "Here is an example. For an HR playbook that evaluates employee performance, start with the performance indicators for each role: support, technicians, sales and marketing. Write an SOP for each. Then have AI write a system prompt for an HR specialist that uses those SOPs. Drop it into its own project, ask AI to summarize it, and check that the summary matches your goals."
+      ],
+      "prompt": {
+        "label": "Create a role playbook",
+        "text": "Using my master prompt and the SOP below, create an AI playbook for a [role] in my business. Include: a system prompt that sets the persona and its limits, the outcomes it is responsible for, the performance indicators it tracks, and the step-by-step process it follows. End with three questions it should ask me before it starts any task."
+      }
+    },
+    {
+      "id": "work-anywhere",
+      "heading": "Step 5: Work with it from anywhere",
+      "paragraphs": [
+        "With the context set, you do not need to be at your desk. I use voice mode on my phone while I walk. I drop into a project, talk through a plan or a checklist, and iterate on what is working and what is not.",
+        "This is time compression. When AI already knows the business, you spend your time deciding, not explaining. That is where AI has the biggest effect on growth: a place where you can work and iterate quickly, wherever you are."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "List where your week goes today and mark each task reactive or proactive. That list becomes the first input to your master prompt and Freedom Plan.",
+    "optimize": "Pick one leak each week and plug it with DASE: delegate it, automate it, systematize it with a playbook, or eliminate it.",
+    "measure": "Use the weekly AI check-in to compare real numbers to your benchmarks and track the hours you get back.",
+    "refill": "Put the time you win back into the work only you can do, and update the master prompt so the system keeps up with you."
+  },
+  "inlineOffer": "timeback-audit",
+  "faq": [
+    {
+      "q": "Do I need ChatGPT, or does this work with other AI tools?",
+      "a": "It works with the leading tools. In ChatGPT the files live in projects. In Gemini they live in Google Drive folders. Claude uses projects too. The master prompt, Freedom Plan and playbooks stay the same."
+    },
+    {
+      "q": "What is the difference between a Company OS and a Freedom Plan?",
+      "a": "The Freedom Plan is where you are going: your goals on a 30 to 365 day timeline. The Company OS is the guardrails: your brand, voice, standards and processes, so every AI tool works the way your business works."
+    },
+    {
+      "q": "How long does it take to set up?",
+      "a": "A first version of the master prompt and one playbook can be done in an afternoon. Most of the value comes from updating it as you go, a few minutes a day or a week."
+    },
+    {
+      "q": "Can you set this up for my business?",
+      "a": "Yes. A TimeBACK Audit builds your Company OS and Freedom Plan with you. You can also start for free with the 2-minute audit or the AI Productivity Coach."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/chatgpt-ai-company-operating-system-setup/",
+  "fromTranscript": true
+}
