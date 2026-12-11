@@ -1,0 +1,91 @@
+{
+  "slug": "legendary-conversion-framework",
+  "title": "The Conversion Framework: Turn More Visitors Into Customers",
+  "description": "The conversion framework we use on every page: trust, social proof, risk reversal and page structure, plus how landing pages differ from the rest of your site.",
+  "category": "Websites and Tech",
+  "published": "2022-09-18",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "huQLYjB_2tM" },
+  "durationMinutes": 6,
+  "intro": [
+    "A good-looking page is not the same as a page that converts. Conversion comes from clear communication with the right person, trust built in seconds, and an obvious next step.",
+    "In this short training I walk through a page we built for an ecommerce client and show the parts of our conversion framework: the psychological levers we use, and how page structure changes between business pages, product pages and landing pages."
+  ],
+  "takeaways": [
+    "Build trust and credibility the moment someone lands on the page.",
+    "Use social proof and the influence of people your audience respects.",
+    "Reduce risk with warranties, clear return policies and other risk reversal.",
+    "Landing pages need one message, one audience and one call to action.",
+    "Put the most value above the fold."
+  ],
+  "sections": [
+    {
+      "id": "levers",
+      "heading": "The levers that drive conversion",
+      "paragraphs": [
+        "When someone lands on your page, they ask: can I trust these people, do others like me use them, and what if it does not work out? The framework answers each question."
+      ],
+      "bullets": [
+        "Trust and credibility: accreditations, experience and a clear story.",
+        "Social proof: reviews, testimonials and case studies.",
+        "Influence: endorsements or partners your audience already respects.",
+        "Risk reversal: warranties, return policies and clear terms."
+      ]
+    },
+    {
+      "id": "page-types",
+      "heading": "Different pages, different structure",
+      "paragraphs": [
+        "A main website or ecommerce page carries a lot: a top announcement bar with your main call to action, a header with global navigation and account links, and your logo and branding. That is right for a site where people browse.",
+        "A landing page is different. It speaks one specific message to one ideal customer. Global navigation is not needed, and a logo takes up space unless your brand is well known. Give people one course of action, not many choices."
+      ]
+    },
+    {
+      "id": "above-the-fold",
+      "heading": "Win above the fold",
+      "paragraphs": [
+        "The fold is the bottom of the screen before someone scrolls. Get as much value as you can above it: a clear hook that names the outcome, who it is for, proof, and the call to action.",
+        "If someone has to scroll to understand what you offer, many will leave before they do."
+      ],
+      "prompt": {
+        "label": "Above-the-fold rewrite",
+        "text": "Here is the top section of my page: [paste headline, subhead, button text]. Using my Company OS, rewrite it for my ideal customer with: a hook that names the outcome, one line on who it is for, one proof point, and one clear call to action. Give me 3 versions to test."
+      }
+    },
+    {
+      "id": "review-your-page",
+      "heading": "Review your own pages",
+      "paragraphs": [
+        "Pick your most important page and check it against the framework. Is it clear who it is for? Is there proof near the top? Is the risk handled? Is there one obvious next step?",
+        "Small changes, like moving a review above the fold or removing extra links from a landing page, often make the biggest difference."
+      ],
+      "prompt": {
+        "label": "Conversion audit",
+        "text": "Review this page for conversion: [URL or pasted copy]. Using my Company OS for audience and offer, score it from 1 to 10 on: clear audience, clear outcome, trust and credibility, social proof, risk reversal, above-the-fold value and single call to action. List the 5 changes most likely to raise conversions, in order."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Score your top three pages against the framework and note where each one loses people.",
+    "optimize": "Fix the biggest gap on each page, starting with above-the-fold value and proof.",
+    "measure": "Track conversion rate per page before and after each change.",
+    "refill": "Use the extra customers from the same traffic to fund your next growth project."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What makes a page convert?",
+      "a": "A clear message for one audience, trust and proof near the top, reduced risk, and one obvious next step."
+    },
+    {
+      "q": "Should a landing page have navigation?",
+      "a": "Usually not. A landing page should guide people to one action, and extra links give them ways to leave."
+    },
+    {
+      "q": "What is above the fold?",
+      "a": "The part of the page visible before scrolling. Put your hook, audience, proof and call to action there."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/legendary-conversion-framework/",
+  "fromTranscript": true
+}
