@@ -1,0 +1,97 @@
+{
+  "slug": "optimize-youtube-shorts-with-ai",
+  "title": "How We Optimize YouTube Shorts with AI to Build Trust and Clicks",
+  "description": "The daily workflow my virtual admin uses to optimize YouTube Shorts with AI: curiosity-driven titles, keyword-rich descriptions and a simple media plan.",
+  "category": "Content and Media",
+  "published": "2025-07-07",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "BcxTE1OzQTs" },
+  "durationMinutes": 10,
+  "intro": [
+    "The hidden secret to building trust with your dream customer is curiosity. A title that sparks curiosity earns the click. The content earns the trust.",
+    "Optimizing every short video is a daily task in our business, and I hand it to one of my virtual admins. In this training I walk through the exact process, so you can hand it off too.",
+    "It is a small, repeatable job. Done every day, it adds up to more views, more engagement and more of the right people finding you."
+  ],
+  "takeaways": [
+    "Curiosity drives clicks. Build it into every title.",
+    "Watch the video first. You cannot optimize what you do not understand.",
+    "Use an AI optimization tool to score and improve titles, descriptions and keywords.",
+    "Put your main keyword in the first 200 characters of the description.",
+    "Make it a daily checklist so a virtual admin can own it."
+  ],
+  "sections": [
+    {
+      "id": "media-plan",
+      "heading": "Start with a media plan",
+      "paragraphs": [
+        "Optimization is one step in a bigger process. We follow a seven-part media framework for everything we produce: pre-planning, production, post-production, publication, optimization, syndication and paid placement for the videos that perform best.",
+        "Following the same framework every time keeps media simple. It also makes sure you get full visibility and a good return on the time you put into each video."
+      ]
+    },
+    {
+      "id": "tooling",
+      "heading": "Set up the tools",
+      "paragraphs": [
+        "We use vidIQ, an AI-powered YouTube tool that runs as a Chrome extension. It shows channel stats and gives each video an optimization score based on its title, description, keywords and other details.",
+        "Install the extension, sign in, and open the video you want to optimize from your YouTube Studio."
+      ]
+    },
+    {
+      "id": "titles",
+      "heading": "Write titles that spark curiosity",
+      "paragraphs": [
+        "First, watch the video. Understand what it is really about before you touch the title.",
+        "Then check the title score. If it is strong, leave it. If not, ask the tool for new options, or type in what the video is about and the keywords you want to rank for. Pick the version that scores higher and still sounds like you. In this training, a remixed title moved from 92 to 97.",
+        "Keep curiosity at the center. A good title makes the right viewer want to know more without giving away the whole answer."
+      ],
+      "prompt": {
+        "label": "Curiosity titles",
+        "text": "Here is the transcript of my short video. Using my Company OS for tone and audience, write 5 YouTube Shorts titles under 60 characters. Each should spark curiosity for my dream customer without clickbait. Include the keyword \"[keyword]\" in at least 3. Tell me which one you would pick and why."
+      }
+    },
+    {
+      "id": "descriptions",
+      "heading": "Improve the description and keywords",
+      "paragraphs": [
+        "Next, work through the description. Add the keywords you want to rank for, and make sure the main keyword shows up in the first 200 characters.",
+        "AI gets you most of the way there. A little proofing and polishing does the rest. Add the video to a related playlist and link related videos so viewers keep watching. We skip tags and focus on keywords. On Shorts, the custom thumbnail can be set from the mobile app.",
+        "Save your changes and watch the score move. In this example the overall score climbed from 80 to 85 in a few minutes."
+      ],
+      "prompt": {
+        "label": "Description draft",
+        "text": "Write a YouTube description for this short video. Put the keyword \"[keyword]\" in the first sentence. Keep it under 120 words, in my brand voice from my Company OS. End with one clear call to action and two related search phrases my dream customer would use."
+      }
+    },
+    {
+      "id": "hand-it-off",
+      "heading": "Make it a daily task someone else owns",
+      "paragraphs": [
+        "This job does not need the owner. Record yourself doing it once, turn the recording into a checklist, and hand it to a virtual admin. Review the scores each week instead of doing the work each day.",
+        "That is the point of systems: the work still gets done, done well, and it no longer depends on your calendar."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "List the media tasks you still do yourself after a video is recorded: titles, descriptions, uploads and posting.",
+    "optimize": "Turn one task each week into a written checklist and hand it to a virtual admin or an AI tool.",
+    "measure": "Track the optimization score, views and engagement per video, plus the hours you no longer spend on publishing.",
+    "refill": "Use the time to record more of the content only you can make."
+  },
+  "inlineOffer": "coach",
+  "faq": [
+    {
+      "q": "Why does curiosity matter in a title?",
+      "a": "Curiosity gives the right viewer a reason to click. The title opens the loop, and the content closes it. That is how a short video builds trust."
+    },
+    {
+      "q": "Do I need a paid tool to do this?",
+      "a": "No. A tool like vidIQ speeds it up with scores and suggestions, but any AI assistant can draft titles and descriptions from your transcript and keyword list."
+    },
+    {
+      "q": "Can a virtual admin really handle this?",
+      "a": "Yes. It is a repeatable checklist. Record it once, write it down, and review the results weekly."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/optimize-youtube-shorts-with-ai/",
+  "fromTranscript": true
+}

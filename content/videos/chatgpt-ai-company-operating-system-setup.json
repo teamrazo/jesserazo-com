@@ -94,7 +94,7 @@
   ],
   "timeback": {
     "audit": "List where your week goes today and mark each task reactive or proactive. That list becomes the first input to your master prompt and Freedom Plan.",
-    "optimize": "Pick one leak each week and plug it with DASE: delegate it, automate it, systematize it with a playbook, or eliminate it.",
+    "optimize": "Pick one leak each week and plug it: delegate it, automate it, or systematize it with a playbook, so the leak is gone for good.",
     "measure": "Use the weekly AI check-in to compare real numbers to your benchmarks and track the hours you get back.",
     "refill": "Put the time you win back into the work only you can do, and update the master prompt so the system keeps up with you."
   },

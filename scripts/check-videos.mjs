@@ -14,7 +14,7 @@ const RULES = [
   [/\$\s?\d/, "price"],
   [/\bguarantee(d|s)?\b/i, "guarantee"],
   [/\b\d+\+?\s*(hours?|hrs?)\s*(a|per|each)\s*week\b/i, "promised hours"],
-  [/\b(CATO|CADE|DARE|OpenClaw)\b/, "internal name"],
+  [/\b(CATO|CADE|DARE|DASE|OpenClaw)\b/, "internal name"],
   [/operator to engineer/i, "use Operator to Architect"],
   [/\b(crush it|game[- ]changer|skyrocket|unlock the secret|AI magic)\b/i, "hype"],
   [/[\u{1F300}-\u{1FAFF}☀-➿]/u, "emoji"],
