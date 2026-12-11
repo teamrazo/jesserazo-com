@@ -1,0 +1,86 @@
+{
+  "slug": "mobile-first-local-marketing-strategy",
+  "title": "Build Momentum With a Mobile-First Local Marketing Strategy",
+  "description": "Why we shifted from email-first to mobile-first follow-up, and the tools local businesses can use: text messaging, mobile-friendly funnels, reviews and automation.",
+  "category": "Local Marketing and SEO",
+  "published": "2021-03-13",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "qi0b0zbRAE4" },
+  "durationMinutes": 40,
+  "intro": [
+    "How people consume content and respond to businesses has shifted to their phones. Inboxes are crowded, and it keeps getting harder to be seen by email alone.",
+    "In this masterclass I share how we moved from an email-first follow-up process to a mobile-first one, and practical tools local service and trade businesses can use to build momentum in their market."
+  ],
+  "takeaways": [
+    "Customers live on their phones. Plan every step for mobile first.",
+    "Email alone is getting harder to break through. Add text messaging.",
+    "Collect a mobile number with consent and follow up by text.",
+    "Make funnels and booking work in a few taps on a phone.",
+    "Automate reviews and follow-up so they happen every time."
+  ],
+  "sections": [
+    {
+      "id": "shift",
+      "heading": "From email-first to mobile-first",
+      "paragraphs": [
+        "We used to collect a name and email, then follow up with email sequences for leads, prospects and customers. As inboxes filled up, those messages got harder to notice.",
+        "So we shifted. We now collect a mobile number with permission and use text messaging alongside email. Responses got faster and conversations got easier."
+      ]
+    },
+    {
+      "id": "text",
+      "heading": "Use text messaging well",
+      "paragraphs": [
+        "Text is personal, so use it respectfully. Get clear consent, identify your business, keep messages short and useful, and make opting out easy by replying STOP.",
+        "Use text for what it does best: quick replies to new leads, appointment reminders, job updates and review requests."
+      ],
+      "prompt": {
+        "label": "Text message set",
+        "text": "Using my Company OS for voice, write a set of compliant text messages for my business: a consent confirmation, a new lead reply within minutes, an appointment reminder, an on-the-way update, a job complete message and a review request. Each under 160 characters, with our business name and an easy opt-out."
+      }
+    },
+    {
+      "id": "funnels",
+      "heading": "Mobile-friendly funnels",
+      "paragraphs": [
+        "Most people will see your landing page on a phone. Keep forms short, put a tap-to-call or tap-to-text button at the top, and make booking possible in a few taps.",
+        "Test every page on a phone before running ads to it."
+      ]
+    },
+    {
+      "id": "reviews-automation",
+      "heading": "Reviews and automation",
+      "paragraphs": [
+        "Reviews drive local visibility and trust, and the easiest place to ask is by text right after the job. Automate it so every customer gets asked.",
+        "Combine mobile-first follow-up, mobile-friendly pages and automated reviews, and you build momentum that keeps compounding."
+      ],
+      "prompt": {
+        "label": "Mobile-first audit",
+        "text": "Review my lead flow for mobile using my Company OS: my landing page [URL], how leads reach us, how fast we respond, and how we follow up. List the 5 changes that would most improve the experience on a phone, in order."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Open your website and booking flow on your phone, and time how long it takes to request service.",
+    "optimize": "Add text follow-up with consent, simplify mobile forms and automate review requests.",
+    "measure": "Track lead response time, booking rate from mobile and reviews per month.",
+    "refill": "Let quick, automated mobile follow-up replace phone tag."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What is mobile-first marketing?",
+      "a": "Planning every customer touchpoint, from search to follow-up, for people using their phones first."
+    },
+    {
+      "q": "Can I text customers for marketing?",
+      "a": "Yes, with clear consent. Identify your business, keep messages useful and let people opt out by replying STOP."
+    },
+    {
+      "q": "Is email marketing still worth it?",
+      "a": "Yes, alongside text. Use each for what it does best: email for longer content, text for quick replies and reminders."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/mobile-first-local-marketing-strategy/",
+  "fromTranscript": true
+}

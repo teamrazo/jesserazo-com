@@ -1,0 +1,101 @@
+{
+  "slug": "automate-reviews-referrals-and-repeat-business",
+  "title": "Automate Reviews, Referrals and Repeat Business With a Simple Follow-Up System",
+  "description": "How we automate the three R's: a customer survey, a follow-up sequence that stops when people respond, then a review request and a path back to repeat business.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2023-08-13",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "yAgO-5RKH1k" },
+  "durationMinutes": 9,
+  "intro": [
+    "Most owners know reviews, referrals and repeat business matter. Few have time to chase them by hand. So it happens when someone remembers, which means it rarely happens.",
+    "In this training I walk through how we automate the three R's for clients. It starts with a simple customer survey, moves into a follow-up sequence that stops the moment someone responds, and ends with a review request and a reason to come back.",
+    "We built the original version in Keap. Today the same flow runs in RazoRSharp-CRM, but the logic works in any CRM that can tag contacts and move them between sequences."
+  ],
+  "takeaways": [
+    "Start with a short customer survey. It gives you real insight and opens the door to a review.",
+    "Free tools like Google Forms are enough to collect the answers.",
+    "Use a follow-up sequence of emails and texts, and pull people out the moment they click through.",
+    "Thank people first, then ask for a review on your Google Business Profile.",
+    "Escalate gently. Each message should have a clear purpose and respect that people are busy."
+  ],
+  "sections": [
+    {
+      "id": "three-rs",
+      "heading": "The three R's",
+      "paragraphs": [
+        "Reviews build social proof. Referrals bring in people who already trust you. Repeat business is the most profitable revenue you have. All three come from the same place: staying in touch with customers after the job is done.",
+        "The goal is a system where the only thing your team does is add the customer to your CRM. The follow-up, the reminders and the thank-you all happen on their own."
+      ]
+    },
+    {
+      "id": "survey",
+      "heading": "Start with a customer survey",
+      "paragraphs": [
+        "Building the survey is usually the hardest part. We often use Google Forms because it is free and easy to share. For one product client, the survey asked where customers bought, who they were, how often they used the product and what they saw as its biggest benefit.",
+        "Those answers became actionable insight: which customers to target, how to improve the product, and what to say in marketing. For a service business, ask about the experience instead. Track the answers like key performance indicators."
+      ],
+      "prompt": {
+        "label": "Customer survey",
+        "text": "Using my Company OS, write a 6-question customer satisfaction survey for my business. Include: overall satisfaction on a 1 to 10 scale, what they valued most, one thing we could improve, how they found us, whether they would refer a friend, and permission to share their comments. Keep each question short and easy to answer on a phone."
+      }
+    },
+    {
+      "id": "sequence",
+      "heading": "Build the follow-up sequence",
+      "paragraphs": [
+        "Once the survey is ready, the CRM does the follow-up. In one build, we used AI to draft a sequence of ten emails and five text messages that gently nudge a past customer to fill out the survey.",
+        "The key is the exit rule. The moment someone clicks through to the survey, they leave that sequence. Nobody gets reminded about something they already did."
+      ],
+      "bullets": [
+        "Day 1: a short, personal request with the survey link.",
+        "Following days: friendly reminders that explain why their feedback matters.",
+        "A text or two for people who prefer their phone.",
+        "A final, clear call to action, then the sequence ends."
+      ],
+      "prompt": {
+        "label": "Follow-up sequence",
+        "text": "Write a follow-up sequence asking past customers to complete a short survey, using my Company OS for voice. Give me 5 emails and 3 text messages spread over 14 days. Each message should have one purpose: request, reminder, why it matters, small urgency, final ask. Keep texts under 160 characters. Note that contacts leave the sequence as soon as they click the link."
+      }
+    },
+    {
+      "id": "reviews",
+      "heading": "Thank them, then ask for a review",
+      "paragraphs": [
+        "After someone completes the survey, wait a little, then thank them. Then move them into the review sequence. People rely on reviews to make buying decisions, and for local service providers the Google Business Profile is where that social proof matters most.",
+        "Use the same approach: a clear request, a reason it matters, a reminder or two, and a final call to action. The same structure works for directory listings and referral requests."
+      ]
+    },
+    {
+      "id": "repeat",
+      "heading": "Turn feedback into repeat business",
+      "paragraphs": [
+        "Customers who answer a survey and leave a review are engaged. That is the moment to invite them back: a seasonal reminder, a maintenance check, or an offer that fits what they told you in the survey.",
+        "Over time this becomes part of your customer lifecycle. Every new customer flows through feedback, reviews and referrals without anyone on your team having to remember."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Count how many reviews and referrals you got last quarter, and how much of the follow-up was done by hand.",
+    "optimize": "Automate the survey, review and referral requests in your CRM with clear exit rules.",
+    "measure": "Track survey responses, new reviews per month and repeat customers.",
+    "refill": "Use the time and the feedback to improve the service people are praising."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What CRM do I need to automate reviews?",
+      "a": "Any CRM that can tag contacts and move them between sequences when they click a link. We use RazoRSharp-CRM today; the original build in this video used Keap."
+    },
+    {
+      "q": "Why start with a survey instead of asking for a review?",
+      "a": "A survey gives you useful feedback, shows customers you care, and warms them up. People who just shared their experience are more likely to leave a review."
+    },
+    {
+      "q": "Will a long follow-up sequence annoy people?",
+      "a": "Not if each message has a clear purpose and people leave the sequence as soon as they respond. Escalate gently and respect their time."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/automate-reviews-referrals-and-repeat-business/",
+  "fromTranscript": true
+}

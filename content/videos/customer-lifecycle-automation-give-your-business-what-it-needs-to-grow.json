@@ -1,0 +1,93 @@
+{
+  "slug": "customer-lifecycle-automation-give-your-business-what-it-needs-to-grow",
+  "title": "Customer Lifecycle Automation: Give Your Business What It Needs to Grow",
+  "description": "Walk the full customer lifecycle: identify and attract your ideal customer, engage, offer and close, then retain customers and earn reviews and referrals.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2022-05-31",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "ILgnrCqJxLE" },
+  "durationMinutes": 20,
+  "intro": [
+    "Every owner, manager and entrepreneur faces the same challenges: finding the right customers, turning them into buyers, and keeping them. Customer lifecycle automation is how we remove the constraints in each one so the business gets what it needs to grow.",
+    "In this training I walk the full lifecycle, from identifying your ideal customer to deepening relationships after the sale. Along the way, I share why failing forward is part of the process."
+  ],
+  "takeaways": [
+    "Fail forward. Every test teaches you what to do next.",
+    "Identify your ideal customer before you try to attract anyone.",
+    "Acquisition follows three steps: engage, offer and close.",
+    "Automate follow-ups and reminders so no lead is forgotten.",
+    "Reviews, referrals and deeper relationships drive retention and growth."
+  ],
+  "sections": [
+    {
+      "id": "fail-forward",
+      "heading": "Fail forward",
+      "paragraphs": [
+        "No campaign works perfectly the first time. The businesses that grow are the ones that test, learn and adjust quickly. Treat every result, good or bad, as information for the next step."
+      ]
+    },
+    {
+      "id": "identify-attract",
+      "heading": "Identify and attract your ideal customer",
+      "paragraphs": [
+        "Start by defining exactly who you serve: their situation, their challenges and the outcome they want. That clarity shapes every message.",
+        "Then attract them with a simple lead generation strategy: a useful resource, a clear message about their challenge, and a channel where they already spend time. Precise targeting means less wasted spend."
+      ],
+      "prompt": {
+        "label": "Ideal customer snapshot",
+        "text": "Using my Company OS, write a one-page snapshot of my ideal customer: who they are, what they want, the top 5 challenges they face, what they fear, and where they spend time online. Then suggest one simple lead generation offer that speaks to their biggest challenge."
+      }
+    },
+    {
+      "id": "acquisition",
+      "heading": "Customer acquisition: engage, offer, close",
+      "paragraphs": [
+        "Engage: respond quickly and start a real conversation. Offer: present a clear offer that solves the problem they described. Close: make it easy to say yes and follow up until they decide.",
+        "Automate the routine parts, like follow-ups, reminders and updates. That keeps every lead moving and frees your team to focus on conversations."
+      ],
+      "prompt": {
+        "label": "Engage, offer, close sequence",
+        "text": "Design a follow-up sequence for new leads using my Company OS. Split it into three stages: engage (first response within minutes and a discovery question), offer (a clear summary of our solution for their situation), and close (reminders, answers to common objections, and a simple way to book or buy). Give timing, channel and a short draft for each message."
+      }
+    },
+    {
+      "id": "retention",
+      "heading": "Retention: reviews, referrals and deeper relationships",
+      "paragraphs": [
+        "After the sale, keep the relationship going. Ask for reviews, which build trust with future customers and help you show up in search. Invite referrals from happy customers.",
+        "Stay in touch with useful, personal messages on a regular schedule. Deeper relationships lead to repeat purchases and long-term growth."
+      ]
+    },
+    {
+      "id": "remove-constraints",
+      "heading": "Remove constraints one at a time",
+      "paragraphs": [
+        "Look across the lifecycle and find the stage holding the business back. Fix that, automate it, then move to the next.",
+        "Over time the whole lifecycle runs consistently, and growth no longer depends on someone remembering to follow up."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Map your lifecycle from first contact to repeat customer and mark the steps done by hand.",
+    "optimize": "Automate follow-ups, reminders, review requests and referral invitations.",
+    "measure": "Track lead response time, close rate, reviews per month and repeat purchases.",
+    "refill": "Spend the time saved building deeper relationships with your best customers."
+  },
+  "inlineOffer": "timeback-audit",
+  "faq": [
+    {
+      "q": "What does engage, offer, close mean?",
+      "a": "The three steps of customer acquisition: start a real conversation, present a clear offer that fits their problem, and make it easy to say yes with consistent follow-up."
+    },
+    {
+      "q": "What should I automate first?",
+      "a": "Follow-ups and reminders for new leads, so no one is forgotten, then review and referral requests after each sale."
+    },
+    {
+      "q": "What does failing forward mean in marketing?",
+      "a": "Treating every test as information. You learn what works, adjust quickly and keep moving."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/customer-lifecycle-automation-give-your-business-what-it-needs-to-grow/",
+  "fromTranscript": true
+}

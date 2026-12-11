@@ -1,0 +1,86 @@
+{
+  "slug": "legends-media-planning-blueprint-a-simple-path-to-local-market-domination",
+  "title": "A Simple Media Plan for Local Businesses: One Video a Week",
+  "description": "Start with one video a week, 52 a year. Use media for organic reach and education-based ads, and speak to what people move toward and away from.",
+  "category": "Content and Media",
+  "published": "2021-03-16",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "YLzmVD0MwJc" },
+  "durationMinutes": 25,
+  "intro": [
+    "The media people see about your company shapes how they perceive your products and services. So every business should have a system for creating media on an ongoing basis.",
+    "In this session I share the simplest starting point we know, how media builds organic reach over time, and how the same content becomes education-based advertising."
+  ],
+  "takeaways": [
+    "Media shapes perception. Have a system to create it regularly.",
+    "If you are not creating content yet, start with one video a week.",
+    "Publish on your website to build organic reach over the long term.",
+    "Turn the same content into education-based ads that give value first.",
+    "People move away from pain and toward what they want. Speak to both."
+  ],
+  "sections": [
+    {
+      "id": "start",
+      "heading": "Start with one video a week",
+      "paragraphs": [
+        "If you are not creating content regularly, do not try to post every day. Start with one video a week. That is 52 videos in a year, which is more than most of your competitors will ever make.",
+        "Create around the work you do, the customers you serve and education for your ideal customer."
+      ],
+      "prompt": {
+        "label": "Next 12 weekly videos",
+        "text": "Using my Company OS, plan my next 12 weekly videos. Mix the three pillars: work we did, customers we served (no private details), and education. For each, give a title, a one-line hook, three talking points and a call to action. Keep each under 5 minutes to record."
+      }
+    },
+    {
+      "id": "organic",
+      "heading": "Build organic reach over time",
+      "paragraphs": [
+        "Publish each video on your website with a written version, so search engines can find it. Over months, that library becomes a long-term source of traffic that does not stop when your ad budget does.",
+        "This is the long-term strategy. Ads are the short-term accelerator."
+      ]
+    },
+    {
+      "id": "ebm",
+      "heading": "Education-based advertising",
+      "paragraphs": [
+        "Education-based marketing gives value first. Use your best videos as ads that teach your target market something useful and show how your service helps.",
+        "Educational ads build trust before the first call and stand out from ads that only push price."
+      ]
+    },
+    {
+      "id": "motivation",
+      "heading": "Speak to what moves people",
+      "paragraphs": [
+        "Every decision people make moves them away from something they do not want or toward something they do. Your messages should name both: the problem they are tired of and the result they want.",
+        "Use frameworks like HERO, hook, empathy, response and over-deliver, to shape each piece."
+      ],
+      "prompt": {
+        "label": "Pain and outcome messaging",
+        "text": "Using my Company OS, list the top 5 problems my ideal customer wants to get away from and the top 5 results they want. For each pair, write one video hook and one short ad headline that names both the problem and the result."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Count how many videos you published in the last 12 weeks.",
+    "optimize": "Set one weekly recording slot and publish each video on your site and as an ad test.",
+    "measure": "Track videos published, organic visits to video pages and leads from educational ads.",
+    "refill": "Let a growing video library answer questions and bring in leads while you work."
+  },
+  "inlineOffer": "webclass",
+  "faq": [
+    {
+      "q": "How often should a local business make videos?",
+      "a": "Start with one a week. Consistency matters more than volume, and 52 videos a year is a strong library."
+    },
+    {
+      "q": "What is education-based marketing?",
+      "a": "Marketing that gives value first by teaching your audience something useful and showing how you help."
+    },
+    {
+      "q": "Should videos go on my website or social media?",
+      "a": "Both. Publish on your website for long-term search traffic, and share clips on social and in ads."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/legends-media-planning-blueprint-a-simple-path-to-local-market-domination/",
+  "fromTranscript": true
+}

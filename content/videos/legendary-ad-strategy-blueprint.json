@@ -1,0 +1,91 @@
+{
+  "slug": "legendary-ad-strategy-blueprint",
+  "title": "The Ad Strategy Blueprint: Education-Based Marketing and the HERO Framework",
+  "description": "Use education-based marketing to prove your process works, and the HERO framework for every ad: hook, empathy, response and over-deliver. Then test fast.",
+  "category": "Offers and Sales",
+  "published": "2021-06-29",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "8oZyaedE2sY" },
+  "durationMinutes": 30,
+  "intro": [
+    "Most local ads shout about price or features. The ads that work teach. They show your ideal customer that your process solves their problem, in a new and better way.",
+    "In this session I cover the Ad Strategy Blueprint from the Local Legend Marketing Method: education-based marketing, the HERO framework for writing ads, and why testing the market quickly matters more than guessing."
+  ],
+  "takeaways": [
+    "Education-based marketing proves your process works before anyone buys.",
+    "Hook: grab attention with what your ideal customer cares about.",
+    "Empathy: show you understand their challenge.",
+    "Response: give one clear next step.",
+    "Over-deliver: give more value than expected, then test and refine fast."
+  ],
+  "sections": [
+    {
+      "id": "education",
+      "heading": "Education-based marketing",
+      "paragraphs": [
+        "Instead of telling people you are the best, teach them something useful. Show how your process solves their challenge or gets them the result they want.",
+        "Education builds trust and sets you apart from competitors who only talk about price. It also turns your media into ads, because your best content becomes your best advertising."
+      ]
+    },
+    {
+      "id": "hero",
+      "heading": "The HERO framework",
+      "paragraphs": [
+        "We write every ad using four parts."
+      ],
+      "bullets": [
+        "Hook: open with the outcome or problem your ideal customer cares about most.",
+        "Empathy: show you understand where they are and what they have tried.",
+        "Response: ask for one clear action, like book, call or download.",
+        "Over-deliver: give real value in the ad itself and after they respond."
+      ],
+      "prompt": {
+        "label": "HERO ad drafts",
+        "text": "Using my Company OS for my ideal customer and offer, write 3 ad variations with the HERO framework: a hook (one line), empathy (two sentences), a response (one clear call to action) and an over-deliver element (a tip, resource or bonus they get). Make each variation test a different hook."
+      }
+    },
+    {
+      "id": "lifecycle",
+      "heading": "Ads across the customer lifecycle",
+      "paragraphs": [
+        "Ads are not only for new leads. Educational ads warm up cold audiences, retargeting ads remind people who engaged, and customer ads invite reviews, referrals and repeat business.",
+        "Match the message to where someone is in the lifecycle."
+      ]
+    },
+    {
+      "id": "test",
+      "heading": "Let the market tell you",
+      "paragraphs": [
+        "We do not know everything, and nobody does. What we do know is how to test quickly. Run several hooks and messages with small budgets, let the market show you what works, then put more behind the winners.",
+        "Business agility, testing fast and adjusting fast, beats perfect planning."
+      ],
+      "prompt": {
+        "label": "Ad test plan",
+        "text": "Create a 2-week ad test plan using my Company OS: 3 hooks to test, the audience for each, a small daily budget split, the one metric that decides the winner, and what to do on day 7 and day 14 based on the results."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Review your current ads and score each on hook, empathy, response and over-deliver.",
+    "optimize": "Rewrite your top ad with the HERO framework and set up a simple test of three hooks.",
+    "measure": "Track cost per lead and lead quality for each hook.",
+    "refill": "Put budget and time behind what the market proves works, and stop guessing."
+  },
+  "inlineOffer": "webclass",
+  "faq": [
+    {
+      "q": "What is education-based marketing?",
+      "a": "Marketing that teaches your ideal customer something useful and shows how your process solves their problem, instead of only promoting price or features."
+    },
+    {
+      "q": "What does HERO stand for?",
+      "a": "Hook, empathy, response and over-deliver: the four parts we use to write every ad."
+    },
+    {
+      "q": "How should I test ads?",
+      "a": "Run a few variations with small budgets, pick one metric to judge them, and put more behind the winner."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/legendary-ad-strategy-blueprint/",
+  "fromTranscript": true
+}

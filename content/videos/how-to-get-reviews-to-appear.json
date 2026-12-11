@@ -1,0 +1,86 @@
+{
+  "slug": "how-to-get-reviews-to-appear",
+  "title": "How to Get Your Reviews to Show Up in Search Results",
+  "description": "Use structured data so your reviews and star ratings can appear when people search for your business, brand or services, plus how to check it is working.",
+  "category": "Local Marketing and SEO",
+  "published": "2022-05-05",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "3EO22XlFGJg" },
+  "durationMinutes": 15,
+  "intro": [
+    "You work hard to earn reviews on Google, Yelp and other platforms. Most businesses stop there. But those reviews can also help your website stand out in search results and make selling easier.",
+    "In this training I show how we use structured data to make reviews eligible to appear in search, using a free WordPress plugin. Even if you are not technical, you can follow along."
+  ],
+  "takeaways": [
+    "Structured data tells search engines what your page is about, including reviews and ratings.",
+    "Pages with review markup can look different in search results and earn more clicks.",
+    "Free plugins can add structured data on WordPress; most platforms have an option.",
+    "Only mark up real reviews that appear on the page.",
+    "Test your markup and check it in your search console."
+  ],
+  "sections": [
+    {
+      "id": "why",
+      "heading": "Why search appearance matters",
+      "paragraphs": [
+        "When someone searches for your business, brand, service or process, your listing competes with everyone else's. A listing with star ratings and extra details looks different and gets noticed.",
+        "That reduces friction in your sales process. People arrive already knowing others trust you."
+      ]
+    },
+    {
+      "id": "structured-data",
+      "heading": "What structured data does",
+      "paragraphs": [
+        "Structured data, also called schema markup, is code that describes your content in a format search engines understand: this is a local business, these are its services, these are its reviews and rating.",
+        "Search engines and AI search tools use it to decide what information to show and how to show it."
+      ]
+    },
+    {
+      "id": "setup",
+      "heading": "Set it up",
+      "paragraphs": [
+        "On WordPress, a free plugin such as Schema and Structured Data for WP lets you add markup from the settings, without writing code. You choose your business type, fill in your details, and connect your reviews.",
+        "Other platforms have built-in settings or apps that do the same. Follow the search engines' guidelines: mark up reviews that are genuine and visible on the page."
+      ],
+      "prompt": {
+        "label": "Generate local business schema",
+        "text": "Using my Company OS details (business name, address, phone, hours, services, website), write valid JSON-LD structured data for my local business, including an aggregateRating placeholder I will fill with my real rating and review count. Explain where to paste it and how to test it."
+      }
+    },
+    {
+      "id": "test",
+      "heading": "Test and monitor",
+      "paragraphs": [
+        "Use Google's Rich Results Test to check each page. Then watch the enhancements reports in Search Console for errors.",
+        "Search engines decide when to show rich results, so give it time and keep your reviews and details up to date."
+      ],
+      "prompt": {
+        "label": "Fix schema errors",
+        "text": "Here are the errors and warnings from my structured data test: [paste]. Explain each in plain language and give me the corrected JSON-LD. Keep all values matching my real business details from my Company OS."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Search for your business and top services and note whether your listing shows ratings or extra details.",
+    "optimize": "Add structured data for your business and reviews, and keep review collection automated.",
+    "measure": "Track rich result status in Search Console and click-through rate from search.",
+    "refill": "Let search do more of the trust-building so sales calls start further along."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "How do I get star ratings in Google search results?",
+      "a": "Add valid review and rating structured data to pages that display real reviews. Google decides when to show it, so test the markup and keep it accurate."
+    },
+    {
+      "q": "Do I need a developer to add structured data?",
+      "a": "Not usually. WordPress plugins and many website platforms let you add it from settings."
+    },
+    {
+      "q": "Does structured data help SEO?",
+      "a": "It helps search engines understand your page and can make your listing stand out, which can raise clicks."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/how-to-get-reviews-to-appear/",
+  "fromTranscript": true
+}

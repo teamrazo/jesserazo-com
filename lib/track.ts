@@ -13,7 +13,10 @@ export type EngagementEvent =
   | "freedom_signup"
   | "story_complete"
   | "timeback_complete"
-  | "scroll_depth";
+  | "scroll_depth"
+  | "video_play"
+  | "prompt_copy"
+  | "offer_click";
 
 type Props = Record<string, string | number | boolean | null>;
 

@@ -1,0 +1,100 @@
+{
+  "slug": "12-proven-ways-to-get-more-reviews",
+  "title": "How to Get More Reviews: A Simple, Customer-Focused System",
+  "description": "Why reviews matter for sales and local search, and a simple system to earn more: ask early, build a process, automate and personalize, then use reviews in your marketing.",
+  "category": "Local Marketing and SEO",
+  "published": "2021-09-02",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "5_9k_p3hpqg" },
+  "durationMinutes": 25,
+  "intro": [
+    "Our clients make the most progress when they become customer-focused. Reviews are the clearest place to start, because asking for them shifts attention from chasing new business to building relationships with the customers you have.",
+    "In this local marketing hack I cover why reviews matter so much and the steps we use with clients to earn more of them, online and offline."
+  ],
+  "takeaways": [
+    "Reviews provide social proof, the bias that most often closes a sale.",
+    "Frequent reviews help your business profile rank for your area.",
+    "Set the expectation for a review early in the sales process.",
+    "Build a repeatable process, then automate and personalize it.",
+    "Use reviews in your marketing, especially for prospects who have not bought yet."
+  ],
+  "sections": [
+    {
+      "id": "why",
+      "heading": "Why reviews matter",
+      "paragraphs": [
+        "Reviews make you customer-focused. Asking for one starts the post-sale relationship, which leads to referrals and repeat business, the best kinds of business.",
+        "They also sell for you. Social proof lowers the friction in every sale. And search engines look at how often you earn reviews when ranking your business profile in a local area."
+      ]
+    },
+    {
+      "id": "ask-early",
+      "heading": "Start by asking, and ask early",
+      "paragraphs": [
+        "It sounds obvious, but the first step is simply to ask. Better yet, set the expectation during the sales process: let customers know you rely on reviews to grow and keep costs down, and that you will ask if they are happy.",
+        "Then ask in person when the job is done. A direct, friendly request works better than any tool."
+      ]
+    },
+    {
+      "id": "process",
+      "heading": "Create a process, online and offline",
+      "paragraphs": [
+        "Make asking part of how every job ends, not something someone remembers to do."
+      ],
+      "bullets": [
+        "Ask in person at the end of the job or at pickup.",
+        "Send a text and email with a direct link to your review page.",
+        "Include a printed card or postcard with a QR code.",
+        "Follow up a few days later if they have not left one yet.",
+        "Personalize each request with their name and what you did for them."
+      ],
+      "prompt": {
+        "label": "Review request messages",
+        "text": "Using my Company OS for voice, write a review request set: a script to ask in person at the end of a job, a text message, an email, a one-day reminder and a final friendly follow-up. Personalize with [first name] and [service]. Include my review link placeholder. Keep the text under 160 characters."
+      }
+    },
+    {
+      "id": "automate",
+      "heading": "Automate and listen",
+      "paragraphs": [
+        "Automate the requests in your CRM so every customer gets asked on time. A short feedback question first can help you catch problems early and fix them.",
+        "Follow the platforms' rules: ask every customer for a review, not just the ones you expect to be happy, and never offer incentives for positive reviews."
+      ]
+    },
+    {
+      "id": "use-reviews",
+      "heading": "Put your reviews to work",
+      "paragraphs": [
+        "Share reviews in organic posts and paid ads. Combine several into a short video. Show them to prospects who visited your site but have not bought yet, using separate prospect and customer lists.",
+        "Then reactivate past customers: share what is new and invite them back, and ask for a review if they have not left one."
+      ],
+      "prompt": {
+        "label": "Reviews into marketing",
+        "text": "Here are some of my recent reviews: [paste]. Using my Company OS, turn them into: 3 social posts, a short script for a review highlight video, a website testimonial section with headings, and one retargeting ad for people who visited but did not book. Use the customers' words and do not change their meaning."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Count reviews earned per month and how many customers were actually asked.",
+    "optimize": "Make the ask part of every job and automate the follow-up in your CRM.",
+    "measure": "Track ask rate, review rate, average rating and map pack ranking.",
+    "refill": "Let happy customers sell for you so you spend less time convincing new ones."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "When should I ask for a review?",
+      "a": "Set the expectation during the sale, ask in person when the job is done, and follow up by text or email within a day or two."
+    },
+    {
+      "q": "Do reviews help local SEO?",
+      "a": "Yes. Search engines consider how many reviews you have and how often you earn them when ranking local businesses."
+    },
+    {
+      "q": "Can I only ask happy customers for reviews?",
+      "a": "No. Platforms like Google do not allow filtering who gets asked. Ask everyone, and use feedback to fix problems."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/12-proven-ways-to-get-more-reviews/",
+  "fromTranscript": true
+}

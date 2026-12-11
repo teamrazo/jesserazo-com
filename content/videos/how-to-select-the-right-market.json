@@ -1,0 +1,94 @@
+{
+  "slug": "how-to-select-the-right-market",
+  "title": "How to Select the Right Market for Your Business",
+  "description": "Why niching down makes marketing clearer and cheaper, and how to pick a market that is hungry for what you offer, growing, and easy to reach.",
+  "category": "Offers and Sales",
+  "published": "2023-04-18",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "j4u60hi97Ok" },
+  "durationMinutes": 9,
+  "intro": [
+    "Many owners say, \"I can serve everybody.\" Maybe you can. But marketing to everybody is harder to write and far more expensive to run.",
+    "In this training I talk about market selection and niching down within a market. It is one of the lessons I wish I had learned earlier, because the market you choose matters more than almost anything else about your offer."
+  ],
+  "takeaways": [
+    "It is much easier to write for one ideal customer than for the masses.",
+    "Reaching a focused audience costs far less than reaching everyone.",
+    "The most important factor in an offer's success is a crowd that is hungry for it.",
+    "Prove a model in one niche, then scale it.",
+    "Choose markets that are growing and need you in good times and bad."
+  ],
+  "sections": [
+    {
+      "id": "communication",
+      "heading": "Clear messages come from a clear customer",
+      "paragraphs": [
+        "Ads, emails, posts and videos all have one job: grab the right person's attention. That is much easier when you write for one specific ideal customer than when you try to speak to everyone.",
+        "When you know who you serve, you can name their problems in their own words. That is what makes them stop and listen."
+      ]
+    },
+    {
+      "id": "cost",
+      "heading": "Focus costs less",
+      "paragraphs": [
+        "The cost of getting in front of people grows with the size of your target. Local, national or international, the wider you aim, the more you pay to be seen.",
+        "Even if you have deep pockets, start narrow. Prove the model, learn from the results, and build something that can scale over time."
+      ]
+    },
+    {
+      "id": "hungry-crowd",
+      "heading": "Find a hungry crowd",
+      "paragraphs": [
+        "Ask a room what makes an offer succeed and you will hear location, quality, price, features and bonuses. Those matter. But the biggest factor is a crowd that is hungry for what you provide.",
+        "Think of the food stand outside a stadium. The food is ordinary and the prices are high, but it sells out, because the people walking by are hungry and ready to buy. Choose your market the same way."
+      ],
+      "prompt": {
+        "label": "Score your markets",
+        "text": "Using my Company OS, list 5 markets or niches I could focus on. Score each from 1 to 10 on: how urgently they need what we offer, their ability to pay, how easy they are to reach, whether the market is growing, and how well our past results prove we can help them. Recommend one to focus on first and explain why."
+      }
+    },
+    {
+      "id": "durable-markets",
+      "heading": "Choose markets that last",
+      "paragraphs": [
+        "Some markets shrink while others grow. Look for industries that people need in good times and bad. For us, automotive and healthcare have been steady, because people keep driving and keep needing care.",
+        "In a market that is shrinking, customer lifecycle automation helps you keep and grow the customers you already have, while you test the next market."
+      ]
+    },
+    {
+      "id": "niche-down",
+      "heading": "Niche down inside your market",
+      "paragraphs": [
+        "Once you pick a market, go one step narrower: a type of business, a service, a location. Build your message, offer and campaigns for that one ideal customer, then expand once it works.",
+        "This is also how you roll out something new. Launch to the niche most likely to say yes, learn fast, then widen the circle."
+      ],
+      "prompt": {
+        "label": "Ideal customer profile",
+        "text": "Write an ideal customer profile for [chosen niche] using my Company OS. Include: who they are, what they want, the top 5 problems they face, what they have already tried, where they spend time online, and the exact words they use to describe their problem. Then write 3 ad headlines aimed only at them."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "List who actually bought from you last year and which customers were the easiest and most profitable to serve.",
+    "optimize": "Pick one niche and rebuild your message and offer around that ideal customer.",
+    "measure": "Compare cost per lead and close rate for the niche against your general marketing.",
+    "refill": "Spend the time you stop wasting on poor-fit leads on the customers who value you most."
+  },
+  "inlineOffer": "coach",
+  "faq": [
+    {
+      "q": "Won't niching down limit my business?",
+      "a": "It focuses it. You can still serve others, but your marketing speaks to one ideal customer, which makes it clearer and cheaper. Expand once the model works."
+    },
+    {
+      "q": "What is the most important factor in a successful offer?",
+      "a": "A market that is hungry for what you provide. A great offer to people who do not want it will struggle."
+    },
+    {
+      "q": "How do I know if a market is a good choice?",
+      "a": "Look for urgent need, ability to pay, easy reach, steady or growing demand, and proof that you can deliver results for them."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/how-to-select-the-right-market/",
+  "fromTranscript": true
+}

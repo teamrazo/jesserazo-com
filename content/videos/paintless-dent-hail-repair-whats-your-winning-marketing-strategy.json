@@ -1,0 +1,92 @@
+{
+  "slug": "paintless-dent-hail-repair-whats-your-winning-marketing-strategy",
+  "title": "Marketing Strategy for Paintless Dent and Hail Repair Shops",
+  "description": "Lessons from a strategy call with a dent and hail repair owner: reuse repair videos across social, website and ads, build showcase pages, and publish daily.",
+  "category": "Local Marketing and SEO",
+  "published": "2022-01-16",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "Y-DbPlShTdM" },
+  "durationMinutes": 25,
+  "intro": [
+    "Starting a business is like launching a jet off a carrier deck. It takes a lot of thrust to get in the air, but once you are flying, it is hard to beat.",
+    "This training is a recorded strategy call with the owner of a paintless dent and hail repair company. We meet weekly with clients because execution is the differentiator, and small weekly goals add up. Here are the lessons, so you can use them in your own shop."
+  ],
+  "takeaways": [
+    "Repair videos are some of your best marketing. Use them everywhere, not just on Facebook.",
+    "Promoted posts are an inexpensive way to get videos in front of local people.",
+    "Build a repair showcase and a customer review showcase on your website.",
+    "Turn your best content into cornerstone pages that keep working.",
+    "Publish a little every day and build week to week."
+  ],
+  "sections": [
+    {
+      "id": "videos",
+      "heading": "Get more from every repair video",
+      "paragraphs": [
+        "The owner had been sharing repair videos on Facebook and boosting a few with promoted posts. That is a great start. The next step is to use the same videos in more places.",
+        "Put them on your website, upload them to YouTube, and use them in ads. The same video can build organic reach and improve the results of paid campaigns."
+      ]
+    },
+    {
+      "id": "showcases",
+      "heading": "Build showcase pages",
+      "paragraphs": [
+        "Organize your website content into categories: a repair showcase with before and after videos and photos, and a customer review showcase with video and written reviews.",
+        "These pages become proof that keeps working long after the post is gone from social feeds. They are online assets that pay dividends into the future."
+      ],
+      "prompt": {
+        "label": "Repair showcase post",
+        "text": "Using my Company OS, write a repair showcase entry for a job we just finished: [vehicle type, damage, repair, time it took]. Include a headline, a 100-word description of the problem and the fix in plain language, alt text for before and after photos, and a short call to action to get a free estimate."
+      }
+    },
+    {
+      "id": "visibility",
+      "heading": "Five places to drive visibility",
+      "paragraphs": [
+        "Spread each piece of content across the channels your customers use."
+      ],
+      "bullets": [
+        "Social media posts, with promoted posts for your best videos.",
+        "YouTube, for search and for video ads.",
+        "Your website, in showcase and service pages.",
+        "Your Google Business Profile and directory pages.",
+        "Local news and media when you have a story, like a big hail event."
+      ]
+    },
+    {
+      "id": "daily",
+      "heading": "Create and publish a little every day",
+      "paragraphs": [
+        "Repair shops are busy, so make content part of the job. Capture before and after footage on every vehicle and ask happy customers for a short review at pickup.",
+        "Then publish a little every day. Consistency keeps your brand top of mind for the next storm."
+      ],
+      "prompt": {
+        "label": "Storm response content plan",
+        "text": "A hail storm just hit [city]. Using my Company OS, give me a 7-day content plan: what to post each day on social, Google Business Profile and YouTube, one promoted post idea, a short pitch for local news, and a landing page headline for storm repairs. Keep claims accurate and avoid pressure tactics."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Count the repair videos and reviews you have, and where each one is published today.",
+    "optimize": "Build showcase pages, make footage capture part of every job, and reuse each video in every channel.",
+    "measure": "Track video views, estimate requests and booked repairs by channel.",
+    "refill": "Spend more time in the shop while your content keeps bringing in work."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "How should a dent repair shop market itself?",
+      "a": "Show your work. Before and after videos, customer reviews and showcase pages, shared across social, YouTube, your website and your Google profile."
+    },
+    {
+      "q": "Are promoted posts worth it?",
+      "a": "They are an inexpensive way to put your best videos in front of local people. Use them on content that already performs well."
+    },
+    {
+      "q": "What is a repair showcase page?",
+      "a": "A page on your website with before and after videos and photos of real repairs, organized so visitors can see your quality."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/paintless-dent-hail-repair-whats-your-winning-marketing-strategy/",
+  "fromTranscript": true
+}

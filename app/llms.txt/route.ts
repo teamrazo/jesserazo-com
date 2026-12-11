@@ -1,4 +1,5 @@
 import { LINKS, PATHS, PILLARS, SITE, TIMEBACK, VALUES } from "@/lib/site";
+import { allVideos } from "@/lib/videos";
 
 export const dynamic = "force-static";
 
@@ -37,6 +38,10 @@ ${VALUES.map((v) => `- ${v.name}: ${v.body}`).join("\n")}
 - [My Story](${SITE.url}/about): from Operator to Architect, faith foundation, family, values.
 - [Work with Jesse](${SITE.url}/work-with-jesse): who it is for, the process, application, FAQ.
 - [Legacy](${SITE.url}/legacy): legacy vision and the Legacy Fund (10% of top-line revenue given forward).
+- [Video Training](${SITE.url}/videos): free trainings with write-ups, AI playbook prompts and TimeBACK System plans.
+
+## Video trainings
+${allVideos().map((v) => `- [${v.title}](${SITE.url}/videos/${v.slug}): ${v.description}`).join("\n")}
 
 ## Related
 - [RazoRSharp Networks](${LINKS.rsn})

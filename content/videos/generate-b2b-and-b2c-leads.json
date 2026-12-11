@@ -1,0 +1,86 @@
+{
+  "slug": "generate-b2b-and-b2c-leads",
+  "title": "3 Steps to Generate B2B and B2C Leads on LinkedIn",
+  "description": "Start with hot traffic, build a Dream 100 list of partners who already serve your ideal customer, and use LinkedIn content and outreach to turn connections into leads.",
+  "category": "Offers and Sales",
+  "published": "2023-03-24",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "0FDl4QrkN2c" },
+  "durationMinutes": 10,
+  "intro": [
+    "LinkedIn connections do not turn into leads on their own. Most people collect connections and wait. The ones who get results work in a clear order.",
+    "In this training I share the three steps we use to generate leads on LinkedIn for both business and consumer offers: start with the people who already know you, build a Dream 100 of partners, then reach out with content and personal messages."
+  ],
+  "takeaways": [
+    "There are three kinds of traffic: hot, warm and cold. Start with hot.",
+    "Re-engage past customers, friends and your network before anyone else.",
+    "Build a Dream 100: non-competing businesses and people who already reach your ideal customer.",
+    "Share expert content and engage with your network so people know what you do.",
+    "Turn partners into a referral community with reciprocity."
+  ],
+  "sections": [
+    {
+      "id": "hot-traffic",
+      "heading": "Step 1: Start with hot traffic",
+      "paragraphs": [
+        "Hot traffic is people who already have a relationship with you: past customers, friends, family and your existing connections. They are the easiest to reach and the most likely to respond.",
+        "Re-engage them first. Tell them what you are working on, ask for reviews and referrals, and invite them back. Maximize this group before you spend a dollar on cold traffic."
+      ]
+    },
+    {
+      "id": "dream-100",
+      "heading": "Step 2: Build your Dream 100",
+      "paragraphs": [
+        "Your Dream 100 is a list of non-competing businesses and influential people who already have a following of your ideal customers. A partnership with one of them can reach more of the right people than months of cold ads.",
+        "LinkedIn makes this easier. Use search filters for industry, job title and location to find decision-makers and partners. For consumer offers, look for groups and communities where your customers gather."
+      ],
+      "prompt": {
+        "label": "Dream 100 list",
+        "text": "Using my Company OS, describe my ideal customer, then list 20 types of non-competing businesses or roles that already serve them. For each, explain what we could offer them in return (a referral, content, a joint training) and give a LinkedIn search I can run to find them."
+      }
+    },
+    {
+      "id": "content-outreach",
+      "heading": "Step 3: Content and personal outreach",
+      "paragraphs": [
+        "Make your profile and company page clear about who you help and how, with case studies, testimonials and relevant credentials. Then share expert content that addresses your audience's real problems.",
+        "Engage, do not just post. Reply to comments, join discussions and offer insight in groups. When you reach out to a Dream 100 contact, personalize the message: mention a shared connection, a recent post or a common interest."
+      ],
+      "prompt": {
+        "label": "Personal outreach message",
+        "text": "Write a short LinkedIn connection message and a follow-up message to [name, role, company] using my Company OS for voice. Reference [their recent post or shared connection], explain in one sentence how we serve the same customers without competing, and suggest one simple way to help each other. Under 300 characters for the first message."
+      }
+    },
+    {
+      "id": "referral-community",
+      "heading": "Grow a referral community",
+      "paragraphs": [
+        "The best Dream 100 relationships become two-way. Share their content, refer them business and feature them in your trainings. Reciprocity builds a referral community that keeps sending warm leads.",
+        "Once that foundation is solid, paid ads and cold outreach work better too, because people can see your proof and your partners."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "List your hot contacts and current partners, and how many leads each group sent you last quarter.",
+    "optimize": "Build your Dream 100 list and set up saved messages and reminders for outreach.",
+    "measure": "Track connections accepted, replies, partner referrals and leads per week.",
+    "refill": "Spend the time saved on conversations with the partners who send the most business."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "Does LinkedIn work for consumer (B2C) businesses?",
+      "a": "Yes, especially through partners. Find businesses and people who already serve your customers, and use groups and communities where they gather."
+    },
+    {
+      "q": "What is a Dream 100?",
+      "a": "A list of the top non-competing businesses and influential people who already reach your ideal customers. Partnering with them puts you in front of warm audiences."
+    },
+    {
+      "q": "Why start with hot traffic?",
+      "a": "People who already know you respond faster and cost nothing to reach. They also bring the reviews and referrals that make the rest of your marketing work."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/generate-b2b-and-b2c-leads/",
+  "fromTranscript": true
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "develop-online-assets-optimized-for-performance-security-and-search",
+  "title": "How to Plan a Website Project: Four Buckets and Location-Based Business Pages",
+  "description": "Organize a website project into four buckets, then plan business pages for your primary market, surrounding areas and every location you serve.",
+  "category": "Websites and Tech",
+  "published": "2022-10-12",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "1WmGfW4XfcI" },
+  "durationMinutes": 12,
+  "intro": [
+    "I am not the most organized person by nature. I tend to move on intuition. But on any website project of real size, having a plan from the start is what makes the investment pay off.",
+    "In this training I share the four buckets we use to organize web projects, then go deeper on the last one: business pages, and how to plan them around your markets and locations."
+  ],
+  "takeaways": [
+    "Plan before you build, especially when several people work on the site.",
+    "Bucket 1: brand and story pages, plus the site structure and layout.",
+    "Bucket 2: trust and credibility that helps people move forward.",
+    "Bucket 3: terms, conditions and compliance, including data use and accessibility.",
+    "Bucket 4: business pages for your primary market, nearby markets and each location."
+  ],
+  "sections": [
+    {
+      "id": "brand",
+      "heading": "Bucket 1: Brand and story pages",
+      "paragraphs": [
+        "Home, about, profiles and contact. These hold the hard facts about your company and where you are located.",
+        "This is also where we set the foundation: brand colors, page layout, site structure, menus, header and footer, and whether the site is built for a local, national or global market."
+      ]
+    },
+    {
+      "id": "trust",
+      "heading": "Bucket 2: Trust and credibility",
+      "paragraphs": [
+        "Case studies, reviews, testimonials, accreditations, awards, your cause, your mission and your core values. Gather everything that builds trust in your company and brand, then use it on every page where people make a decision."
+      ]
+    },
+    {
+      "id": "compliance",
+      "heading": "Bucket 3: Terms, conditions and compliance",
+      "paragraphs": [
+        "Terms and conditions, return policies for online sales, data use policies and cookie consent, including how visitors can manage or remove their data. And accessibility compliance under the ADA.",
+        "You do not want to build a successful business and then take on liability because the website was not compliant."
+      ]
+    },
+    {
+      "id": "business-pages",
+      "heading": "Bucket 4: Business pages built for your markets",
+      "paragraphs": [
+        "Business pages are where you market your products and services. Each one is optimized for your target market, a product or service, and the offer behind it.",
+        "For local businesses, location matters. You have a primary market, surrounding markets within the radius you serve, and possibly several locations. Plan pages for each combination that matters, starting with your highest-value services in your primary market."
+      ],
+      "prompt": {
+        "label": "Location page plan",
+        "text": "Using my Company OS, plan the business pages for my website. My primary market is [city], I also serve [nearby areas], and my main services are listed in my Company OS. Create a table of pages (service plus location) with the page title, main search phrase and priority. Recommend the first 10 to build and explain how to keep each page unique."
+      }
+    },
+    {
+      "id": "performance-security-search",
+      "heading": "Build for performance, security and search",
+      "paragraphs": [
+        "Every page in every bucket should be mobile friendly, fast, secure and structured so search engines and AI tools can understand it. That is what turns a website into an asset that pays your company a dividend over time.",
+        "With the structure in place, the messaging work comes next: what to say on each page to turn visitors into customers."
+      ],
+      "prompt": {
+        "label": "Website project plan",
+        "text": "Create a website project plan using the four buckets: brand and story, trust and credibility, terms and compliance, and business pages. Using my Company OS, list the pages in each bucket, the content and assets needed, who owns each piece, and the order to build them. Include a final check for mobile, speed, security and structured data."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "List the pages you have in each of the four buckets and which markets and services lack a page.",
+    "optimize": "Plan and build business pages for your top services in your primary market first.",
+    "measure": "Track leads and calls by business page and by market.",
+    "refill": "Use the time a clear plan saves to create content for your next market."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "How should I organize a website project?",
+      "a": "Use four buckets: brand and story pages, trust and credibility, terms and compliance, and business pages. Plan each one before you build."
+    },
+    {
+      "q": "Do I need a page for every city I serve?",
+      "a": "Start with your primary market and highest-value services, then add pages for surrounding areas and locations where you want to be found, keeping each page useful and unique."
+    },
+    {
+      "q": "What compliance pages does a website need?",
+      "a": "Terms and conditions, a privacy or data use policy, cookie consent, return policies if you sell online, and an accessibility statement."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/develop-online-assets-optimized-for-performance-security-and-search-2/",
+  "fromTranscript": true
+}

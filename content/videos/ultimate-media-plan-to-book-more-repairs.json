@@ -1,0 +1,92 @@
+{
+  "slug": "ultimate-media-plan-to-book-more-repairs",
+  "title": "The Media Plan That Books More Repairs: Lessons From a Real Strategy Call",
+  "description": "Lessons from a live strategy call with an auto repair shop: plan for seasons, send a monthly newsletter, capture video reviews, and give every project an owner.",
+  "category": "Local Marketing and SEO",
+  "published": "2024-07-31",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "EVC6ZpWupzQ" },
+  "durationMinutes": 30,
+  "intro": [
+    "This training is a real strategy call with the owner of an auto repair and collision shop. We talk while he works on a car, which is how most owners actually run their business.",
+    "The conversation covers the things that decide whether a repair shop stays booked: seasons, staying in front of past customers, reviews, and who owns each project. Here are the lessons, so you can apply them to your own shop or service business."
+  ],
+  "takeaways": [
+    "Demand is seasonal. Plan your media for the slow months, not just the busy ones.",
+    "A monthly newsletter keeps your brand in front of past customers and nudges the ones who are putting off a repair.",
+    "Video reviews with before and after footage are some of the most persuasive content a shop can have.",
+    "Every marketing project needs one owner. Without one, it stalls when the shop gets busy.",
+    "Capture footage as part of the job, not as an extra task."
+  ],
+  "sections": [
+    {
+      "id": "seasons",
+      "heading": "Plan for the seasons",
+      "paragraphs": [
+        "In every state we work in, from California to Texas to Florida to Indiana, repair shops say the same thing: when it gets cold, demand dries up. When it warms up, the jobs come back in a rush.",
+        "People go into survival mode in bad weather. They do not want to be without their car or in a rental they don't trust. So they wait. Your media plan should expect that. Build awareness during the slow months so you are the first call when people are ready."
+      ]
+    },
+    {
+      "id": "newsletter",
+      "heading": "Stay in front of past customers",
+      "paragraphs": [
+        "A monthly newsletter is a simple, low-pressure way to stay top of mind. In this case it went out with no complaints and no unsubscribes, and plenty of people opened it.",
+        "Many of those readers have a repair they keep putting off. A friendly monthly note is often the nudge that gets them to call and schedule. Theme it to the season, send it around mid-month, and keep it useful."
+      ],
+      "prompt": {
+        "label": "Seasonal newsletter",
+        "text": "Write a short monthly newsletter for my repair business for [month], using my Company OS for voice. Include: a seasonal tip for car owners, one before-and-after story from our shop (no customer names), a reminder of what we fix, and one clear call to schedule. Keep it under 250 words with a friendly subject line."
+      }
+    },
+    {
+      "id": "video-reviews",
+      "heading": "Turn every job into proof",
+      "paragraphs": [
+        "Video reviews from happy customers are powerful, especially with before and after footage of the vehicle. A short clip of the damage, the repair and the finished result tells the whole story.",
+        "The trick is to capture footage as part of the workflow. Shoot B-roll on every car when it comes in and when it goes out. Then, when a customer is happy at pickup, you already have what you need for the review."
+      ],
+      "bullets": [
+        "Shoot the damage when the car arrives.",
+        "Capture a few seconds of the repair in progress.",
+        "Film the finished car and ask for a short review at pickup.",
+        "Post it to your site, Google profile and social channels."
+      ]
+    },
+    {
+      "id": "project-owner",
+      "heading": "Give every project one owner",
+      "paragraphs": [
+        "The biggest problem on this call was not ideas. It was ownership. The shop got busy, the person asked to capture video got pulled into other work, and nobody made sure it happened. A perfect opportunity came and went.",
+        "Every marketing project needs one person whose job is to make sure it gets done, with a simple game plan for each car. That can be someone on the team, a contractor with film experience, or an automated reminder. What matters is that it does not depend on someone remembering."
+      ],
+      "prompt": {
+        "label": "Project owner checklist",
+        "text": "Create a one-page checklist for the person who owns video reviews at my shop. Include: what to film on every car at drop-off and pickup, how to ask for a review, where to save the files, how often to post, and a weekly 10-minute report they send me. Use my Company OS for our tools and tone."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "List every marketing task that stalls when the shop gets busy, and note who owns each one today.",
+    "optimize": "Systematize one each week: assign an owner, write the checklist, and automate the reminders.",
+    "measure": "Track reviews captured per week, newsletter opens and calls, and bookings in slow months versus last year.",
+    "refill": "Spend the time you win on the work in the bay and the customers at the counter."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "Why do repair shops slow down in winter?",
+      "a": "In bad weather people go into survival mode and put off repairs so they are not without their car. Planning media for the slow months keeps you top of mind for when they are ready."
+    },
+    {
+      "q": "Is a monthly newsletter worth it for a local shop?",
+      "a": "Yes. It is low cost, keeps your name in front of past customers, and nudges people who have been putting off a repair to call you."
+    },
+    {
+      "q": "How do I get more video reviews?",
+      "a": "Make footage part of every job: film at drop-off and pickup, then ask happy customers for a short review at the counter. Give one person ownership of the process."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/ultimate-media-plan-to-book-more-repairs/",
+  "fromTranscript": true
+}

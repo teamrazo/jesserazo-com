@@ -1,0 +1,91 @@
+{
+  "slug": "customer-lifecycle-automation-what-to-do-next",
+  "title": "Customer Lifecycle Automation: What to Do Next",
+  "description": "Confusion kills execution. How to pick your next step by finding the constraint in lead generation, customer acquisition or retention, then fixing that first.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2022-09-17",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "IfR-T7Q87bY" },
+  "durationMinutes": 20,
+  "intro": [
+    "Confusion is the killer of execution. You do not win in your market by consuming more information. You win by knowing your next step, building a strong team and executing better than your competition.",
+    "In this training I share how we remove the confusion about what to do next for our clients. We look for the constraint limiting growth, in one of three areas, and fix that first."
+  ],
+  "takeaways": [
+    "Growth stalls at a constraint. Find it before adding anything new.",
+    "Look in three areas: lead generation, customer acquisition, and retention and re-engagement.",
+    "Lead generation starts with knowing exactly who you serve and their challenges.",
+    "Communicate with empathy so prospects feel understood.",
+    "Make retention more human and more personal, even when it is automated."
+  ],
+  "sections": [
+    {
+      "id": "constraint",
+      "heading": "Find the constraint",
+      "paragraphs": [
+        "Every business has one area holding back the rest. Adding more effort everywhere else does not help until that constraint is removed.",
+        "We look in three places. Which one is weakest decides what you do next."
+      ],
+      "bullets": [
+        "Lead generation: are enough of the right prospects finding you?",
+        "Customer acquisition: are you converting them effectively?",
+        "Retention and re-engagement: are customers buying again and referring others?"
+      ],
+      "prompt": {
+        "label": "What to do next",
+        "text": "Using my Company OS and these numbers [leads per month, close rate, repeat or referral rate], tell me which of the three areas is my biggest constraint: lead generation, customer acquisition or retention. Explain why, then give me the next three actions to remove it, in order, with what to measure for each."
+      }
+    },
+    {
+      "id": "lead-generation",
+      "heading": "Lead generation: target, then attract",
+      "paragraphs": [
+        "The first step is targeting: know exactly who your ideal customer is and what challenges they face. That makes every message clearer.",
+        "The second step is attracting them by speaking to those challenges with empathy, so they feel you understand them, and showing a clear way to overcome them. Then track where leads come from so you know what works."
+      ]
+    },
+    {
+      "id": "acquisition",
+      "heading": "Customer acquisition: convert more of the right people",
+      "paragraphs": [
+        "If leads come in but do not buy, look at the process. How fast do you respond? Is the offer clear? Is there a consistent follow-up?",
+        "Mapping the steps from first contact to closed sale usually shows exactly where people drop off. Fix the steps and the sales cycle gets shorter."
+      ]
+    },
+    {
+      "id": "retention",
+      "heading": "Retention: more human, more personal",
+      "paragraphs": [
+        "Retention is where you maximize the value of each customer and earn referrals and repeat business. It is also where automation can feel cold if you are not careful.",
+        "Use what you know about each customer to personalize messages. Write the way you talk. Automation should make it possible to stay in touch with everyone, not make everyone feel like a number."
+      ],
+      "prompt": {
+        "label": "Humanize your follow-up",
+        "text": "Here is one of my automated customer emails: [paste]. Rewrite it using my Company OS for voice so it sounds like a real person: shorter sentences, one personal detail field (such as their name and what they bought), a genuine question, and a single next step. Keep it under 120 words."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Measure leads, close rate and repeat business to find which of the three areas is the constraint.",
+    "optimize": "Focus all improvement on the constraint until it is no longer the weakest area.",
+    "measure": "Review the three numbers monthly to see if the constraint has moved.",
+    "refill": "Spend the clarity and time you gain on execution, not more research."
+  },
+  "inlineOffer": "coach",
+  "faq": [
+    {
+      "q": "How do I know what to work on next in my business?",
+      "a": "Find the constraint. Compare lead generation, customer acquisition and retention, and fix the weakest one first."
+    },
+    {
+      "q": "Can automated messages still feel personal?",
+      "a": "Yes. Write the way you talk, use what you know about each customer, and ask real questions."
+    },
+    {
+      "q": "Why does confusion slow businesses down?",
+      "a": "Without a clear next step, teams spread effort across too many things. A single focus makes execution faster and better."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/customer-lifecycle-automation-what-to-do-next/",
+  "fromTranscript": true
+}

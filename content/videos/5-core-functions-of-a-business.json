@@ -1,0 +1,99 @@
+{
+  "slug": "5-core-functions-of-a-business",
+  "title": "The 5 Core Functions of a Business, and How to Automate Each One",
+  "description": "Lead generation, nurturing, sales and acquisition, fulfillment, and retention and ascension: the five core functions every business runs, and where to focus first.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2023-02-13",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "08_iodUDLeA" },
+  "durationMinutes": 9,
+  "intro": [
+    "Every business, whatever it sells, runs the same five core functions. When one of them breaks, growth stalls, no matter how good the others are.",
+    "In this training I walk through the five functions and how they map to customer lifecycle automation. It came from a conversation with a client about where to focus, and it gives you a simple way to find the constraint in your own business."
+  ],
+  "takeaways": [
+    "The five core functions are lead generation, nurturing, sales and acquisition, fulfillment, and retention and ascension.",
+    "Find the weakest function. That is the constraint holding back growth.",
+    "Most leads do not buy on the first touch, so nurturing matters as much as lead generation.",
+    "Remarketing (email, text, mail) and retargeting (ads) keep you in front of prospects.",
+    "Each function can be automated so it runs the same way every time."
+  ],
+  "sections": [
+    {
+      "id": "framework",
+      "heading": "From three steps to five",
+      "paragraphs": [
+        "Customer lifecycle automation started as a three-step framework: lead generation, customer acquisition and customer retention. Over time we made it more specific, because that is how we actually help clients. Five functions give each project a clear focus.",
+        "Think of them as a chain. Your business can only grow as fast as its weakest link."
+      ],
+      "prompt": {
+        "label": "Find your constraint",
+        "text": "Using my Company OS, rate my business from 1 to 10 on each of the five core functions: lead generation, lead nurturing, sales and acquisition, fulfillment and delivery, retention and ascension. For each, list what we do today, what breaks, and what is done by hand. Then name the single biggest constraint and three steps to fix it."
+      }
+    },
+    {
+      "id": "lead-generation",
+      "heading": "1. Lead generation",
+      "paragraphs": [
+        "A predictable, scalable way to generate leads for your sales team builds both profit and stability. Without it, revenue depends on luck and referrals."
+      ]
+    },
+    {
+      "id": "nurturing",
+      "heading": "2. Lead nurturing",
+      "paragraphs": [
+        "Not every lead buys on the first call or email. Nurturing keeps you in touch until they are ready.",
+        "Remarketing covers channels you own, like email, text and direct mail. Retargeting uses digital ads to reach people who already engaged with your brand. Use both."
+      ]
+    },
+    {
+      "id": "sales",
+      "heading": "3. Sales and customer acquisition",
+      "paragraphs": [
+        "Once leads are coming in and being nurtured, the focus moves to converting them. A clear offer, a simple path to book or buy, and consistent follow-up turn interest into customers."
+      ]
+    },
+    {
+      "id": "fulfillment",
+      "heading": "4. Fulfillment and delivery",
+      "paragraphs": [
+        "Delivering what you promised, on time, every time. This is where reputation is built. Checklists, playbooks and automated updates keep quality steady as you grow."
+      ]
+    },
+    {
+      "id": "retention",
+      "heading": "5. Retention and ascension",
+      "paragraphs": [
+        "Keeping customers, growing the relationship and earning reviews, referrals and repeat business. This is often the most profitable function, and the most neglected.",
+        "When all five functions run well and are automated, the business stops depending on the owner to push every step."
+      ],
+      "prompt": {
+        "label": "Automate one function",
+        "text": "Pick the weakest of my five core functions from my Company OS. Design an automation for it: the trigger, each step (email, text, task, reminder), who owns it, and how we will know it is working. Keep it simple enough to set up in one afternoon in my CRM."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Score each of the five functions and mark where work is done by hand or depends on you.",
+    "optimize": "Fix and automate the weakest function first, then move to the next.",
+    "measure": "Track one number per function: leads, nurture engagement, close rate, on-time delivery and repeat rate.",
+    "refill": "Use the hours you get back to lead the business instead of pushing every step."
+  },
+  "inlineOffer": "timeback-audit",
+  "faq": [
+    {
+      "q": "What are the five core functions of a business?",
+      "a": "Lead generation, lead nurturing, sales and customer acquisition, product or service fulfillment, and customer retention and ascension."
+    },
+    {
+      "q": "Which function should I focus on first?",
+      "a": "The weakest one. It is the constraint that limits growth, no matter how strong the others are."
+    },
+    {
+      "q": "What is the difference between remarketing and retargeting?",
+      "a": "Remarketing uses channels you own, like email, text and mail. Retargeting uses ads to reach people who already engaged with your brand."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/5-core-functions-of-a-business/",
+  "fromTranscript": true
+}
