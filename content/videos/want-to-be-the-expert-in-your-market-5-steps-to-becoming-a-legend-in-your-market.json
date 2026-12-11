@@ -1,0 +1,91 @@
+{
+  "slug": "want-to-be-the-expert-in-your-market-5-steps-to-becoming-a-legend-in-your-market",
+  "title": "Become the Expert in Your Market: The 5-Step Local Legend Method",
+  "description": "The five steps to being seen as the expert in your market: client targeting, offer creation, media planning, ad strategy and retargeting, plus how to measure progress.",
+  "category": "Local Marketing and SEO",
+  "published": "2022-04-26",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "vuFhK5a-lAM" },
+  "durationMinutes": 20,
+  "intro": [
+    "When prospects see you as the expert, sales get easier. Trust is already there, price matters less, and your team spends less time convincing people.",
+    "In this training I walk through the Local Legend Marketing Method, our five-step framework for building a brand around your expertise and using it to streamline sales and marketing. Not everyone wants to be the face of their company, and that is fine. The framework works for the brand too."
+  ],
+  "takeaways": [
+    "Being seen as the expert reduces sales friction and supports better pricing.",
+    "Step 1: client targeting. Know exactly who you serve.",
+    "Step 2: offer creation. Build an offer that is easy to say yes to.",
+    "Step 3: media planning and production. Show your expertise consistently.",
+    "Steps 4 and 5: ad strategy and retargeting, then measure and test fast."
+  ],
+  "sections": [
+    {
+      "id": "why-expert",
+      "heading": "Why being the expert matters",
+      "paragraphs": [
+        "Prospects buy from people they trust. When you are known as the expert in your niche, they arrive already believing you can help. That supports your sales team, shortens the sales cycle and makes it easier to charge what you are worth."
+      ]
+    },
+    {
+      "id": "five-steps",
+      "heading": "The five steps",
+      "paragraphs": [
+        "Each step builds on the one before it."
+      ],
+      "bullets": [
+        "Client targeting: define your ideal customer and their challenges.",
+        "Offer creation: package a solution that is clear, valuable and low risk.",
+        "Media planning and production: create content about your work, your customers and what they need to know.",
+        "Ad strategy: put the right content in front of the right people, simply.",
+        "Retargeting: re-engage prospects who have not said yes yet and stay top of mind."
+      ],
+      "prompt": {
+        "label": "Five-step snapshot",
+        "text": "Using my Company OS, summarize my business against the five Local Legend steps: client targeting, offer, media plan, ad strategy and retargeting. For each, write what we have today in one line, rate it 1 to 10, and give one action for the next 30 days. Start with the lowest score."
+      }
+    },
+    {
+      "id": "media",
+      "heading": "Let media show your expertise",
+      "paragraphs": [
+        "Expertise you do not share does not build a brand. Regular content about the work you do, the customers you serve and the questions they ask is what shapes how your market sees you.",
+        "If you would rather not be on camera, feature your team, your customers and your process. The goal is consistent proof that you know your field."
+      ],
+      "prompt": {
+        "label": "Expert content ideas",
+        "text": "Using my Company OS, list 20 short video or post ideas that would show our expertise to our ideal customer. Split them into: the work we do, customers we serve, and questions customers ask. Give each a hook line I could say in the first 5 seconds."
+      }
+    },
+    {
+      "id": "accelerators",
+      "heading": "Measure and test fast",
+      "paragraphs": [
+        "The final piece is acceleration: measure how each step performs and test changes in the market as quickly as you can. Look at conversions from both organic reach and paid ads.",
+        "Repeat the cycle. Each round sharpens your message and strengthens your position as the expert."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Score your business on each of the five steps and note where prospects get stuck.",
+    "optimize": "Work on the weakest step first, and systematize content creation so it happens every week.",
+    "measure": "Track leads, close rate and sales cycle length as your expert position grows.",
+    "refill": "Use the shorter sales conversations to spend more time on delivery and family."
+  },
+  "inlineOffer": "webclass",
+  "faq": [
+    {
+      "q": "How do I become known as the expert in my market?",
+      "a": "Pick a clear niche, build a strong offer, share consistent content about your work and customers, and stay in front of prospects with ads and retargeting."
+    },
+    {
+      "q": "Do I have to be on camera?",
+      "a": "No. You can feature your team, your customers and your process. Consistency matters more than who is on screen."
+    },
+    {
+      "q": "What is the Local Legend Marketing Method?",
+      "a": "Our five-step framework: client targeting, offer creation, media planning and production, ad strategy, and retargeting."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/want-to-be-the-expert-in-your-market-5-steps-to-becoming-a-legend-in-your-market/",
+  "fromTranscript": true
+}
