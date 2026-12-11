@@ -1,0 +1,92 @@
+{
+  "slug": "local-business-growth-accelerators",
+  "title": "Local Business Growth Accelerators: Direction Before Speed",
+  "description": "How local business owners can grow faster by setting direction first, avoiding shiny-object syndrome, and combining targeting, offers, media and follow-up into one system.",
+  "category": "Local Marketing and SEO",
+  "published": "2022-05-09",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "G5h_7X-rV20" },
+  "durationMinutes": 30,
+  "intro": [
+    "After years of helping local business owners, service and trade professionals and nonprofits, I have seen the same pattern. Most are not short on ideas. They are overwhelmed by them.",
+    "In this weekly kickoff call I share how we put the pieces of the Local Legend Marketing Method together into growth accelerators, starting with the most important choice: direction."
+  ],
+  "takeaways": [
+    "Two things shape growth: direction and speed. Direction matters more.",
+    "Align your GPS: goals, process and support.",
+    "Shiny-object syndrome stalls growth. Finish what you start.",
+    "Combine targeting, offers, media, ads and follow-up into one system.",
+    "Build a strong team and execute better than your competition."
+  ],
+  "sections": [
+    {
+      "id": "direction",
+      "heading": "Direction before speed",
+      "paragraphs": [
+        "When you launch, grow or scale, two things matter: the direction you are heading and how fast you move. Going fast in the wrong direction only gets you lost sooner.",
+        "So we start by aligning your GPS: your goals, the strategies, systems and processes to reach them, and the support you need along the way."
+      ],
+      "prompt": {
+        "label": "Set your direction",
+        "text": "Using my Company OS, help me set direction for the next 90 days. Ask me for my top business goal, then list the 3 strategies most likely to reach it, the systems or processes each one needs, and the support I need. Tell me what to stop doing so I can focus."
+      }
+    },
+    {
+      "id": "shiny-object",
+      "heading": "Avoid shiny-object syndrome",
+      "paragraphs": [
+        "New tactics and tools appear every week. Many owners start one, then jump to the next before the first one is finished. Nothing gets the time it needs to work.",
+        "Pick a framework and follow it. Finish the current step before adding anything new."
+      ]
+    },
+    {
+      "id": "method",
+      "heading": "Put the method together",
+      "paragraphs": [
+        "Over the previous weeks we covered each step of the Local Legend Marketing Method. Growth accelerators are what happen when you connect them into one system."
+      ],
+      "bullets": [
+        "Client targeting: know exactly who you serve.",
+        "Offer creation: give them an offer that is easy to say yes to.",
+        "Media planning: create content that educates and builds trust.",
+        "Ad strategy: put that content in front of the right people.",
+        "Retargeting and remarketing: follow up with everyone who engaged."
+      ],
+      "prompt": {
+        "label": "Growth system map",
+        "text": "Using my Company OS, map my local marketing as one system: client targeting, offer, media plan, ad strategy, and retargeting and remarketing. For each step, describe what we do today, what is missing, and one action to connect it to the next step."
+      }
+    },
+    {
+      "id": "execute",
+      "heading": "Build a team and execute",
+      "paragraphs": [
+        "Information is everywhere. What sets businesses apart is execution. Build a strong team, give them clear frameworks, and execute better than your competition, week after week.",
+        "Consistent weekly focus on marketing and growth compounds into real results."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "List every marketing project you have started and not finished, and the time each has taken.",
+    "optimize": "Choose one direction, connect your marketing steps into one system, and pause the rest.",
+    "measure": "Track weekly progress on your top goal and leads from each step of the system.",
+    "refill": "Use the time you stop spending on new tactics to finish the ones that work."
+  },
+  "inlineOffer": "webclass",
+  "faq": [
+    {
+      "q": "What is a growth accelerator?",
+      "a": "A connected system of targeting, offer, media, ads and follow-up that compounds results, instead of separate tactics run one at a time."
+    },
+    {
+      "q": "Why does direction matter more than speed?",
+      "a": "Moving fast in the wrong direction wastes time and money. Clear goals make every action count."
+    },
+    {
+      "q": "How do I stop chasing shiny objects?",
+      "a": "Pick one framework, finish the current step before adding anything new, and review progress weekly."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/local-business-growth-accelerators/",
+  "fromTranscript": true
+}
