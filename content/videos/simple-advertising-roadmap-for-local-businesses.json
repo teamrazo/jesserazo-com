@@ -1,0 +1,92 @@
+{
+  "slug": "simple-advertising-roadmap-for-local-businesses",
+  "title": "A Simple Local SEO Roadmap: Show Up When Customers Search",
+  "description": "A plain-language roadmap for local businesses to show up on Google: relevance, prominence and distance, plus directory listings, engagement and links.",
+  "category": "Local Marketing and SEO",
+  "published": "2022-05-25",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "Y-LiRVk0WLE" },
+  "durationMinutes": 15,
+  "intro": [
+    "Digital advertising can feel confusing, with a lot of mystery around how to show up online. This training cuts through it with a simple roadmap for local businesses.",
+    "I keep it in plain language and focus on Google, where most searches and many buying decisions start. The goal is to build your location authority so you show up when people near you search for what you offer."
+  ],
+  "takeaways": [
+    "Google ranks local businesses on relevance, prominence and distance.",
+    "Relevance: your profile and website clearly match what people search for.",
+    "Prominence: reviews, citations, links and engagement show you are established.",
+    "List your business accurately on free online directories.",
+    "Use social media and your website to build engagement and relevance."
+  ],
+  "sections": [
+    {
+      "id": "three-areas",
+      "heading": "The three things Google looks at",
+      "paragraphs": [
+        "For local search, Google weighs three areas. Relevance is how well your business matches the search. Prominence is how well known and trusted your business is. Distance is how far you are from the searcher, which defines your reach.",
+        "You cannot change where you are, but you can strengthen relevance and prominence across your whole service area."
+      ]
+    },
+    {
+      "id": "relevance",
+      "heading": "Build relevance",
+      "paragraphs": [
+        "Start with your Google Business Profile. Choose the right categories, list every service, write a clear description for your area, and add real photos and videos.",
+        "Make your website match: a page for each main service and location, with the same name, address and phone number as your profile. Use social media to share your work and keep your business active and relevant."
+      ],
+      "prompt": {
+        "label": "Profile relevance check",
+        "text": "Using my Company OS, check my Google Business Profile setup for relevance. My business is [name] in [city], serving [area]. List the primary and secondary categories I should use, every service to add, a 750-character description, and 5 post ideas for this month."
+      }
+    },
+    {
+      "id": "prominence",
+      "heading": "Build prominence",
+      "paragraphs": [
+        "Prominence comes from signals across the web. Reviews show customers trust you. Citations, which are listings on directories, confirm your business details. Links from other relevant sites add authority.",
+        "Claim free online directory listings and keep your name, address and phone consistent everywhere. Inconsistent details confuse search engines and customers."
+      ],
+      "bullets": [
+        "Collect reviews steadily on Google and key directories.",
+        "Claim free directory listings with consistent details.",
+        "Earn links from local partners, associations and press.",
+        "Link your pages together clearly so authority flows through your site."
+      ]
+    },
+    {
+      "id": "engagement",
+      "heading": "Increase engagement on your website",
+      "paragraphs": [
+        "When people visit your site and take action, it signals that your business is useful. Make it easy to call, get directions, book or ask a question, especially on mobile.",
+        "Answer common questions on your pages, and keep the content fresh."
+      ],
+      "prompt": {
+        "label": "Directory listing plan",
+        "text": "Using my Company OS, list the 20 most important online directories for a [type of business] in [city], including industry and local ones. Give me a consistent business name, address, phone, website, hours and a 250-character description to use on all of them."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Search for your top services in your area on your phone and note where you show up and who outranks you.",
+    "optimize": "Complete your business profile, claim directory listings and automate review requests.",
+    "measure": "Track map pack rankings, profile calls and direction requests, and reviews each month.",
+    "refill": "Use the leads organic search brings in to reduce what you spend on ads."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "How does Google rank local businesses?",
+      "a": "On relevance to the search, prominence across the web, and distance from the searcher."
+    },
+    {
+      "q": "What are citations?",
+      "a": "Listings of your business name, address and phone on directories and other sites. Consistent citations help search engines trust your details."
+    },
+    {
+      "q": "Do I need a website to rank locally?",
+      "a": "A Google Business Profile can rank on its own, but a website with service and location pages makes your business more relevant and prominent."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/simple-advertising-roadmap-for-local-businesses/",
+  "fromTranscript": true
+}
