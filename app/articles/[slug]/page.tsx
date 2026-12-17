@@ -67,6 +67,7 @@ export default async function ArticlePageView({ params }: { params: Promise<{ sl
 
   return (
     <>
+      <div className="read-progress" aria-hidden="true" />
       <article>
         {/* Hero: title and meta */}
         <header className="bg-charcoal pb-14 pt-14 md:pb-20 md:pt-20">
@@ -95,7 +96,7 @@ export default async function ArticlePageView({ params }: { params: Promise<{ sl
             <ul className="mt-4 space-y-3">
               {v.takeaways.map((t, i) => (
                 <li key={i} className="flex gap-3 text-ink">
-                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-purple" aria-hidden="true" />
+                  <span className="pop-dot mt-2 h-2 w-2 shrink-0 rounded-full bg-purple" aria-hidden="true" />
                   <span>{t}</span>
                 </li>
               ))}
@@ -199,7 +200,7 @@ export default async function ArticlePageView({ params }: { params: Promise<{ sl
               {more.map((r) => {
                 return (
                   <li key={r.slug}>
-                    <Link href={`/articles/${r.slug}`} className="group block rounded-2xl border border-charcoal/10 p-5 hover:border-purple">
+                    <Link href={`/articles/${r.slug}`} className="lift group block rounded-2xl border border-charcoal/10 p-5 hover:border-purple">
                       <span className="block text-[11px] font-semibold uppercase tracking-[0.2em] text-purple">{r.category}</span>
                       <span className="mt-1 block font-semibold leading-snug text-charcoal group-hover:text-purple">{r.title}</span>
                       <span className="mt-2 block text-sm leading-relaxed text-muted">{r.description}</span>

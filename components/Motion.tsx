@@ -58,7 +58,7 @@ export function HeadlineLines({ lines, className = "" }: { lines: { text: string
     <h1 className={className}>
       {lines.map((l, i) => (
         <span key={l.text} className="block overflow-hidden pb-[0.06em]">
-          <span className={`hl-line block ${l.accent ? "text-purple" : ""}`} style={{ "--hl-i": i } as CSSProperties}>
+          <span className={`hl-line block ${l.accent ? "sheen text-purple" : ""}`} style={{ "--hl-i": i } as CSSProperties}>
             {l.text}
           </span>
         </span>

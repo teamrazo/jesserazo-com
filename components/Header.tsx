@@ -21,7 +21,7 @@ export default function Header() {
             <Link
               href="/work-with-jesse"
               data-track="cta_click:header"
-              className="inline-block rounded-full bg-purple px-5 py-2 text-sm font-semibold text-white hover:bg-purple-deep"
+              className="btn-sig inline-block rounded-full bg-purple px-5 py-2 text-sm font-semibold text-white"
             >
               Work with Jesse
             </Link>

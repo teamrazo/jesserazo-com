@@ -65,7 +65,7 @@ export default function Reviews() {
           <ul className="grid gap-5 md:grid-cols-2">
             {TESTIMONIALS.map((t) => (
               <li key={t.name}>
-                <figure className="h-full rounded-2xl border border-charcoal/10 bg-white p-6">
+                <figure className="lift h-full rounded-2xl border border-charcoal/10 bg-white p-6">
                   <blockquote className="text-[17px] leading-relaxed text-ink">&ldquo;{t.quote}&rdquo;</blockquote>
                   <figcaption className="mt-4 text-sm font-semibold text-charcoal">
                     {t.name}{t.role ? <span className="font-normal text-muted"> · {t.role}</span> : null}

@@ -2,6 +2,7 @@ import { Button, Container, Eyebrow, PhotoSlot, Section } from "@/components/ui"
 import { HeadlineLines, RevealGroup, RevealItem } from "@/components/Motion";
 import { ScrollStory, TimeBackStepper, type Chapter } from "@/components/ScrollStory";
 import Link from "next/link";
+import CountUp from "@/components/CountUp";
 import { LINKS, PATHS, STATS, TIMEBACK } from "@/lib/site";
 import { allVideos } from "@/lib/videos";
 import { allArticles } from "@/lib/articles";
@@ -13,7 +14,8 @@ export default function Home() {
   return (
     <>
       {/* Hero: pure black so the portrait's black background blends in. Portrait runs top to bottom. */}
-      <section className="relative overflow-hidden bg-black">
+      <section className="orbs-host relative overflow-hidden bg-black">
+        <div className="orbs" aria-hidden="true"><i /><i /><i /></div>
         <div className="absolute inset-y-0 right-0 hidden w-[56%] md:block lg:w-[54%]">
           <PhotoSlot
             label="Jesse Razo"
@@ -50,7 +52,7 @@ export default function Home() {
         <Container className="grid grid-cols-2 gap-8 py-10 md:grid-cols-4">
           {STATS.map((st) => (
             <div key={st.label} className="flex flex-col gap-1 md:flex-row md:items-center md:gap-3">
-              <span className="font-display text-4xl text-white md:text-5xl">{st.value}</span>
+              <span className="font-display text-4xl text-white md:text-5xl"><CountUp value={st.value} /></span>
               <span className="max-w-[9rem] text-xs leading-snug text-white/60">{st.label}</span>
             </div>
           ))}
@@ -119,7 +121,7 @@ export default function Home() {
         <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {allVideos().slice(0, 3).map((v) => (
             <li key={v.slug}>
-              <Link href={`/videos/${v.slug}`} className="group block">
+              <Link href={`/videos/${v.slug}`} className="lift group block rounded-xl">
                 <VideoThumb video={v.video} />
                 <span className="mt-4 block text-lg font-semibold leading-snug text-charcoal group-hover:text-purple">{v.title}</span>
               </Link>
@@ -129,7 +131,7 @@ export default function Home() {
         <ul className="mt-10 grid gap-4 md:grid-cols-3">
           {allArticles().slice(0, 3).map((a) => (
             <li key={a.slug}>
-              <Link href={`/articles/${a.slug}`} className="group block h-full rounded-2xl border border-charcoal/10 bg-white p-5 hover:border-purple">
+              <Link href={`/articles/${a.slug}`} className="lift group block h-full rounded-2xl border border-charcoal/10 bg-white p-5 hover:border-purple">
                 <span className="block text-[11px] font-semibold uppercase tracking-[0.2em] text-purple">{a.category}</span>
                 <span className="mt-1 block font-semibold leading-snug text-charcoal group-hover:text-purple">{a.title}</span>
               </Link>
@@ -195,8 +197,8 @@ function BentoCard({
   const dark = tone === "dark";
   return (
     <div
-      className={`flex h-full min-h-[22rem] flex-col justify-between p-8 md:p-10 ${
-        dark ? "bg-charcoal text-white/70" : "bg-sand text-muted"
+      className={`lift flex h-full min-h-[22rem] flex-col justify-between overflow-hidden p-8 md:p-10 ${
+        dark ? "glass-dark bg-charcoal text-white/70" : "bg-sand text-muted"
       }`}
     >
       <p className={`text-2xl font-semibold ${dark ? "text-white" : "text-charcoal"}`}>{path.name}</p>
