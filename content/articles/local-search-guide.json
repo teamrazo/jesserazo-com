@@ -1,0 +1,88 @@
+{
+  "slug": "local-search-guide",
+  "title": "A Practical Guide to Local Search",
+  "description": "Your local community is your most important market. Here is how local search works today and the few things that bring in the most new customers.",
+  "category": "Local Marketing",
+  "published": "2014-06-18",
+  "intro": [
+    "Your local community is your most important market. When people near you need what you sell, they search, check reviews and ask friends, usually in that order and usually on a phone.",
+    "I first wrote this guide in 2014. Local search has grown up since then, and AI assistants now answer local questions too. But the basics that win have not changed much."
+  ],
+  "takeaways": [
+    "Your Google Business Profile is often your real home page.",
+    "Reviews are the deciding factor for most local buyers.",
+    "Keep your name, address and phone the same everywhere.",
+    "Inactive profiles lose ground. Keep them alive."
+  ],
+  "sections": [
+    {
+      "id": "who-this-is-for",
+      "heading": "Who this is for",
+      "paragraphs": [
+        "Any business that serves customers in a defined area: a town, county or region. If you have seen print ads, mailers and directories stop working, this is where those buyers went."
+      ]
+    },
+    {
+      "id": "your-profile-is-your-home-page",
+      "heading": "Your profile is your home page",
+      "paragraphs": [
+        "For many local searches, buyers never reach your website. They decide from your Google Business Profile: photos, reviews, hours and how fast you answer questions.",
+        "Fill out every field. Add real photos of your work. Post updates. Answer questions. Keep your hours right."
+      ],
+      "bullets": [
+        "Complete every section of your Google Business Profile",
+        "Claim Apple Business Connect and Bing Places too",
+        "Keep your name, address and phone identical everywhere",
+        "Add photos of real jobs every month"
+      ]
+    },
+    {
+      "id": "reviews-decide",
+      "heading": "Reviews decide",
+      "paragraphs": [
+        "Most local buyers read reviews before they call. More recent reviews, with real details, win.",
+        "Make asking part of your process: right after a job goes well, send a one-tap link. Reply to every review, good or bad, with care."
+      ],
+      "prompt": {
+        "label": "Write your review request",
+        "text": "Write a short text message my business sends right after finishing a job, asking for a Google review. My business is [type]. Keep it warm, under 300 characters, thank them by first name, and include a placeholder for the review link."
+      }
+    },
+    {
+      "id": "stay-active",
+      "heading": "Stay active",
+      "paragraphs": [
+        "Profiles that go quiet lose ground, and search engines can flag listings that look abandoned. A little activity every week keeps you visible.",
+        "Write the weekly routine into your Company OS. LEVER AI manages and monitors it: review requests out, replies drafted, photos and posts on schedule."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Check your profile, your review count and age, and whether your details match across the web.",
+    "optimize": "Fix your profile this week, then automate review requests after every job.",
+    "measure": "Track calls, direction requests and website clicks from your profile, plus new reviews each month.",
+    "refill": "Use the time you save on follow-up to deliver a better job, which earns the next review."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What matters most in local search?",
+      "a": "A complete Google Business Profile, steady recent reviews and consistent business details everywhere."
+    },
+    {
+      "q": "How many reviews do I need?",
+      "a": "There is no magic number. Steady, recent reviews with real details matter more than a big total from years ago."
+    },
+    {
+      "q": "Do directories still matter?",
+      "a": "The major ones do, mostly for consistency and trust. Focus on your profile and reviews first."
+    }
+  ],
+  "sourceUrls": [
+    "https://www.razorsharpnetworks.com/guide-dominate-local-search-marketing/",
+    "https://www.razorsharpnetworks.com/why-every-business-needs-local-seo/",
+    "https://www.razorsharpnetworks.com/internet-marketing/"
+  ],
+  "updated": "2026-12-16",
+  "sourceUrl": "https://www.razorsharpnetworks.com/guide-dominate-local-search-marketing/"
+}

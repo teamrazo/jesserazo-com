@@ -1,0 +1,81 @@
+{
+  "slug": "best-stripe-integration-techniques",
+  "title": "Connect Stripe to Your CRM to Get Paid and Onboard Clients Faster",
+  "description": "How to connect Stripe to RazoRSharp-CRM, then tie contracts, estimates and invoices into one onboarding flow so clients move from yes to paid without delay.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2025-06-18",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "3lOYr1qHuWo" },
+  "durationMinutes": 4,
+  "intro": [
+    "Every day a signed client waits on a contract or an invoice is a day of friction. The customer cools off, and your team chases paperwork by hand.",
+    "The fix is to connect your payment gateway to your CRM and let one flow carry the client from agreement to payment. In this short training I walk through connecting Stripe to RazoRSharp-CRM, then show how documents, estimates and invoices fit into the same flow."
+  ],
+  "takeaways": [
+    "A payment gateway sits between your online systems and your bank, and processes cards securely.",
+    "Connecting Stripe to the CRM takes a few clicks and sets up the secure keys for you.",
+    "Stripe's test mode lets you run practice transactions before you go live.",
+    "Link contracts, estimates and invoices so onboarding runs as one flow.",
+    "Faster onboarding means faster payment and a better first impression."
+  ],
+  "sections": [
+    {
+      "id": "what-is-a-gateway",
+      "heading": "What a payment gateway does",
+      "paragraphs": [
+        "A payment gateway is the middle layer between your online application and your bank account. It takes card details, processes them securely, and deposits the payment.",
+        "Stripe is the one we use most, and it is the one in this training. Depending on your business, PayPal, Authorize.net or Square may fit better. The setup in the CRM works the same way."
+      ]
+    },
+    {
+      "id": "connect-stripe",
+      "heading": "Connect Stripe in a few clicks",
+      "paragraphs": [
+        "In RazoRSharp-CRM, go to Payments, then the Integrations tab. Choose Stripe and select Connect. Follow the setup wizard and sign in to your Stripe account.",
+        "If you run more than one business, Stripe shows each one. Pick the business you want to connect. The wizard sets up a secure connection for both live and test mode, including the API keys, so you never paste secrets by hand.",
+        "While you are there, register your domain for Apple Pay. Then run a test transaction in test mode before you take a real payment."
+      ],
+      "bullets": [
+        "Payments, then Integrations, then Stripe, then Connect.",
+        "Choose the right business account.",
+        "Register the domain for Apple Pay.",
+        "Run one test transaction before going live."
+      ]
+    },
+    {
+      "id": "onboarding-flow",
+      "heading": "Turn agreement, estimate and invoice into one flow",
+      "paragraphs": [
+        "Payments are only one step. The bigger win is connecting documents and contracts to estimates and invoices, so a client signs, receives the estimate and pays without anyone retyping information.",
+        "That is the fulfillment stage of Customer Lifecycle Automation: the handoff from sale to delivery. When it runs on its own, the client feels taken care of from day one, and your team moves on to the work."
+      ],
+      "prompt": {
+        "label": "Map your onboarding flow",
+        "text": "Using my Company OS, map the steps from the moment a client says yes to the moment their first payment clears. For each step, list who does it today, how long it takes, and whether a contract, estimate, invoice or automated message could handle it. Then draft the order of an automated onboarding flow and the message the client receives at each step."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Time the gap between a client's yes and their first payment, and count every manual step in between.",
+    "optimize": "Connect your gateway this week, then link one document to an estimate or invoice so the next handoff runs on its own.",
+    "measure": "Track days from yes to paid, late payments and hours spent chasing paperwork.",
+    "refill": "Put the recovered time into the client's first experience, so the work starts strong."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "Is it safe to connect Stripe to a CRM?",
+      "a": "Yes. The connection uses Stripe's own sign-in and sets up the secure keys for you, so payment details stay with Stripe."
+    },
+    {
+      "q": "Can I test before taking real payments?",
+      "a": "Yes. Stripe has a test mode. Run a practice transaction, check that the invoice and receipt look right, then switch to live."
+    },
+    {
+      "q": "What if I use PayPal or Square instead?",
+      "a": "The CRM supports other gateways too. The steps are similar: open Payments, choose the gateway and follow the setup wizard."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/best-stripe-integration-techniques/",
+  "fromTranscript": true
+}

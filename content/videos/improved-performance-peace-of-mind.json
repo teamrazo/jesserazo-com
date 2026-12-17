@@ -1,0 +1,92 @@
+{
+  "slug": "improved-performance-peace-of-mind",
+  "title": "Website Speed and Performance: The Checklist We Use on Every Site",
+  "description": "How we keep websites fast: measure page speed, use modern image formats, minify scripts, lazy load, and clear the site, server and CDN cache after every update.",
+  "category": "Websites and Tech",
+  "published": "2022-10-14",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "vIJdaIFyvjc" },
+  "durationMinutes": 6,
+  "intro": [
+    "A fast website helps rank higher, keeps visitors on the page and gives you peace of mind. I recorded this training for my team to keep everyone on the same page during development, and the checklist works for any site.",
+    "It covers how we measure speed, the tools we use on WordPress sites, and the step most people forget: clearing the cache in every layer after an update."
+  ],
+  "takeaways": [
+    "Set a minimum page speed standard and test every site against it.",
+    "Upload images in modern formats like WebP, and compress anything clients upload.",
+    "Minify CSS and JavaScript, and lazy load what is below the fold.",
+    "Aim for pages that load in about two seconds.",
+    "After every update, clear the cache on the site, the server and the CDN."
+  ],
+  "sections": [
+    {
+      "id": "measure",
+      "heading": "Measure page speed",
+      "paragraphs": [
+        "Page speed is one of the factors search engines use to rank pages, and it shapes the whole user experience. We test every site with tools like GTmetrix and Google PageSpeed Insights and set a minimum grade each site must reach before launch.",
+        "Report against that standard on every project, fix outstanding issues, and deliver a site that is built for performance."
+      ]
+    },
+    {
+      "id": "stack",
+      "heading": "Our performance setup",
+      "paragraphs": [
+        "On WordPress sites, a few tools do most of the work. On modern frameworks the same ideas are built in."
+      ],
+      "bullets": [
+        "Modern image formats like WebP, plus automatic compression for client uploads.",
+        "Minified CSS and JavaScript, using a caching plugin like WP Rocket.",
+        "Lazy loading for images and videos below the fold.",
+        "Page caching on the site and on the web server.",
+        "A CDN that serves a copy of the site from the server closest to each visitor."
+      ],
+      "prompt": {
+        "label": "Speed report fixes",
+        "text": "Here is my page speed report for [URL]: [paste the main issues]. Explain each issue in plain language, rank them by impact on load time, and give me the specific fix for my platform (from my Company OS) in order. Mark which ones I can fix myself and which need a developer."
+      }
+    },
+    {
+      "id": "cache",
+      "heading": "Clear the cache in every layer",
+      "paragraphs": [
+        "The most common problem after an update is that changes do not show up. That is caching doing its job. When you update a site, clear the cache everywhere it lives.",
+        "Start with the site itself, usually a button in the admin. Then clear the cache on the web host. If the site runs through a CDN, clear that too, because the CDN keeps copies of your pages on servers around the world."
+      ]
+    },
+    {
+      "id": "peace-of-mind",
+      "heading": "Why this gives peace of mind",
+      "paragraphs": [
+        "A CDN also reduces the load on your web server and adds a layer of protection. Combined with a clear performance standard and a simple update routine, you know the site is fast, stable and showing the latest content.",
+        "Write the routine down as a checklist so everyone who touches the site follows the same steps."
+      ],
+      "prompt": {
+        "label": "Website update checklist",
+        "text": "Create a one-page checklist for anyone on my team who updates our website, using my Company OS for our tools. Include: image format and size rules, what to check before publishing, how to clear the site, server and CDN cache, and how to run a quick speed test afterward."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Run a speed test on your five most visited pages and note the grade and load time for each.",
+    "optimize": "Fix the biggest issues first, and systematize updates with a written cache and image checklist.",
+    "measure": "Track page speed scores and load times monthly, along with bounce rate and conversions.",
+    "refill": "Spend the time you stop losing to slow pages and broken updates on content and offers."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "Why don't my website changes show up?",
+      "a": "Usually caching. Clear the cache on the website, on your web host and on your CDN after every update."
+    },
+    {
+      "q": "What is a CDN?",
+      "a": "A content delivery network keeps copies of your site on servers around the world and serves visitors from the closest one, which speeds up load times and reduces server load."
+    },
+    {
+      "q": "How fast should my website load?",
+      "a": "Aim for about two seconds or less, and set a minimum page speed grade that every page must meet."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/improved-performance-peace-of-mind/",
+  "fromTranscript": true
+}

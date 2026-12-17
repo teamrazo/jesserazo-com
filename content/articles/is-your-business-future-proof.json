@@ -1,0 +1,85 @@
+{
+  "slug": "is-your-business-future-proof",
+  "title": "Is Your Business Future-Proof?",
+  "description": "The world changes faster than most businesses adapt. Future-proofing is not about guessing trends. It is about clear models, systems and a plan you can adjust.",
+  "category": "Systems and Growth",
+  "published": "2013-04-16",
+  "intro": [
+    "I asked this question in 2013: is your business future-proof? The world changes faster than most companies can adapt. That has only sped up.",
+    "Future-proofing is not about guessing the next trend. It is about building a business that can change quickly without falling apart. That takes clear models, written systems and a plan you can adjust."
+  ],
+  "takeaways": [
+    "Agility comes from clarity. You cannot change fast what you have not written down.",
+    "Models tell you what to fix. Systems tell your team how. A plan tells everyone why.",
+    "New tools scale whatever you already have, chaos included.",
+    "Adapt on a rhythm: review, decide, adjust, every week."
+  ],
+  "sections": [
+    {
+      "id": "agility-comes-from-clarity",
+      "heading": "Agility comes from clarity",
+      "paragraphs": [
+        "Businesses that adapt fast are not lucky. They know how their business works. When something changes, they know which part to adjust.",
+        "If your business lives in your head, every change has to go through you. That is the bottleneck."
+      ]
+    },
+    {
+      "id": "models-systems-plan",
+      "heading": "Models, systems and a plan",
+      "paragraphs": [
+        "Three things make a business adaptable."
+      ],
+      "bullets": [
+        "Models: how marketing, sales, fulfillment, retention, finance and operations work in your business",
+        "Systems: the written steps your team follows, stored in your Company OS",
+        "A Freedom Plan: where you are going, broken into the next year, quarter, month and week"
+      ]
+    },
+    {
+      "id": "tools-scale-what-you-have",
+      "heading": "New tools scale what you already have",
+      "paragraphs": [
+        "Every few years a new tool promises to change everything. Mobile did. AI is doing it now. But tools only scale what is already there. Add AI to a messy business and you get a faster mess.",
+        "Start with the models and systems. Then let AI manage and monitor them. That is how the TimeBACK System works: LEVER AI runs the routine, you make the decisions."
+      ],
+      "prompt": {
+        "label": "Find your weakest link",
+        "text": "Here is how my business works today: [describe marketing, sales, delivery, follow-up, finance and operations in a few lines each]. Which of these would break first if I doubled sales next month? Explain why and suggest the first system I should write down."
+      }
+    },
+    {
+      "id": "adapt-on-a-rhythm",
+      "heading": "Adapt on a rhythm",
+      "paragraphs": [
+        "Do not wait for a crisis to change. Review your numbers weekly, pick one fix, make it and measure it.",
+        "Small, steady changes keep you ahead without the whiplash."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Write down which parts of your business only work when you are there.",
+    "optimize": "Document one of them each week in your Company OS so someone else can run it.",
+    "measure": "Track hours you spend on work only you can do versus work anyone could do.",
+    "refill": "Use the freed time to plan ahead instead of reacting."
+  },
+  "inlineOffer": "deploy-lever",
+  "faq": [
+    {
+      "q": "What does future-proof mean for a small business?",
+      "a": "That your business can adapt to change quickly because how it works is clear, written down and not dependent on one person."
+    },
+    {
+      "q": "Will AI make my business future-proof?",
+      "a": "Not on its own. AI scales what you already have. Clear models and systems first, then AI to manage and monitor them."
+    },
+    {
+      "q": "Where do I start?",
+      "a": "Find the part of your business that breaks when you step away. Write that system down first."
+    }
+  ],
+  "sourceUrls": [
+    "https://www.razorsharpnetworks.com/is-your-business-future-proof/"
+  ],
+  "updated": "2026-12-16",
+  "sourceUrl": "https://www.razorsharpnetworks.com/is-your-business-future-proof/"
+}

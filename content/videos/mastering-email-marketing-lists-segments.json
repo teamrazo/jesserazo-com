@@ -1,0 +1,96 @@
+{
+  "slug": "mastering-email-marketing-lists-segments",
+  "title": "Email Marketing Lists and Segments: 3 Beliefs I Had to Overcome",
+  "description": "Three limiting beliefs about email I had to drop, and the segmentation that fixed our results: automation sequences, a regular update list and respect for the inbox.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2023-04-25",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "609-dbbekXg" },
+  "durationMinutes": 9,
+  "intro": [
+    "For a long time email did not produce for us. The problem was not the channel. It was three beliefs I held about email that kept me from using it well.",
+    "In this training I share those three beliefs and the segmentation that changed our results. It comes down to respecting the inbox, keeping good list hygiene and giving people real reasons to stay."
+  ],
+  "takeaways": [
+    "Your own inbox habits are not your customers' habits. Many people prefer email.",
+    "Split your list into two top-level segments: automation sequences and regular updates.",
+    "People in an automation sequence come out of the regular updates so the story stays clear.",
+    "You can email often if people expect it, can easily change preferences, and have whitelisted you.",
+    "Every email should give value that helps the reader move forward."
+  ],
+  "sections": [
+    {
+      "id": "belief-1",
+      "heading": "Belief 1: People don't want email",
+      "paragraphs": [
+        "I am not a big email person. I get so much of it that I have help sorting out the important messages. So I assumed everyone felt that way.",
+        "They do not. Many people prefer email for both transactional and promotional messages. The first step was accepting that my preference is not my customer's preference."
+      ]
+    },
+    {
+      "id": "belief-2",
+      "heading": "Belief 2: I can't deliver value every time",
+      "paragraphs": [
+        "The breakthrough was segmentation. We split the list into two top-level segments. Automation sequences have a beginning, middle and end. Regular updates share what we are working on, our projects and what we are learning.",
+        "Automation sequences follow the customer lifecycle: lead generation, nurturing, acquisition, fulfillment, retention and ascension. When someone is in one of those sequences, we pull them out of the regular updates so the story is not interrupted."
+      ],
+      "bullets": [
+        "Make every email educational, not just promotional.",
+        "Give people a simple, low-friction way to opt out.",
+        "Let people update their contact and communication preferences at any time."
+      ],
+      "prompt": {
+        "label": "Map your segments",
+        "text": "Using my Company OS, design an email segmentation plan for my business. Create two top-level segments, automation sequences and regular updates. Under automation, list one sequence per customer lifecycle stage (lead, nurture, acquisition, fulfillment, retention, ascension) with its goal, entry trigger and exit rule. List the tags I need in my CRM."
+      }
+    },
+    {
+      "id": "belief-3",
+      "heading": "Belief 3: Emailing often is too much",
+      "paragraphs": [
+        "I worried that contacting people every day was too frequent. In my experience it is not, as long as you do three things.",
+        "Without the whitelist step, your messages end up in junk or promotions after the first few sends, and the rest of the work is wasted."
+      ],
+      "bullets": [
+        "Condition people to expect regular email from you.",
+        "Make it easy to change preferences or opt out.",
+        "Ask people to whitelist your domain or address so you land in the inbox."
+      ]
+    },
+    {
+      "id": "in-the-crm",
+      "heading": "Set it up in your CRM",
+      "paragraphs": [
+        "We built the original version in Keap. Most email platforms can do this, including Constant Contact, Mailchimp and HighLevel, which powers RazoRSharp-CRM. Tag contacts, segment them, and only send to people who opted in to that kind of message.",
+        "Respecting the inbox is what moved our open and response rates. People who chose to be there read what you send."
+      ],
+      "prompt": {
+        "label": "Welcome and whitelist email",
+        "text": "Write a short welcome email for new subscribers using my Company OS for voice. It should thank them, say what they will receive and how often, ask them to add our address to their contacts so we stay out of spam, and show how to change preferences or unsubscribe. Under 150 words."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Review your list: who is in which sequence, who is getting duplicate messages, and how many have not opened in months.",
+    "optimize": "Set up the two top-level segments, exit rules and a preference center in your CRM.",
+    "measure": "Track open, click and unsubscribe rates by segment every month.",
+    "refill": "Spend the time saved on writing fewer, better emails that people want to read."
+  },
+  "inlineOffer": "webclass",
+  "faq": [
+    {
+      "q": "How often should I email my list?",
+      "a": "As often as you can deliver value, provided people expect it, can easily change preferences, and have whitelisted your address."
+    },
+    {
+      "q": "What is email segmentation?",
+      "a": "Splitting your list into groups so each person only gets messages that fit them. We start with two segments: automation sequences and regular updates."
+    },
+    {
+      "q": "Why should people leave the regular updates during a sequence?",
+      "a": "A sequence tells a specific story with a clear goal. Extra emails at the same time distract from it and can feel like too much."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/mastering-email-marketing-lists-segments/",
+  "fromTranscript": true
+}

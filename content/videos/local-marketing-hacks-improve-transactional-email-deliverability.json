@@ -1,0 +1,90 @@
+{
+  "slug": "local-marketing-hacks-improve-transactional-email-deliverability",
+  "title": "Improve Transactional Email Deliverability for Your Online Store",
+  "description": "Why order and account emails land in spam, and how to fix it: send through a dedicated email service, authenticate your domain with DNS records and use an SMTP relay.",
+  "category": "Websites and Tech",
+  "published": "2021-06-29",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "akUgZDj0KSM" },
+  "durationMinutes": 12,
+  "intro": [
+    "When someone buys from your store, the order confirmation should land in their inbox. Too often it lands in junk, or not at all, and the customer experience suffers.",
+    "I recorded this for a developer moving our clients' stores to a dedicated email service. It walks through the setup we use on WordPress and WooCommerce: an email service like SendGrid, domain authentication and an SMTP relay."
+  ],
+  "takeaways": [
+    "The default email that comes with a website is often not built for deliverability.",
+    "Send transactional email through a dedicated email service.",
+    "Authenticate your domain with DNS records so inboxes trust your mail.",
+    "Connect your site with an SMTP relay using an API key, stored securely.",
+    "Test after setup and keep transactional and marketing email separate."
+  ],
+  "sections": [
+    {
+      "id": "problem",
+      "heading": "Why store emails go missing",
+      "paragraphs": [
+        "Many websites send email through the server's built-in mail function. Inbox providers do not trust it, so order confirmations, password resets and receipts often end up in spam.",
+        "That hurts the customer experience right after someone has paid you."
+      ]
+    },
+    {
+      "id": "service",
+      "heading": "Use a dedicated email service",
+      "paragraphs": [
+        "Services like SendGrid, Postmark, Mailgun or Amazon SES are built to deliver email reliably. They handle reputation, bounces and reporting.",
+        "Keep transactional emails, like receipts and account messages, separate from marketing emails, so a marketing campaign never affects whether receipts arrive."
+      ]
+    },
+    {
+      "id": "authenticate",
+      "heading": "Authenticate your domain",
+      "paragraphs": [
+        "In the email service, add your sending domain. It gives you DNS records to add at your domain host. These set up SPF and DKIM, which prove the email really comes from you. Add a DMARC record as well.",
+        "Major inbox providers now require authentication for many senders, so this step is no longer optional."
+      ],
+      "prompt": {
+        "label": "Deliverability setup checklist",
+        "text": "Using my Company OS for my website platform, domain host and email service, give me a step-by-step checklist to set up transactional email: add the domain in the email service, the DNS records to add (SPF, DKIM, DMARC) and where, how to connect the site with an SMTP plugin or API, how to store the API key safely, and how to test delivery."
+      }
+    },
+    {
+      "id": "relay",
+      "heading": "Connect your site with an SMTP relay",
+      "paragraphs": [
+        "On WordPress, an SMTP plugin routes all site email through your email service. Create an API key with only the permission to send mail, and store it in the plugin settings or an environment variable, never in a page or shared document.",
+        "Send a test email, then place a test order and check that the confirmation arrives in the inbox."
+      ]
+    },
+    {
+      "id": "monitor",
+      "heading": "Monitor and maintain",
+      "paragraphs": [
+        "Check the email service's reports for bounces and spam complaints. Review your DMARC reports now and then. When you change hosts or add tools that send email, update your DNS records.",
+        "Good deliverability is ongoing maintenance, not a one-time task."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Place a test order and request a password reset, and check where each email lands.",
+    "optimize": "Move site email to a dedicated service, authenticate your domain and document the setup.",
+    "measure": "Track delivery, bounce and spam complaint rates in the email service's reports.",
+    "refill": "Spend less time answering where-is-my-receipt messages and more time on customers."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "Why are my order confirmation emails going to spam?",
+      "a": "Usually because the site sends mail through its server without domain authentication. Use a dedicated email service and add SPF, DKIM and DMARC records."
+    },
+    {
+      "q": "What is an SMTP relay?",
+      "a": "A connection that sends your website's email through a trusted email service instead of the web server."
+    },
+    {
+      "q": "Should marketing and transactional email be separate?",
+      "a": "Yes. Separate streams protect receipts and account emails from any issues caused by marketing campaigns."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/local-marketing-hacks-improve-transactional-email-deliverability/",
+  "fromTranscript": true
+}

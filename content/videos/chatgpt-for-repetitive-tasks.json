@@ -1,0 +1,94 @@
+{
+  "slug": "chatgpt-for-repetitive-tasks",
+  "title": "Use AI for Repetitive Tasks: Turn Your Frameworks Into Prompts",
+  "description": "How we turn our own frameworks into saved AI prompts for repetitive work like video descriptions, scripts and web page sections, so content takes minutes.",
+  "category": "AI and Automation",
+  "published": "2024-03-07",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "59pSCwjvaeI" },
+  "durationMinutes": 8,
+  "intro": [
+    "Most of the content a business produces is repetitive. Video descriptions, video scripts, sales scripts, page sections. Each one follows a pattern, and each one eats time when you start from scratch.",
+    "In this training I show how we use AI to compress that time. The key is not a clever tool. It is turning the frameworks you already use into saved prompts, so the AI follows your structure every time."
+  ],
+  "takeaways": [
+    "Repetitive content follows a framework. Write the framework down once.",
+    "Turn each framework into a saved prompt with clear inputs: company, location, keywords, audience.",
+    "Use prompt libraries to start fast, then build your own from what works.",
+    "Generate sections, not whole pages: hooks, headlines, FAQs, persuasive bullets and calls to action.",
+    "Publish first, then come back to optimize for search and results."
+  ],
+  "sections": [
+    {
+      "id": "repetitive-work",
+      "heading": "Find the work that repeats",
+      "paragraphs": [
+        "Look at the content you produce every week. Video descriptions. Video scripts. Sales scripts and video sales letters. Product or service pages. Social posts.",
+        "Each of those has specific items it must include and a style it should follow. That is a framework, even if it only lives in your head. Once it is written down, AI can follow it."
+      ]
+    },
+    {
+      "id": "prompt-libraries",
+      "heading": "Start with a prompt library",
+      "paragraphs": [
+        "When we started, we used a Chrome extension called AIPRM, which adds a library of pre-built prompts to ChatGPT for tasks like keyword research and product descriptions. Prompt libraries are a good way to see what a strong prompt looks like.",
+        "Today the same idea lives inside the AI tools themselves: saved prompts, custom GPTs, projects and skills. Whichever you use, the next step is the same. Build your own prompts from your own frameworks."
+      ]
+    },
+    {
+      "id": "frameworks-to-prompts",
+      "heading": "Turn your frameworks into prompts",
+      "paragraphs": [
+        "We built our own prompts from our conversion framework and our web production framework, then tested and refined them until the output was consistently strong.",
+        "A good prompt asks for the inputs it needs, like company name, location and keywords, so the result is optimized for local search. It returns the pieces of the framework: a hook, headlines, FAQs, persuasive bullets and a clear call to action."
+      ],
+      "prompt": {
+        "label": "Build a framework prompt",
+        "text": "I want a reusable prompt for [task, for example service page sections]. Here is the framework we follow: [paste your framework]. Turn it into a prompt that first asks me for the inputs it needs (company, location, service, keywords, audience), then writes the output in our brand voice from my Company OS with: a hook, a headline, 5 persuasive bullets, 3 FAQs and one call to action. Show me the prompt, then test it once."
+      }
+    },
+    {
+      "id": "sections",
+      "heading": "Generate sections, not whole pages",
+      "paragraphs": [
+        "We get the best results by asking for one section at a time: a service section with a clear call to action, a set of FAQs, a video description built around specific keywords. Smaller pieces are easier to check and easier to reuse.",
+        "The same approach works for video scripts, LinkedIn posts and YouTube descriptions. Pull in content you already created, and let the AI shape it to the framework."
+      ],
+      "prompt": {
+        "label": "Video description",
+        "text": "Using my Company OS, write a YouTube description for the video below. Use the keyword \"[keyword]\" in the first sentence, summarize the three main points, add one call to action, and finish with 3 related search phrases. Keep it under 150 words. Transcript: [paste]"
+      }
+    },
+    {
+      "id": "publish-then-optimize",
+      "heading": "Publish, then optimize",
+      "paragraphs": [
+        "Speed gets the content out. Once it is live, the marketing can start driving revenue. Then come back around: check how the page ranks, review the structured data, improve the content for search, and work on backlinks.",
+        "That cycle, build, market, then optimize, is how AI changes the pace of content. You stop waiting on a blank page and start improving real pages."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "List every type of content you write more than twice a month and how long each one takes.",
+    "optimize": "Systematize one each week: write down the framework and turn it into a saved prompt.",
+    "measure": "Time each task before and after, and track how many pieces you publish per week.",
+    "refill": "Put the saved hours into recording, selling or serving customers."
+  },
+  "inlineOffer": "coach",
+  "faq": [
+    {
+      "q": "Do I need a plugin to do this?",
+      "a": "No. Prompt libraries are helpful, but today you can save prompts, build custom GPTs or use projects inside ChatGPT, Claude and Gemini. What matters is writing your framework down."
+    },
+    {
+      "q": "What content should I automate first?",
+      "a": "Start with the task you repeat most that follows a clear pattern, like video descriptions or service page sections."
+    },
+    {
+      "q": "Will AI content rank in search?",
+      "a": "AI gets you a strong first draft fast. Review it, make it accurate and specific to your business, publish it, then optimize it based on how it performs."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/chatgpt-for-repetitive-tasks/",
+  "fromTranscript": true
+}

@@ -1,7 +1,11 @@
 import { Button, Container, Eyebrow, PhotoSlot, Section } from "@/components/ui";
 import { HeadlineLines, RevealGroup, RevealItem } from "@/components/Motion";
 import { ScrollStory, TimeBackStepper, type Chapter } from "@/components/ScrollStory";
+import Link from "next/link";
 import { LINKS, PATHS, STATS, TIMEBACK } from "@/lib/site";
+import { allVideos } from "@/lib/videos";
+import { allArticles } from "@/lib/articles";
+import VideoThumb from "@/components/video/VideoThumb";
 
 export default function Home() {
   const [challenge, audit, lever, partner] = PATHS;
@@ -31,7 +35,7 @@ export default function Home() {
               lines={[{ text: "Faith first." }, { text: "Freedom by design.", accent: true }]}
             />
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/75">
-              Build a business that serves your faith, your family and your future. Stop operating. Start architecting.
+              A better way to build a lifestyle business. Universal models, systems and a plan that gives owners 10+ hours a week back. Stop operating. Start engineering.
             </p>
             <div className="mt-10">
               <Button href="/work-with-jesse" track="hero">Work with Jesse</Button>
@@ -45,7 +49,7 @@ export default function Home() {
       <section aria-label="Track record" className="border-t border-white/10 bg-black">
         <Container className="grid grid-cols-2 gap-8 py-10 md:grid-cols-4">
           {STATS.map((st) => (
-            <div key={st.label} className="flex items-center gap-3">
+            <div key={st.label} className="flex flex-col gap-1 md:flex-row md:items-center md:gap-3">
               <span className="font-display text-4xl text-white md:text-5xl">{st.value}</span>
               <span className="max-w-[9rem] text-xs leading-snug text-white/60">{st.label}</span>
             </div>
@@ -100,7 +104,42 @@ export default function Home() {
         </div>
         <TimeBackStepper steps={TIMEBACK} />
         <div className="mt-10">
-          <Button href={LINKS.timeback} variant="ghost" track="timeback_section">Start with a TimeBACK Audit</Button>
+          <Button href={LINKS.timeback} variant="ghost" track="timeback_section">Deploy LEVER</Button>
+        </div>
+      </Section>
+
+      {/* Library: latest videos, articles and reviews */}
+      <Section tone="sand">
+        <Eyebrow>Learn the system</Eyebrow>
+        <h2 className="text-5xl md:text-7xl">
+          Free trainings
+          <br />
+          <span className="text-purple">and articles.</span>
+        </h2>
+        <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          {allVideos().slice(0, 3).map((v) => (
+            <li key={v.slug}>
+              <Link href={`/videos/${v.slug}`} className="group block">
+                <VideoThumb video={v.video} />
+                <span className="mt-4 block text-lg font-semibold leading-snug text-charcoal group-hover:text-purple">{v.title}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <ul className="mt-10 grid gap-4 md:grid-cols-3">
+          {allArticles().slice(0, 3).map((a) => (
+            <li key={a.slug}>
+              <Link href={`/articles/${a.slug}`} className="group block h-full rounded-2xl border border-charcoal/10 bg-white p-5 hover:border-purple">
+                <span className="block text-[11px] font-semibold uppercase tracking-[0.2em] text-purple">{a.category}</span>
+                <span className="mt-1 block font-semibold leading-snug text-charcoal group-hover:text-purple">{a.title}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-10 flex flex-wrap gap-3">
+          <Button href="/videos" track="library_videos">All video trainings</Button>
+          <Button href="/articles" variant="ghost" track="library_articles">All articles</Button>
+          <Button href="/reviews" variant="ghost" track="library_reviews">Client reviews</Button>
         </div>
       </Section>
 
@@ -193,7 +232,7 @@ const STORY: Chapter[] = [
     alt: "Jesse climbing a granite boulder",
   },
   {
-    eyebrow: "The Architect",
+    eyebrow: "The Engineer",
     title: "Building on purpose.",
     body: "Now I help faith-driven founders do the same. Clear direction, the right systems and time back for what matters most.",
     photo: "about-architect.jpg",

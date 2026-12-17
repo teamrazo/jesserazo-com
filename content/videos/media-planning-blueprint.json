@@ -1,0 +1,86 @@
+{
+  "slug": "media-planning-blueprint",
+  "title": "The Media Planning Blueprint: Engage, Educate and Excite Your Ideal Customer",
+  "description": "Media shapes what people believe about your business. The Media Planning Blueprint for local businesses: cornerstone content, three pillars and an environment for growth.",
+  "category": "Content and Media",
+  "published": "2021-07-22",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "Q3ly1YLjxWw" },
+  "durationMinutes": 30,
+  "intro": [
+    "Media shapes how we see the world. Watch two different news channels cover the same story and you will see how much what we watch shapes what we believe. The same is true for your business.",
+    "In this Monday kickoff I walk through the Media Planning Blueprint, part of the Local Legend Marketing Method, and how local businesses, trades and nonprofits can use media to engage, educate and excite the customers they most want to serve."
+  ],
+  "takeaways": [
+    "The media people see about you shapes what they believe about you.",
+    "Focus on your ideal customers: the ones you love serving and who are most profitable.",
+    "Create cornerstone content, then turn it into stories and posts.",
+    "Build around three pillars: your work, your customers and education.",
+    "Set up an environment and routine that produce content every week."
+  ],
+  "sections": [
+    {
+      "id": "perception",
+      "heading": "Media shapes perception",
+      "paragraphs": [
+        "If you do not tell your story, people fill in the gaps themselves, or they never hear about you at all. Regular media lets you shape how your market sees your business.",
+        "For a local business, that means showing up consistently with content that proves you understand your customers and do excellent work."
+      ]
+    },
+    {
+      "id": "ideal-customers",
+      "heading": "Create for your ideal customers",
+      "paragraphs": [
+        "Your ideal customers are the people you love working with. They are the most rewarding to serve, financially and personally, and they give you the best return on the time you invest in them.",
+        "Every piece of media should speak to them: their challenges, their goals and what working with you looks like."
+      ],
+      "prompt": {
+        "label": "Ideal customer content map",
+        "text": "Using my Company OS, describe the customers I most love serving and who are most profitable. List their top 5 questions and top 5 goals. Turn each into a content idea under one of three pillars: our work, customers we serve, or education. Give each idea a title and format."
+      }
+    },
+    {
+      "id": "environment",
+      "heading": "Set yourself up to win",
+      "paragraphs": [
+        "Big changes come from the right environment and the right process, not more information. Create a routine and a space where content happens as part of the week, not as an extra.",
+        "That might be a weekly recording time, a person who owns capturing photos and clips on every job, or a standing weekly training like the ones we run."
+      ]
+    },
+    {
+      "id": "cornerstone",
+      "heading": "Cornerstone first, then stories",
+      "paragraphs": [
+        "Start with cornerstone content: a longer video, training or article on one topic. Publish it on your website where it keeps working. Then cut it into stories, posts and short clips for social media.",
+        "One cornerstone piece a week can fuel every channel."
+      ],
+      "prompt": {
+        "label": "Weekly media rhythm",
+        "text": "Using my Company OS, design a weekly media rhythm for my business: one cornerstone piece (topic, format, length), the day and time to record it, who owns capturing job photos and clips, and how to turn the cornerstone into 5 posts and 3 stories. Keep it simple enough to keep up every week."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Review the last month of content and check how much of it spoke to your ideal customer.",
+    "optimize": "Set a weekly recording time and turn each cornerstone piece into a week of posts.",
+    "measure": "Track cornerstone pieces published, engagement from ideal customers and leads from content.",
+    "refill": "Let one weekly recording replace daily scrambling for something to post."
+  },
+  "inlineOffer": "webclass",
+  "faq": [
+    {
+      "q": "What is a media planning blueprint?",
+      "a": "A simple plan for creating content regularly around your work, your customers and education, built from weekly cornerstone pieces."
+    },
+    {
+      "q": "Who should my content be for?",
+      "a": "Your ideal customers, the people you most enjoy serving and who are most profitable for your business."
+    },
+    {
+      "q": "How often should a local business create content?",
+      "a": "At least one cornerstone piece each week, turned into several shorter posts across your channels."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/media-planning-blueprint/",
+  "fromTranscript": true
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "the-3-google-rank-factors",
+  "title": "The 3 Google Rank Factors and Why You Should Care",
+  "description": "Links, content and how people interact with your pages decide how you rank. What each factor means and two strategies to raise your visibility organically.",
+  "category": "Local Marketing and SEO",
+  "published": "2022-05-04",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "PEaqD4976Es" },
+  "durationMinutes": 12,
+  "intro": [
+    "Knowing what to focus on is the first step to mastering your marketing online. Google has said that three things carry the most weight when it ranks pages: links, content and RankBrain.",
+    "In this training I explain each factor in plain terms and share two strategies we use to raise visibility for a business, product or service through organic search."
+  ],
+  "takeaways": [
+    "Links: backlinks from other sites signal that your content is valuable.",
+    "Content: it must be relevant to the search and genuinely useful.",
+    "RankBrain: Google's machine learning reads how people interact with results.",
+    "Create content that answers the real question behind a search.",
+    "Earn links through media, partners and PR, not shortcuts."
+  ],
+  "sections": [
+    {
+      "id": "links",
+      "heading": "Links",
+      "paragraphs": [
+        "Backlinks are links from other websites to yours. Google treats them as votes: if relevant, trusted sites link to your content, it is likely valuable.",
+        "Quality matters more than quantity. One link from a respected local or industry site is worth more than many from unrelated ones."
+      ]
+    },
+    {
+      "id": "content",
+      "heading": "Content",
+      "paragraphs": [
+        "Your content has to match what people are searching for and answer it well. Google keeps getting better at understanding the intent behind a search, so pages that truly answer the question win.",
+        "Build cornerstone pages around your main services and topics, then support them with related content that links back."
+      ]
+    },
+    {
+      "id": "rankbrain",
+      "heading": "RankBrain",
+      "paragraphs": [
+        "RankBrain is part of Google's machine learning. It helps match searches to the most relevant results and pays attention to how people respond to what they find.",
+        "If visitors land on your page and get what they need, that is a good signal. Clear answers, fast pages and an easy next step all help."
+      ]
+    },
+    {
+      "id": "strategies",
+      "heading": "Two strategies to raise visibility",
+      "paragraphs": [
+        "First, a content strategy: research what your ideal customers search for, create the best answer on your site, and keep publishing on a schedule.",
+        "Second, a media and PR strategy: get your business featured by local media, partners and industry sites. That earns quality backlinks and builds credibility at the same time."
+      ],
+      "prompt": {
+        "label": "Content and link plan",
+        "text": "Using my Company OS, create a 90-day organic visibility plan. Part 1: 6 cornerstone topics my ideal customers search for, each with a page title and 3 supporting article ideas. Part 2: 15 local or industry sites, media outlets or partners that could link to us, with a pitch angle for each."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "List your pages, which keywords each ranks for, and which pages have earned backlinks.",
+    "optimize": "Build cornerstone pages for your top services and run a steady PR and partner outreach routine.",
+    "measure": "Track rankings, backlinks gained and organic leads month over month.",
+    "refill": "Let organic visibility carry more of your lead flow so you spend less time on paid ads."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What are Google's top ranking factors?",
+      "a": "Google has named links, content and RankBrain as among its most important signals."
+    },
+    {
+      "q": "What is a backlink?",
+      "a": "A link from another website to yours. Relevant, trusted backlinks signal that your content is valuable."
+    },
+    {
+      "q": "What is RankBrain?",
+      "a": "Part of Google's machine learning that helps match searches to the most relevant results."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/the-3-google-rank-factors/",
+  "fromTranscript": true
+}

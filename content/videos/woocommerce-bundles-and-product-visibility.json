@@ -1,0 +1,90 @@
+{
+  "slug": "woocommerce-bundles-and-product-visibility",
+  "title": "WooCommerce Product Bundles: Setup and Product Visibility",
+  "description": "How to build a product bundle in WooCommerce: create every product, hide bundle-only items from the shop and search, and set pricing, inventory and shipping.",
+  "category": "Websites and Tech",
+  "published": "2022-09-18",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "QdXfD1vc10s" },
+  "durationMinutes": 6,
+  "intro": [
+    "Bundles are a simple way to raise order value in an online store. Setting them up in WooCommerce has a few details that trip people up, so I recorded this walkthrough for my development team and for do-it-yourselfers.",
+    "It assumes you already have a WooCommerce store and a product bundles extension installed. The example is a three-test bundle we built for a diagnostics client."
+  ],
+  "takeaways": [
+    "A three-product bundle means building four products: the bundle and each item.",
+    "Decide which items are sold on their own and which are only sold in the bundle.",
+    "Hide bundle-only items from the shop page and search results.",
+    "Set attributes, pricing, sale price and inventory on the bundle itself.",
+    "Choose whether bundled items ship together or separately."
+  ],
+  "sections": [
+    {
+      "id": "four-products",
+      "heading": "Build every product first",
+      "paragraphs": [
+        "To sell three items as a bundle, you create four products: the three individual items and the bundle product that groups them. The bundles extension adds a new product type, and inside it you choose which products belong to the bundle.",
+        "Plan the list before you start so nothing is missed."
+      ]
+    },
+    {
+      "id": "visibility",
+      "heading": "Set product visibility",
+      "paragraphs": [
+        "This is the step we see missed most often. Some items in a bundle are also sold on their own. Others are only sold as part of the bundle.",
+        "Items that are bundle-only should be hidden from the shop page and search results. Otherwise customers find them alone, which confuses the catalog and can break your pricing. Items sold on their own stay visible."
+      ],
+      "bullets": [
+        "Sold alone and in the bundle: visible in shop and search.",
+        "Bundle only: hidden from shop and search, but still published."
+      ]
+    },
+    {
+      "id": "product-data",
+      "heading": "Configure the bundle's product data",
+      "paragraphs": [
+        "The bundle needs its own attributes, regular price, sale price and inventory settings, just like any product. If you track inventory, decide whether to track it on the bundle, the items, or both.",
+        "For shipping, you can ship items individually or require the bundle to ship together. Shipping together uses the details of each bundled item to calculate the cost, so make sure each item's weight and size are set."
+      ],
+      "prompt": {
+        "label": "Bundle setup checklist",
+        "text": "I want to create a WooCommerce bundle called [name] with these items: [list]. Using my Company OS, give me a setup checklist: which products to create, the visibility setting for each item (sold alone or bundle only), pricing and sale price suggestions, inventory tracking choice, shipping option, and a short bundle description that explains the value."
+      }
+    },
+    {
+      "id": "bundle-strategy",
+      "heading": "Bundle with a strategy",
+      "paragraphs": [
+        "Bundles work best when they solve a complete problem: everything a customer needs to get one result. Name the bundle after that result and explain why the items belong together.",
+        "Track how bundles sell against individual items, and adjust which items you group based on what customers actually buy together."
+      ],
+      "prompt": {
+        "label": "Bundle ideas",
+        "text": "Here are my top-selling products: [list]. Using my Company OS, suggest 3 bundles that each solve one complete customer problem. For each, give a name based on the result, the items, why they belong together, and a one-sentence description for the shop page."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "List your bundles and check each item's visibility and shipping settings.",
+    "optimize": "Systematize bundle creation with a written checklist so every bundle is set up the same way.",
+    "measure": "Track bundle sales, average order value and any support questions about bundle items.",
+    "refill": "Spend the time you save on fixing catalog problems on creating better offers."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "How many products do I create for a WooCommerce bundle?",
+      "a": "One for each item plus one for the bundle. A three-item bundle means four products."
+    },
+    {
+      "q": "How do I hide a product that is only sold in a bundle?",
+      "a": "Publish it, then set its catalog visibility to hidden so it does not appear on the shop page or in search results."
+    },
+    {
+      "q": "Should bundled items ship together?",
+      "a": "It depends on your products. Shipping together calculates cost from each item's details; shipping individually treats them as separate items."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/woocommerce-bundles-and-product-visibility/",
+  "fromTranscript": true
+}

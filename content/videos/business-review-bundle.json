@@ -1,0 +1,92 @@
+{
+  "slug": "business-review-bundle",
+  "title": "Show Your Reviews on Your Website to Build Trust and Credibility",
+  "description": "How to bring reviews from Google, Facebook, Yelp and other directories onto your website, add structured data for search, and handle negative reviews well.",
+  "category": "Local Marketing and SEO",
+  "published": "2023-03-03",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "c3z733b_hjk" },
+  "durationMinutes": 8,
+  "intro": [
+    "The importance of reviews cannot be overstated. For people who have never worked with you, reviews are one of the fastest ways to build trust and credibility.",
+    "In this training I cover the strategy and tools we use to bring reviews from your directory listings onto your website, make them visible in search, and handle negative reviews so they do not hurt your reputation."
+  ],
+  "takeaways": [
+    "Reviews build trust with people who have no prior relationship with your brand.",
+    "Pull reviews from Google, Bing, Facebook, Yelp and other directories into one place on your site.",
+    "Use structured data so your reviews can show up in search results.",
+    "Filter out spam and profanity so your site stays professional.",
+    "Respond to negative reviews quickly and resolve them where you can."
+  ],
+  "sections": [
+    {
+      "id": "why-reviews",
+      "heading": "Why reviews matter so much",
+      "paragraphs": [
+        "Most buyers check reviews before they call. When someone lands on your website without knowing you, seeing what real customers said answers their biggest question: can these people deliver?",
+        "Your reviews already live on your directory pages. The opportunity is to bring them onto the pages where people make their decision."
+      ]
+    },
+    {
+      "id": "aggregate",
+      "heading": "Bring your reviews onto your website",
+      "paragraphs": [
+        "Review aggregation tools pull reviews from your Google Business Profile, Bing, Facebook, Yelp and other directories and display them on your site. On WordPress we have used a rich snippets review plugin; other platforms have similar widgets.",
+        "Look for a tool that displays reviews in several layouts, filters out spam and profanity, and adds structured data automatically."
+      ],
+      "bullets": [
+        "Pulls from the directories your customers actually use.",
+        "Several display options: carousels, grids, badges.",
+        "Filters for profanity and spam.",
+        "Adds review schema markup for search engines."
+      ]
+    },
+    {
+      "id": "structured-data",
+      "heading": "Make reviews visible in search",
+      "paragraphs": [
+        "Structured data, or schema markup, tells search engines what your reviews and ratings say. That helps your business, products and services stand out when people search for what you do, and it gives AI search tools clear facts to cite.",
+        "Follow the search engines' rules: mark up reviews that are real and visible on the page, and keep them current."
+      ],
+      "prompt": {
+        "label": "Review schema check",
+        "text": "Here is the URL or HTML of my reviews page: [paste]. Check whether it has valid review and aggregate rating structured data, list any errors or missing fields, and give me corrected JSON-LD for a local business using my Company OS details (business name, address, services)."
+      }
+    },
+    {
+      "id": "negative-reviews",
+      "heading": "Handle negative reviews the right way",
+      "paragraphs": [
+        "Every business that has been around long enough will get a negative review. The goal is not to hide it. It is to respond quickly, take the conversation offline, and resolve the problem where you can.",
+        "When you manage your directory pages actively, you see new reviews as they come in and can respond before they turn into a bigger issue. A calm, helpful response often builds more trust than a page of perfect ratings."
+      ],
+      "prompt": {
+        "label": "Respond to a negative review",
+        "text": "Write a public reply to this negative review using my Company OS for voice: [paste review]. Thank them, acknowledge the issue without arguing, share one specific step we are taking, and invite them to contact [name] directly to make it right. Keep it under 80 words and calm."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Count your reviews on each directory and check whether any of them appear on your website.",
+    "optimize": "Add a review feed with structured data to your key pages, and automate review requests after each job.",
+    "measure": "Track new reviews per month, average rating, response time to negative reviews and conversion on pages with reviews.",
+    "refill": "Spend the time you save on follow-up with the customers who had a less-than-great experience."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "Can I show Google reviews on my website?",
+      "a": "Yes. Review aggregation tools pull reviews from Google and other directories and display them on your site, often with structured data included."
+    },
+    {
+      "q": "Should I hide negative reviews?",
+      "a": "No. Filter spam and profanity, but respond to genuine negative reviews publicly and resolve them where you can. That builds more trust than hiding them."
+    },
+    {
+      "q": "What is review schema?",
+      "a": "Structured data that tells search engines about your reviews and ratings, which can help your listings stand out in search results."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/business-review-bundle/",
+  "fromTranscript": true
+}

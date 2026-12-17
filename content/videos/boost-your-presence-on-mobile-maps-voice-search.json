@@ -1,0 +1,92 @@
+{
+  "slug": "boost-your-presence-on-mobile-maps-voice-search",
+  "title": "Build Location Authority for Mobile, Maps and Voice Search",
+  "description": "How search engines decide which local businesses to show, and how to build location authority with city pages, consistent business listings and reviews.",
+  "category": "Local Marketing and SEO",
+  "published": "2021-08-31",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "0V9PohPqUNk" },
+  "durationMinutes": 15,
+  "intro": [
+    "Owners often ask what the easiest and fastest way to get started with local marketing is. My answer is location authority: the signals search engines use to decide which local businesses to show.",
+    "In this training I explain how location authority works, using paintless dent and hail repair as the example, and how to build it in your primary market and in markets you serve, for mobile, map and voice search."
+  ],
+  "takeaways": [
+    "Location authority is how search engines decide which local businesses to show.",
+    "Every mention of your business, services and area online is a signal, like a road sign pointing to you.",
+    "Geography matters: how close you are to the searcher.",
+    "Your website and business profiles should both say what you do and where.",
+    "Reviews and consistent listings strengthen authority in each market."
+  ],
+  "sections": [
+    {
+      "id": "what",
+      "heading": "What location authority is",
+      "paragraphs": [
+        "In any market there are many businesses that could answer a search. Search engines need a way to choose. They look at signals across the web that confirm what you do and where you do it.",
+        "Think of those signals as road signs on the internet pointing back to your business. The more consistent, relevant signs you have, the stronger your location authority."
+      ]
+    },
+    {
+      "id": "signals",
+      "heading": "The signals that build it",
+      "paragraphs": [
+        "Distance from the searcher is one signal you cannot change. The rest you can build."
+      ],
+      "bullets": [
+        "Your website states your services and the areas you serve.",
+        "Your Google Business Profile and Bing Places listing match your website.",
+        "Directory listings repeat the same name, address and phone.",
+        "Reviews mention your services and your area.",
+        "City or service-area pages describe your work in each market."
+      ]
+    },
+    {
+      "id": "markets",
+      "heading": "Your primary market and new markets",
+      "paragraphs": [
+        "Start with your primary market, where your business is located. Then build pages and content for the surrounding areas you serve. For mobile businesses like hail repair that travel to storms, set up your business profile as a service-area business and create helpful pages for the areas you actually work in.",
+        "Follow the platforms' rules: only list an address where you really operate, and keep every listing accurate. Shortcuts like fake addresses can get listings suspended."
+      ],
+      "prompt": {
+        "label": "City page outline",
+        "text": "Using my Company OS, outline a helpful service-area page for [city] that we actually serve. Include: a headline, a short intro about our work there, the services we offer in that area, 2 local project examples or reviews (placeholders), a list of nearby neighborhoods we serve, 4 local FAQs, and a call to action. Make it unique, not a template with the city name swapped."
+      }
+    },
+    {
+      "id": "voice",
+      "heading": "Mobile, maps and voice",
+      "paragraphs": [
+        "Mobile searchers and voice assistants pull heavily from business profiles and map listings. Keep your hours, phone, services and photos current, and answer common questions in plain language on your site and profile.",
+        "Strong location authority is what gets you a map pin when someone nearby asks their phone for help."
+      ],
+      "prompt": {
+        "label": "Listing consistency check",
+        "text": "Using my Company OS business details, give me a consistency checklist for my listings: the exact name, address, phone, website, hours, categories and services to use everywhere. Then list the 15 most important directories for my industry and area to check."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Search your services on your phone in each area you serve, and note where you do and do not appear.",
+    "optimize": "Fix listing inconsistencies, set up your service area and build helpful pages for your top markets.",
+    "measure": "Track map pack visibility, calls and direction requests per area.",
+    "refill": "Let steady map and voice leads replace some of the time spent chasing work."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What is location authority?",
+      "a": "The signals search engines use to decide which local businesses to show for a search in a given area."
+    },
+    {
+      "q": "How do I show up on maps in areas I serve but am not located in?",
+      "a": "Set up your business profile as a service-area business, build helpful pages for those areas and earn reviews from customers there. Only list addresses where you actually operate."
+    },
+    {
+      "q": "How do I optimize for voice search?",
+      "a": "Keep your business profile complete and current, and answer common questions in clear, plain language on your site."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/boost-your-presence-on-mobile-maps-voice-search/",
+  "fromTranscript": true
+}

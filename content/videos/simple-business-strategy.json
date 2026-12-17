@@ -1,0 +1,92 @@
+{
+  "slug": "simple-business-strategy",
+  "title": "A Simple Content Strategy That Builds Trust Without the Pitch",
+  "description": "Record short videos about your work, customers and process, then publish them everywhere from your CRM. A simple, consistent content system for owners.",
+  "category": "Content and Media",
+  "published": "2025-07-03",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "1YvSAF2H0cA" },
+  "durationMinutes": 10,
+  "intro": [
+    "Media production is about consistency. So is business. In our experience, the simplest plan you will actually follow beats the perfect plan you won't.",
+    "Here is ours. Set a 90-minute timer. When it goes off, record a short video about the work you are doing, the customers you are serving, or how your process works. Give each video one clear call to action.",
+    "That rhythm drives engagement, gives value to your market and sets you apart without pitching your products. In this training I show how we publish those videos everywhere from the CRM in a few minutes each."
+  ],
+  "takeaways": [
+    "Consistency and simplicity win in content, the same as in business.",
+    "Record about three things: the work you do, the customers you serve, and your process and frameworks.",
+    "Educating your dream customer builds trust without selling.",
+    "Publish once from your CRM and syndicate to every channel.",
+    "Do light keyword research before you post, and use AI for the first draft."
+  ],
+  "sections": [
+    {
+      "id": "the-rule",
+      "heading": "The 90-minute rule",
+      "paragraphs": [
+        "Every 90 minutes, record a short video. It does not need a script or a studio. Talk about what you are working on, a customer you just helped, or one part of how you do things.",
+        "When you teach your process, people learn to trust it. You never have to talk about price or push a product. The content does the selling by showing the work."
+      ],
+      "bullets": [
+        "The work you are doing today.",
+        "The customers you serve and the problems you solve for them.",
+        "Your process and frameworks, explained simply."
+      ],
+      "prompt": {
+        "label": "A week of video ideas",
+        "text": "Using my Company OS, give me 15 short-video ideas for this week: 5 about the work we do, 5 about customers we serve (no names), and 5 that teach one step of our process. For each, write a one-line hook and one call to action. Keep every idea under 60 seconds to record."
+      }
+    },
+    {
+      "id": "publish-from-crm",
+      "heading": "Publish once, show up everywhere",
+      "paragraphs": [
+        "Once the video is recorded, upload it to the CRM's media library so your virtual admin can take it from there. In RazoRSharp-CRM, open Marketing, then the Social Planner, and create a new post.",
+        "Choose the social accounts to publish to, add the video, and pick a thumbnail. One post goes out to YouTube Shorts, TikTok, Instagram Reels and your other channels at the same time. You can post now, schedule it, or send it to an approver first if you want a review step."
+      ]
+    },
+    {
+      "id": "keywords-and-ai",
+      "heading": "Use keywords and AI to write the post",
+      "paragraphs": [
+        "Before you write the caption, do a little keyword research. We use vidIQ's keyword tool to find phrases people actually search on YouTube, with healthy search volume and low competition. Look at related keywords and the questions people ask around them.",
+        "Then let AI write the first draft. If you know the framework and the call to action, type them in and generate. If you don't, transcribe the video first and have AI write the title and caption from the transcript. Proof it, polish it, and post."
+      ],
+      "prompt": {
+        "label": "Caption from transcript",
+        "text": "Here is the transcript of my short video and my target keyword \"[keyword]\". Write a caption under 100 words in my brand voice from my Company OS. Open with a hook, teach one point from the video, and end with one call to action. Then give me a title under 60 characters for YouTube Shorts."
+      }
+    },
+    {
+      "id": "commit",
+      "heading": "Commit, measure, repeat",
+      "paragraphs": [
+        "We commit to three to five short videos a day for 30 days, then review what grew. A set window keeps the habit honest and gives you real numbers to learn from.",
+        "Batching helps. In this training the goal was five posts published in about 25 minutes. Once the process is written down, a virtual admin can do it all, and your only job is to keep recording."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Count the time you spend on content each week, and how much of it is publishing rather than recording.",
+    "optimize": "Systematize publishing in your CRM, then hand the checklist to a virtual admin so you only record.",
+    "measure": "Track posts per week, views, engagement and inquiries over each 30-day window.",
+    "refill": "Spend the time you save with customers, and turn those conversations into your next videos."
+  },
+  "inlineOffer": "webclass",
+  "faq": [
+    {
+      "q": "What should I post if I don't want to sell?",
+      "a": "Teach. Show the work you are doing, the customers you help and how your process works. Education builds trust, and trust is what leads to sales."
+    },
+    {
+      "q": "How many videos should I post?",
+      "a": "Pick a number you can keep. We run 30-day sprints of three to five short videos a day, then review the results and adjust."
+    },
+    {
+      "q": "Do I have to post to each channel by hand?",
+      "a": "No. A social planner in your CRM publishes one post to all your channels at once, or on a schedule, with an optional approval step."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/simple-business-strategy/",
+  "fromTranscript": true
+}

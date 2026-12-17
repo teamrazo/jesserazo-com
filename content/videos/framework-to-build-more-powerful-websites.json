@@ -1,0 +1,99 @@
+{
+  "slug": "framework-to-build-more-powerful-websites",
+  "title": "A Website Framework That Works Like an Asset, Not a Brochure",
+  "description": "Combine funnels with lasting web assets: organize your site into company, brand, trust and business pages so every page has a purpose and ranks over time.",
+  "category": "Websites and Tech",
+  "published": "2022-03-29",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "WtJpxTcc1lw" },
+  "durationMinutes": 10,
+  "intro": [
+    "The last thing you want is a website that is only informational. Over the past several years the focus has shifted to funnels, and we agree that every page should have a specific purpose.",
+    "But we also want websites to be lasting assets that rank organically and work with paid ads. In this training I share the four buckets we use to get both: a site that converts and pays you dividends well into the future."
+  ],
+  "takeaways": [
+    "Every page should have a specific outcome or intention.",
+    "Combine funnel thinking with building assets that rank over time.",
+    "Organize pages into four buckets: company, brand, trust and credibility, and business.",
+    "Profile pages for your team build connection and trust.",
+    "Ecommerce and membership sites need extra pages on top of these."
+  ],
+  "sections": [
+    {
+      "id": "funnels-and-assets",
+      "heading": "Funnels and assets together",
+      "paragraphs": [
+        "Funnels direct people toward one action. Assets keep bringing in traffic month after month. The best websites do both: each page has a clear next step, and the site as a whole is built to rank and support ads.",
+        "This framework covers your primary products and services. Ecommerce stores add account and checkout pages, and membership sites add login and member areas."
+      ]
+    },
+    {
+      "id": "company",
+      "heading": "Bucket 1: Company pages",
+      "paragraphs": [
+        "Company or story pages communicate who you are: the homepage, about page and contact page. We strongly encourage profile pages for your team. People want to know who they will work with."
+      ]
+    },
+    {
+      "id": "brand",
+      "heading": "Bucket 2: Brand pages",
+      "paragraphs": [
+        "Brand pages share your mission, your values and any cause you support. Aligning your business with a cause gives customers a reason to choose you beyond price, and gives your team something to be proud of."
+      ]
+    },
+    {
+      "id": "trust",
+      "heading": "Bucket 3: Trust and credibility pages",
+      "paragraphs": [
+        "Reviews, testimonials, case studies, accreditations and awards. These pages answer the question every new visitor has: can I trust them to deliver?"
+      ]
+    },
+    {
+      "id": "business",
+      "heading": "Bucket 4: Business and landing pages",
+      "paragraphs": [
+        "Business pages are optimized for a service, a product and a location, so they rank organically. Landing pages focus on one offer and one action, so they convert paid traffic.",
+        "Together they turn the site into a lead engine."
+      ],
+      "prompt": {
+        "label": "Page purpose map",
+        "text": "Here is my sitemap: [paste page list]. Using my Company OS, assign each page to one of four buckets (company, brand, trust and credibility, business and landing) and write the single intended outcome for each page. Flag pages with no clear purpose and pages that are missing."
+      }
+    },
+    {
+      "id": "next-steps",
+      "heading": "Give every page a next step",
+      "paragraphs": [
+        "Go page by page and ask: what should someone do after reading this? Add one clear call to action that fits the page's purpose.",
+        "That one change turns an informational site into one that moves people forward."
+      ],
+      "prompt": {
+        "label": "Team profile page",
+        "text": "Write a team profile page section for [name, role] using my Company OS for voice. Include a short intro, what they help customers with, one personal detail they are comfortable sharing, and a call to action to book with them. Under 150 words."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "List every page on your site and write down its purpose. Note the ones without a clear next step.",
+    "optimize": "Fill gaps in the four buckets and add one call to action to every page.",
+    "measure": "Track leads by page and which pages bring organic traffic over time.",
+    "refill": "Let the site do more of the introducing so your team spends time with qualified leads."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What is the difference between a funnel and a website?",
+      "a": "A funnel guides people to one action. A website is a lasting asset with many pages. The best sites give every page a clear next step and are built to rank."
+    },
+    {
+      "q": "Should I add team profile pages?",
+      "a": "Yes. People want to know who they will work with, and profiles build trust and connection."
+    },
+    {
+      "q": "What are brand pages?",
+      "a": "Pages that share your mission, values and any cause you support, giving customers reasons to choose you beyond price."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/framework-to-build-more-powerful-websites/",
+  "fromTranscript": true
+}

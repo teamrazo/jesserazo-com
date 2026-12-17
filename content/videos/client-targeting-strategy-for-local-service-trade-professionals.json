@@ -1,0 +1,86 @@
+{
+  "slug": "client-targeting-strategy-for-local-service-trade-professionals",
+  "title": "Client Targeting Strategy for Local Service and Trade Professionals",
+  "description": "Define who you serve before deciding how to reach them. Segment your existing customers, find your ideal customer and build messages that land.",
+  "category": "Local Marketing and SEO",
+  "published": "2021-10-19",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "vN5kZuDPFu8" },
+  "durationMinutes": 25,
+  "intro": [
+    "Client targeting can be one of the hardest steps in marketing a local business. Narrowing your focus feels like you might miss out on everyone else.",
+    "In this Monday kickoff call I share what I have learned about client targeting, including a shift in my own business, and simple strategies to save time and money on local marketing."
+  ],
+  "takeaways": [
+    "Define who you are targeting before you decide how to reach them.",
+    "Clear targeting puts the right message in front of the right people at the right time.",
+    "Start with your existing customers and look for what they have in common.",
+    "Segment, then write messaging for each segment.",
+    "When targeting is clear, content and campaigns get much easier."
+  ],
+  "sections": [
+    {
+      "id": "who-first",
+      "heading": "Define who before how",
+      "paragraphs": [
+        "Many owners jump straight to tactics: which platform, which ad, which post. But the first step is deciding who you are trying to reach.",
+        "When you are clear about who you serve, the message gets more compelling and the rest of your marketing is much easier. If you struggle to plan content or campaigns, targeting is usually the missing foundation."
+      ]
+    },
+    {
+      "id": "existing-customers",
+      "heading": "Start with your existing customers",
+      "paragraphs": [
+        "Look at the customers you already have. What do the best ones have in common? Industry, location, size, the problem they came with, how they found you.",
+        "Those shared traits show you who your ideal customer is and how to segment the rest."
+      ],
+      "prompt": {
+        "label": "Segment my customers",
+        "text": "Here is a list of my customers with a few details each: [paste, without private information]. Using my Company OS, group them into 3 to 5 segments by shared traits. For each segment, describe the ideal customer, the problem they came with, how profitable they are, and one message that would speak to them. Recommend which segment to focus on first."
+      }
+    },
+    {
+      "id": "my-story",
+      "heading": "How targeting changed my business",
+      "paragraphs": [
+        "Early on, much of our work was with nonprofits, along with some local businesses. Our campaigns were built around nonprofits and helping them tell their story.",
+        "Looking closely at who we served best, and who we could help most, led us to sharpen our focus. Each time we got clearer about who we served, our messaging got stronger and selling got easier."
+      ]
+    },
+    {
+      "id": "messaging",
+      "heading": "Message each segment",
+      "paragraphs": [
+        "Once you have segments, write for each one. Name their challenge, show you understand it, and offer a clear next step.",
+        "Ask for feedback regularly. Your customers will tell you which messages land and which do not."
+      ],
+      "prompt": {
+        "label": "Segment messaging",
+        "text": "For my top customer segment from my Company OS, write: a one-line description of who they are, their top 3 challenges in their own words, a headline for my website, a 3-sentence ad, and a short email opener. Keep the tone calm and direct."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Review your last 20 customers and note which were the best fit and most profitable.",
+    "optimize": "Pick one segment and rewrite your website headline, ads and emails for them.",
+    "measure": "Track lead quality, close rate and cost per lead for that segment.",
+    "refill": "Spend less time on poor-fit leads and more on customers you serve best."
+  },
+  "inlineOffer": "coach",
+  "faq": [
+    {
+      "q": "How do I find my ideal customer?",
+      "a": "Look at your best existing customers and find what they have in common: industry, location, problem and how they found you."
+    },
+    {
+      "q": "Will targeting a niche lose me other customers?",
+      "a": "You can still serve others. Clear targeting makes your marketing stronger, and the right people respond faster."
+    },
+    {
+      "q": "What is customer segmentation?",
+      "a": "Grouping customers by shared traits so you can write messages and offers that fit each group."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/client-targeting-strategy-for-local-service-trade-professionals/",
+  "fromTranscript": true
+}

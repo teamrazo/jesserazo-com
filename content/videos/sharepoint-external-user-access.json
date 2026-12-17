@@ -1,0 +1,79 @@
+{
+  "slug": "sharepoint-external-user-access",
+  "title": "How to Give External Users Access to SharePoint the Right Way",
+  "description": "Invite vendors, clients and contractors into a SharePoint workspace with the right permissions, fix common login problems, and turn it into a repeatable SOP.",
+  "category": "Websites and Tech",
+  "published": "2025-05-27",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "rRg6_odJ-i8" },
+  "durationMinutes": 4,
+  "intro": [
+    "If you work with outside vendors, clients or contractors, sooner or later you need them inside your SharePoint workspace. And sooner or later, someone hits a permissions wall.",
+    "Explaining the same steps to every new partner is a time leak. In this short training I show the three things that make external access work every time, so you can write it down once and hand it off."
+  ],
+  "takeaways": [
+    "Add external collaborators to the Members group, which gives edit access.",
+    "Send the email invitation so they can set up their sign-in.",
+    "Remove old or duplicate user entries when permissions get stuck.",
+    "Always share the exact site URL for the workspace they need.",
+    "Write the steps down once so anyone on your team can do it."
+  ],
+  "sections": [
+    {
+      "id": "permissions",
+      "heading": "1. Choose the right permission group",
+      "paragraphs": [
+        "Sign in to the SharePoint site, open the gear icon in the top right, then choose Site permissions and Advanced permissions. You will see the groups for the site.",
+        "Each group has a different level of access. Pick the lowest level that lets the person do their job."
+      ],
+      "bullets": [
+        "Members: edit access, read and write. Use this for collaborators.",
+        "Visitors: read-only access.",
+        "Owners: full control of the site settings. Keep this group small."
+      ]
+    },
+    {
+      "id": "invite",
+      "heading": "2. Invite them by email",
+      "paragraphs": [
+        "To invite an external collaborator, open the Members group and select New. Type or paste their email address, make sure Send an email invitation is checked, and select Share.",
+        "The invitation takes them to the sign-in screen, where they set up their password with the correct email address."
+      ]
+    },
+    {
+      "id": "troubleshoot",
+      "heading": "3. Fix the two most common problems",
+      "paragraphs": [
+        "If permissions get stuck, delete the old user entry and invite them again. Duplicate entries for the same person are a common cause of access errors.",
+        "The other common problem is the wrong link. Most organizations have several project sites. Make sure you send the exact URL for the workspace the person needs. With the right URL, the right email and the invitation, it works."
+      ],
+      "prompt": {
+        "label": "Write the SOP",
+        "text": "Turn these steps into a one-page SOP for my team to give an external user access to a SharePoint workspace: open Site permissions, then Advanced permissions; add them to Members; send the email invitation; share the exact site URL; if access fails, remove duplicate entries and re-invite. Add a short checklist, a message template to send the new user, and a line on when to use Visitors instead of Members."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Count how often you personally set up access or fix logins for outside partners each month.",
+    "optimize": "Systematize it this week: write the SOP from this page and hand it to a team member or virtual admin.",
+    "measure": "Track access requests handled without you and the time it takes a new partner to get in.",
+    "refill": "Use the time on the project itself, not on getting people into it."
+  },
+  "inlineOffer": "coach",
+  "faq": [
+    {
+      "q": "Which group should an outside vendor be in?",
+      "a": "Usually Members, which gives read and write access. Use Visitors if they only need to view files, and keep Owners for your own admins."
+    },
+    {
+      "q": "Why can't my external user sign in?",
+      "a": "The two most common causes are a duplicate user entry and the wrong site URL. Remove the old entry, re-send the invitation and share the exact workspace link."
+    },
+    {
+      "q": "Does this need Microsoft 365?",
+      "a": "Yes. This is for organizations that use SharePoint in Microsoft 365 for project workspaces."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/sharepoint-external-user-access/",
+  "fromTranscript": true
+}

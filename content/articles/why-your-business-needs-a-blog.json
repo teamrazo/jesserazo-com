@@ -1,0 +1,87 @@
+{
+  "slug": "why-your-business-needs-a-blog",
+  "title": "Why Your Business Still Needs a Blog",
+  "description": "A blog shows you are open, proves you know your trade and gets found by search and AI tools. Here is how to start one that does not eat your week.",
+  "category": "Websites and Content",
+  "published": "2012-06-25",
+  "intro": [
+    "Every business should publish. Buyers check your site to see if you are still active and if you know your trade. A quiet blog, or no blog, sends them to someone who looks more engaged.",
+    "In 2012 the reason was search engines. Today it is search engines and AI assistants. Both reward clear, useful answers to real questions. The good news is the method is the same."
+  ],
+  "takeaways": [
+    "Publish on your own website so the value builds on a site you own.",
+    "Teach more than you sell. Useful answers earn trust and links.",
+    "One steady post a month beats ten posts and then silence.",
+    "Turn every client question into a post. That is your topic list."
+  ],
+  "sections": [
+    {
+      "id": "start-on-your-own-site",
+      "heading": "Start on your own site",
+      "paragraphs": [
+        "You can publish on a free platform, but the value then builds on someone else's site. Publish on your own website so every post adds to an asset you own.",
+        "If your site makes publishing hard, that is a site problem, not a writing problem. A modern site should let you post in minutes."
+      ]
+    },
+    {
+      "id": "teach-more-than-you-sell",
+      "heading": "Teach more than you sell",
+      "paragraphs": [
+        "The blogs that win give something away. Answer the questions your buyers ask before they call. Explain how to choose, what it costs to wait and what good looks like.",
+        "When people get real value without a pitch every time, they come back. When they are ready, they already trust you."
+      ],
+      "bullets": [
+        "Questions clients ask on every sales call",
+        "Mistakes you see owners make in your field",
+        "Before and after stories, with permission",
+        "How your process works, step by step"
+      ]
+    },
+    {
+      "id": "turn-questions-into-posts",
+      "heading": "Turn questions into posts",
+      "paragraphs": [
+        "Keep a running list of every question a client asks. Each one is a post. Write the answer the way you would say it out loud.",
+        "Then reuse it: a short video, an email, a social post and an answer in your FAQ. One idea, five places."
+      ],
+      "prompt": {
+        "label": "Build your topic list",
+        "text": "Here are the questions my clients ask most: [paste 10 questions]. Group them into 4 themes. For each theme, give me 3 blog post titles a buyer would search for, written in plain language, with a one-line summary of the answer."
+      }
+    },
+    {
+      "id": "make-it-a-system",
+      "heading": "Make publishing a system",
+      "paragraphs": [
+        "Publishing fails when it depends on your free time. Put it in your Company OS: one topic list, one template, one day a month and one person who owns it.",
+        "AI can draft from your notes and your voice. You review and approve. LEVER AI manages and monitors the calendar so a missed month gets flagged, not forgotten."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Count the posts you published in the last 12 months and the hours each one took.",
+    "optimize": "Build a topic list from client questions and a simple template. Hand off the first draft.",
+    "measure": "Track visits, time on page and leads from each post, plus your hours per post.",
+    "refill": "Reuse each post as video, email and social content, and put the saved time into client work."
+  },
+  "inlineOffer": "webclass",
+  "faq": [
+    {
+      "q": "How often should a small business blog?",
+      "a": "Once a month on a steady schedule is a strong start. Consistency matters more than volume."
+    },
+    {
+      "q": "Is blogging still worth it with AI search?",
+      "a": "Yes. AI assistants pull from clear, useful pages. A post that answers a real question well is more valuable now, not less."
+    },
+    {
+      "q": "Can AI write my posts?",
+      "a": "AI can draft from your notes. Your experience, examples and judgment are what make the post worth reading. Always review before you publish."
+    }
+  ],
+  "sourceUrls": [
+    "https://www.razorsharpnetworks.com/boost-your-business-with-a-blog/"
+  ],
+  "updated": "2026-12-16",
+  "sourceUrl": "https://www.razorsharpnetworks.com/boost-your-business-with-a-blog/"
+}

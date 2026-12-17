@@ -1,0 +1,91 @@
+{
+  "slug": "local-marketing-link-structure-and-naming-system-local-marketing-hack",
+  "title": "Local SEO Link Structure and Page Naming: Location, Category, Service",
+  "description": "A naming and URL system for local service pages, organized by location, category and service, plus how search results pages are built and why FAQs matter.",
+  "category": "Local Marketing and SEO",
+  "published": "2021-09-14",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "JEYILYXG1HQ" },
+  "durationMinutes": 15,
+  "intro": [
+    "Titles, tags and meta descriptions all help pages rank in local search. One strategy most sites miss is a clear link structure and naming system.",
+    "In this technical SEO hack I break down what a local search results page looks like, then show the naming system we use to organize pages by location, category and service so search engines and visitors understand them instantly."
+  ],
+  "takeaways": [
+    "Know the anatomy of a search: ads, map pack, business profiles, organic results and how-to or FAQ sections.",
+    "Name and structure pages by location, then category, then service.",
+    "Keep URLs short, readable and consistent across the site.",
+    "Add FAQs to every service page to show up in question and how-to sections.",
+    "Consistency helps search engines understand where you work and what you do."
+  ],
+  "sections": [
+    {
+      "id": "anatomy",
+      "heading": "The anatomy of a local search",
+      "paragraphs": [
+        "Search for a local service, like dent repair near me, and the page has several parts. Paid ads appear at the top when someone is running them. Below that is the map pack, tied to business profiles and reviews. Then come organic listings and, often, question or how-to sections.",
+        "Each part is a chance to show up. Paid ads are the fastest way to the top. The map pack and organic listings take more work but keep paying off."
+      ]
+    },
+    {
+      "id": "naming",
+      "heading": "A naming system: location, category, service",
+      "paragraphs": [
+        "Organize service pages in a consistent pattern. Start with the location, then the category, then the specific service. The page title, heading and URL should follow the same order.",
+        "For example, a restoration company in Vacaville might use a URL like /vacaville/water-damage/flood-cleanup with a title like Flood Cleanup in Vacaville, CA. Every service and city follows the same pattern."
+      ],
+      "bullets": [
+        "Location: the city or area you serve.",
+        "Category: the group of services.",
+        "Service: the specific thing someone searches for."
+      ],
+      "prompt": {
+        "label": "Page naming plan",
+        "text": "Using my Company OS, list my service categories and services, and the cities I serve. Build a page plan using the pattern location / category / service. For each page give: the URL, the page title (under 60 characters), the H1 and a meta description (under 155 characters). Start with my primary city and top 5 services."
+      }
+    },
+    {
+      "id": "faqs",
+      "heading": "Add FAQs to every service page",
+      "paragraphs": [
+        "Search engines often show question and how-to sections in local results. We help clients build FAQs for each service: short, direct answers to the questions customers actually ask.",
+        "FAQs help you appear in those sections, answer voice searches and give AI search tools clear facts to cite."
+      ],
+      "prompt": {
+        "label": "Service FAQs",
+        "text": "Write 6 FAQs for my [service] page in [city] using my Company OS. Use questions customers ask before booking (cost factors, timing, process, insurance, warranty, how to prepare). Answer each in 2 to 3 sentences with the direct answer first. Then provide FAQPage JSON-LD."
+      }
+    },
+    {
+      "id": "differentiate",
+      "heading": "Stand out from other local providers",
+      "paragraphs": [
+        "Many local competitors have one generic services page. A clear structure with a page for each service and location, each with its own FAQs, tells search engines exactly what you do and where.",
+        "That clarity is what helps you rank for specific searches and get chosen by people ready to buy."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "List your service pages and URLs, and check whether they follow one consistent pattern.",
+    "optimize": "Adopt the location, category, service pattern for new pages and add FAQs to each.",
+    "measure": "Track rankings and leads per service page and per location.",
+    "refill": "Let well-structured pages bring in steady organic leads so you rely less on ads."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "How should I structure URLs for local service pages?",
+      "a": "Use a consistent pattern such as location, then category, then service, with short, readable words."
+    },
+    {
+      "q": "Do FAQs help local SEO?",
+      "a": "Yes. They answer real questions, can appear in question sections and voice results, and help search engines understand the page."
+    },
+    {
+      "q": "What is the map pack?",
+      "a": "The map and business listings that appear near the top of local search results, based on business profiles, reviews and distance."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/local-marketing-link-structure-and-naming-system-local-marketing-hack/",
+  "fromTranscript": true
+}

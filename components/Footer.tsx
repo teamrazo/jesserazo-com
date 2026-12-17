@@ -10,6 +10,9 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
     links: [
       ["/about", "My Story"],
       ["/work-with-jesse", "Work with Jesse"],
+      ["/videos", "Video Training"],
+      ["/articles", "Articles"],
+      ["/reviews", "Client Reviews"],
       ["/legacy", "Legacy"],
     ],
   },
@@ -17,8 +20,12 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
     title: "Programs",
     links: [
       [LINKS.proximity, "Proximity Challenge"],
-      [LINKS.timeback, "TimeBACK Audit"],
+      [LINKS.timeback, "Deploy LEVER"],
+      [LINKS.webclass, "Free webclass"],
+      ["https://www.gitlever.ai/free-audit", "Free 2-minute audit"],
+      ["https://www.gitlever.ai/company-os", "Company-OS"],
       [LINKS.lever, "LEVER AI"],
+      ["https://pillar.razorsharpnetworks.com/webassetfx-smart-sites", "WebAssetFX Smart Sites"],
       [LINKS.partner, "Partner Program"],
     ],
   },

@@ -1,0 +1,91 @@
+{
+  "slug": "create-offers-so-powerful-that-people-would-feel-dumb-saying-no-to-them",
+  "title": "How to Create an Offer That Is Easy to Say Yes To",
+  "description": "The five parts of a winning offer and how to evolve from selling a product to selling a process: solve a real problem, raise value, lower risk and reduce friction.",
+  "category": "Offers and Sales",
+  "published": "2022-05-10",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "y9Z4-4q1lB4" },
+  "durationMinutes": 30,
+  "intro": [
+    "If sales and marketing are hard to scale, look at the offer first. A strong offer can be the difference between a business that thrives and one that is stuck.",
+    "This is step two of the Local Legend Marketing Method, after client targeting. I cover what makes a winning offer and how to evolve from selling a product or service to selling a process that puts you in a category of one."
+  ],
+  "takeaways": [
+    "Fix the offer before you spend more on marketing.",
+    "A winning offer solves a real problem your market is facing.",
+    "It creates excitement, has high perceived value, low risk and is easy to say yes to.",
+    "Package what you do as a named process, not a commodity.",
+    "A unique process lets you compete in a market of one."
+  ],
+  "sections": [
+    {
+      "id": "why-offer",
+      "heading": "Why the offer comes first",
+      "paragraphs": [
+        "More traffic to a weak offer just means more people saying no. When the offer is right, every other part of marketing gets easier: ads convert better, sales conversations are shorter, and referrals happen naturally."
+      ]
+    },
+    {
+      "id": "five-parts",
+      "heading": "The five parts of a winning offer",
+      "paragraphs": [
+        "Check your offer against these five. Most offers are strong on one or two and weak on the rest."
+      ],
+      "bullets": [
+        "It solves a problem your target market is experiencing right now.",
+        "It creates excitement and anticipation in your prospects.",
+        "It has high perceived value compared with the price.",
+        "It has low risk, through warranties, clear terms or a trial step.",
+        "It is easy to say yes to, with a simple next step."
+      ],
+      "prompt": {
+        "label": "Offer scorecard",
+        "text": "Here is my current offer: [describe it]. Using my Company OS, score it from 1 to 10 on each of the five parts: solves a real problem, creates excitement, high perceived value, low risk, easy to say yes. For the two lowest scores, give me three specific changes each."
+      }
+    },
+    {
+      "id": "product-to-process",
+      "heading": "From product to process",
+      "paragraphs": [
+        "When you sell a product or service, buyers compare you on price. When you sell a process, a named, step-by-step way of getting them a result, there is nothing to compare you to.",
+        "Look at how you already deliver results. Name the steps, give the process a name, and show customers where they are in it. That is how you create a category of one, a blue ocean where you are not fighting competitors on price."
+      ],
+      "prompt": {
+        "label": "Name your process",
+        "text": "Using my Company OS, describe how we deliver results for customers today. Turn it into a named 4 to 6 step process, with a short name for each step, what the customer gets at each step, and a one-line promise for the whole process. Give me 3 options for the process name."
+      }
+    },
+    {
+      "id": "reduce-friction",
+      "heading": "Reduce sales friction",
+      "paragraphs": [
+        "Even a great offer stalls if it is hard to buy. Remove steps, answer common questions up front, and give people a low-risk first step such as an audit, an assessment or a starter package.",
+        "Gated content, like a free guide or training in exchange for contact details, can warm people up before they see the full offer."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Score your main offer on the five parts and note where sales conversations stall.",
+    "optimize": "Package your delivery as a named process and add a low-risk first step.",
+    "measure": "Track close rate, time to close and average sale before and after the change.",
+    "refill": "Spend the time you save on fewer, better sales conversations."
+  },
+  "inlineOffer": "webclass",
+  "faq": [
+    {
+      "q": "What makes an offer hard to refuse?",
+      "a": "It solves a real problem, creates excitement, has high perceived value, low risk and a simple next step."
+    },
+    {
+      "q": "What does selling a process mean?",
+      "a": "Packaging how you deliver results as named steps, so buyers see a unique path to their outcome instead of a commodity to compare on price."
+    },
+    {
+      "q": "What is a blue ocean offer?",
+      "a": "An offer unique enough that you are not competing directly with others, often because it is built around your own process."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/create-offers-so-powerful-that-people-would-feel-dumb-saying-no-to-them/",
+  "fromTranscript": true
+}

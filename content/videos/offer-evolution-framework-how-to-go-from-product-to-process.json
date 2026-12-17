@@ -1,0 +1,91 @@
+{
+  "slug": "offer-evolution-framework-how-to-go-from-product-to-process",
+  "title": "Offer Evolution: How to Go From Selling a Product to Selling a Process",
+  "description": "Change the conversation from commodity to process. The parts of a strong offer: value, honest urgency and scarcity, risk reversal, and feedback loops to test it.",
+  "category": "Offers and Sales",
+  "published": "2021-04-26",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "Ppwb6jnCQ1M" },
+  "durationMinutes": 30,
+  "intro": [
+    "Whether you run a dry cleaner, a gym, a professional service or a trade, if you change the conversation, you change your results.",
+    "This Monday training builds on client targeting. Once you know who you serve, the next step is how: moving from selling products and services, which buyers see as commodities, to selling a process that solves their challenge in a new and better way."
+  ],
+  "takeaways": [
+    "Products and services are commodities. Your process is unique.",
+    "Frame your offer as a better way to reach the customer's desired outcome.",
+    "Strong offers build value, use honest urgency and scarcity, and reverse risk.",
+    "Create feedback loops with customers and let the market tell you what works.",
+    "Test offers quickly rather than guessing."
+  ],
+  "sections": [
+    {
+      "id": "commodity-to-process",
+      "heading": "From commodity to process",
+      "paragraphs": [
+        "When you sell what everyone else sells, buyers compare on price. When you sell a process, your own way of delivering the result, there is nothing to compare you with.",
+        "Position your process as a new and exciting way to solve the challenge or reach the outcome. With the right positioning, interest and engagement follow."
+      ],
+      "prompt": {
+        "label": "Reframe your offer",
+        "text": "Here is how I describe my service today: [paste]. Using my Company OS, rewrite it as a process offer: name the process, list the steps, describe the desired outcome in the customer's words, and explain what makes our way different. Give me a before and after version of my main headline."
+      }
+    },
+    {
+      "id": "characteristics",
+      "heading": "What makes a great offer",
+      "paragraphs": [
+        "Great offers share a few characteristics. Use them honestly. False urgency or fake scarcity damages trust."
+      ],
+      "bullets": [
+        "Value: the outcome is clearly worth more than the price.",
+        "Urgency: a real reason to act now, like a seasonal window or schedule.",
+        "Scarcity: a real limit, like available appointments or capacity.",
+        "Risk reversal: warranties, clear terms or a low-risk first step."
+      ]
+    },
+    {
+      "id": "feedback-loops",
+      "heading": "Let the market tell you",
+      "paragraphs": [
+        "We have plenty of ideas about what will work, but the market decides. Create feedback loops with your customers: ask what made them buy, what almost stopped them, and what they would change.",
+        "Then test offers quickly, keep what works and drop what does not."
+      ],
+      "prompt": {
+        "label": "Offer feedback questions",
+        "text": "Using my Company OS, write 6 short questions to ask new customers about our offer: what made them choose us, what almost stopped them, what they compared us to, what they value most, what was unclear, and what would make it a clear yes. Then suggest how to collect and review the answers each month."
+      }
+    },
+    {
+      "id": "proof",
+      "heading": "Proof, polish, publish",
+      "paragraphs": [
+        "Once an offer takes shape, prove it with customer results, polish the wording, and publish it in your marketing so you can test it in the market.",
+        "Each round of feedback evolves the offer, which is where the framework gets its name."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Write down how you describe your offer today and note how often prospects ask about price first.",
+    "optimize": "Reframe the offer around your process and add honest urgency and risk reversal.",
+    "measure": "Track close rate, price objections and feedback themes month to month.",
+    "refill": "Spend less time defending price and more time serving customers."
+  },
+  "inlineOffer": "coach",
+  "faq": [
+    {
+      "q": "What does selling a process mean?",
+      "a": "Presenting your work as a named, step-by-step way to get the customer's result, instead of a commodity product or service."
+    },
+    {
+      "q": "Is it okay to use urgency and scarcity?",
+      "a": "Yes, when they are real, such as limited appointments or a seasonal window. Fake urgency damages trust."
+    },
+    {
+      "q": "What is risk reversal?",
+      "a": "Reducing the buyer's risk with warranties, clear terms or a small first step, so saying yes feels safe."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/offer-evolution-framework-how-to-go-from-product-to-process/",
+  "fromTranscript": true
+}

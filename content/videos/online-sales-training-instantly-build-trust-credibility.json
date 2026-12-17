@@ -1,0 +1,94 @@
+{
+  "slug": "online-sales-training-instantly-build-trust-credibility",
+  "title": "Build Trust and Credibility Online: 4 Signals Buyers Look For",
+  "description": "Four trust signals that give online buyers confidence: website security, clear policies, media mentions and certifications, plus the referrals that tie it together.",
+  "category": "Websites and Tech",
+  "published": "2022-05-06",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "j-Gv33P5YV4" },
+  "durationMinutes": 15,
+  "intro": [
+    "People who have never met you decide in seconds whether your website feels safe. Before they read your offer, they are looking for signs that you are legitimate.",
+    "In this training I share four areas to focus on, in order of priority, to give prospects the confidence they need to buy. Then I cover the one thing you should always be asking for."
+  ],
+  "takeaways": [
+    "Security first: a secure site and visible security signals reassure buyers.",
+    "Make privacy, terms and return policies easy to find and easy to read.",
+    "Show media mentions and press with an \"as seen on\" section.",
+    "Display certifications and accreditations, especially in regulated industries.",
+    "Always ask for referrals and reviews. They are the strongest proof."
+  ],
+  "sections": [
+    {
+      "id": "security",
+      "heading": "1. Website security",
+      "paragraphs": [
+        "Security is a top concern for anyone sharing personal or payment information. Make sure your site runs on HTTPS with a valid certificate, and show security signals near forms and checkout.",
+        "For medical offices handling patient information and businesses taking payments, this is the first step, not an extra."
+      ]
+    },
+    {
+      "id": "policies",
+      "heading": "2. Clear policies",
+      "paragraphs": [
+        "Clear privacy, terms and return policies lower the perceived risk of buying. Link them where people make decisions, like the footer, forms and checkout, and summarize key points with simple icons or short lines.",
+        "Being upfront about how you handle data and returns shows professionalism and respect."
+      ],
+      "prompt": {
+        "label": "Plain-language policy summary",
+        "text": "Here is my return or privacy policy: [paste]. Using my Company OS for voice, write a plain-language summary of the 4 points customers care most about, each in one short sentence, that I can show near my checkout or contact form. Do not change the meaning of the policy."
+      }
+    },
+    {
+      "id": "media",
+      "heading": "3. Media mentions",
+      "paragraphs": [
+        "Being featured by reputable outlets builds authority instantly. Share your news through press releases, local media and industry publications, then show those mentions in an \"as seen on\" section.",
+        "Only show outlets that actually featured you, and link to the coverage when you can."
+      ]
+    },
+    {
+      "id": "certifications",
+      "heading": "4. Certifications and accreditations",
+      "paragraphs": [
+        "Licenses, certifications, memberships and awards show you meet a standard. In regulated industries like healthcare, they can be what sets you apart from competitors who do not display theirs.",
+        "Put them where people decide: on service pages, near calls to action and on your about page."
+      ],
+      "prompt": {
+        "label": "Trust signal audit",
+        "text": "Review my website [URL] for trust signals using these four areas: security, clear policies, media mentions, and certifications. Using my Company OS for what we have, list what is missing or hard to find on each key page, and where to place each signal for the biggest impact."
+      }
+    },
+    {
+      "id": "referrals",
+      "heading": "Always ask for referrals and reviews",
+      "paragraphs": [
+        "The four signals build confidence. Referrals and reviews close the gap. Hearing from real customers is the strongest proof you can offer.",
+        "Make asking a system: after every successful job, request a review and invite a referral."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Check your homepage, key service pages and checkout for each of the four trust signals.",
+    "optimize": "Add the missing signals and automate review and referral requests after each job.",
+    "measure": "Track conversion rate on key pages and the number of new reviews and referrals each month.",
+    "refill": "Spend less time overcoming doubts on sales calls and more time serving customers."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "How do I make my website more trustworthy?",
+      "a": "Use HTTPS, show clear policies, display real media mentions and certifications, and feature reviews from real customers."
+    },
+    {
+      "q": "Where should trust signals go on a page?",
+      "a": "Near the places people decide: forms, calls to action, checkout and the top of key service pages."
+    },
+    {
+      "q": "What is the strongest trust signal?",
+      "a": "Reviews and referrals from real customers, because they come from people like your prospects."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/online-sales-training-instantly-build-trust-credibility/",
+  "fromTranscript": true
+}

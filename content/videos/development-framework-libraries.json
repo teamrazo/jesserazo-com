@@ -1,0 +1,100 @@
+{
+  "slug": "development-framework-libraries",
+  "title": "The Website Development Framework: 5 Buckets Every Business Site Needs",
+  "description": "The five page buckets we use to plan every website: company pages, trust and credibility, terms and compliance, business pages and funnel pages.",
+  "category": "Websites and Tech",
+  "published": "2023-08-11",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "dmHJ1-wqCoI" },
+  "durationMinutes": 6,
+  "intro": [
+    "A website should pay your company a dividend. It should bring in leads, prospects and, in the end, customers. Most sites do not, because they were built page by page with no plan.",
+    "In this short training I share the framework we use to organize every website project. We break every site into five buckets. Each bucket has a job, and together they cover everything a visitor needs to trust you and take the next step."
+  ],
+  "takeaways": [
+    "Organize every website into five buckets before you design a single page.",
+    "Company pages say who you are. Trust pages prove it.",
+    "Terms and compliance pages protect you, including accessibility and data use.",
+    "Business pages are built for your ideal customer, your location and your services.",
+    "Funnel pages limit choices to drive one specific outcome."
+  ],
+  "sections": [
+    {
+      "id": "company",
+      "heading": "Bucket 1: Company pages",
+      "paragraphs": [
+        "These pages communicate everything about your company: home, about, team profiles, contact and brand pages. They answer the first question every visitor has: who is this?"
+      ]
+    },
+    {
+      "id": "trust",
+      "heading": "Bucket 2: Trust and credibility",
+      "paragraphs": [
+        "Case studies, reviews, testimonials, accreditations, awards, your cause, your mission and your core values. These pages build trust with people who do not know you yet.",
+        "If your website is not generating leads, look here first. Visitors rarely act until they believe you can deliver."
+      ]
+    },
+    {
+      "id": "compliance",
+      "heading": "Bucket 3: Terms and compliance",
+      "paragraphs": [
+        "Terms of use, privacy and data use policies, cookie consent, and accessibility statements. These are important because of the legal risk when a site is not compliant, especially around accessibility and data use.",
+        "Get this bucket in place early. It protects the business and builds confidence with visitors who check."
+      ]
+    },
+    {
+      "id": "business",
+      "heading": "Bucket 4: Business pages",
+      "paragraphs": [
+        "This is where marketing begins. Business pages are optimized for your ideal customer, your location, and your products or services.",
+        "They work for search, helping you show up organically, and for paid advertising, giving each campaign a focused page to land on."
+      ],
+      "prompt": {
+        "label": "Plan your business pages",
+        "text": "Using my Company OS, list the business pages my website needs. Create one row per service and per location I serve, with: page title, the main search phrase, who it is for, the problem it solves and the call to action. Flag any services or locations that should be combined or split."
+      }
+    },
+    {
+      "id": "funnel",
+      "heading": "Bucket 5: Funnel pages",
+      "paragraphs": [
+        "Landing pages, sales pages, lead generation pages and thank-you pages. Funnel pages direct traffic toward one desired outcome, so they deliberately limit choices.",
+        "The thank-you page matters too. It sets expectations for what happens next and keeps the experience moving."
+      ]
+    },
+    {
+      "id": "audit-your-site",
+      "heading": "Audit your site against the five buckets",
+      "paragraphs": [
+        "Map the pages you have today into the five buckets. The gaps usually show you exactly why the site is not producing: missing proof, no focused business pages, or no funnel to guide people to act."
+      ],
+      "prompt": {
+        "label": "Five-bucket site audit",
+        "text": "Here is a list of every page on my website: [paste URLs or titles]. Sort them into five buckets: company, trust and credibility, terms and compliance, business pages and funnel pages. Then list what is missing in each bucket and rank the top 5 pages I should build next, based on my Company OS and goals."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Map every page on your site into the five buckets and note the gaps.",
+    "optimize": "Build or fix the missing pages in order: trust, compliance, business, then funnel.",
+    "measure": "Track leads by page, and which business and funnel pages convert best.",
+    "refill": "Put the time you used to spend on ad hoc page requests into content that brings in leads."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What pages does a business website need?",
+      "a": "At minimum, pages in five buckets: company pages, trust and credibility, terms and compliance, business pages for each service and location, and funnel pages for specific outcomes."
+    },
+    {
+      "q": "What is the difference between a business page and a funnel page?",
+      "a": "Business pages are built to be found and to explain a service for a location. Funnel pages are built for one action, like booking a call, and limit other choices."
+    },
+    {
+      "q": "Why do I need compliance pages?",
+      "a": "Accessibility statements, privacy and cookie policies reduce legal risk and show visitors you take their data and access seriously."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/development-framework-libraries/",
+  "fromTranscript": true
+}

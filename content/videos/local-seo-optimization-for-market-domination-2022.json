@@ -1,0 +1,94 @@
+{
+  "slug": "local-seo-optimization-for-market-domination-2022",
+  "title": "Local SEO: A Mobile-First Strategy to Lead Your Market",
+  "description": "A mobile-first local SEO strategy for service and trade professionals: why mobile matters, how to research mobile keywords, and how to win voice and question searches.",
+  "category": "Local Marketing and SEO",
+  "published": "2022-10-15",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "For6dQ1m_2s" },
+  "durationMinutes": 25,
+  "intro": [
+    "This is a longer training. I recorded it for my own team, and for do-it-yourselfers and marketing professionals who want to rank higher organically in their local market.",
+    "If you are a service or trade professional, a doctor or another practitioner, this covers the strategy, tactics and tools we use for local SEO, all built around a mobile-first approach."
+  ],
+  "takeaways": [
+    "Google indexes the mobile version of your site first. Mobile rankings are what count.",
+    "More searches happen on phones every year, and they are high intent.",
+    "Research keywords for mobile and voice, not just desktop.",
+    "Voice searches are usually questions. Answer them clearly with FAQs.",
+    "Strong organic and maps rankings can reduce how much you rely on paid ads."
+  ],
+  "sections": [
+    {
+      "id": "why-mobile",
+      "heading": "Why a mobile-first approach matters",
+      "paragraphs": [
+        "Google moved to mobile-first indexing, which means it looks at the mobile version of your site when deciding rankings. Many websites that ranked well on desktop lost ground when that happened.",
+        "Meanwhile, a growing share of searches happen on phones, and those searchers usually want to call, get directions or book now. Future-proof your business by ranking where those searches happen."
+      ]
+    },
+    {
+      "id": "search-results",
+      "heading": "Know the parts of the search results page",
+      "paragraphs": [
+        "A search results page has several places to show up: paid ads, the map pack, organic listings, directories, FAQ boxes and information panels. Each one needs a different approach.",
+        "Knowing where your customers click tells you where to spend time and money. For most local businesses, the map pack and organic results are the biggest opportunities."
+      ]
+    },
+    {
+      "id": "mobile-keywords",
+      "heading": "Research mobile keywords",
+      "paragraphs": [
+        "Mobile searches are often shorter, more local and more urgent than desktop searches. Use your keyword tool's mobile data, and look at the queries people actually type or speak on phones.",
+        "A good test for any SEO provider: ask which keywords they are trying to rank you for on mobile. If they do not have an answer, that is a gap."
+      ],
+      "prompt": {
+        "label": "Mobile keyword list",
+        "text": "Using my Company OS, list 30 mobile and voice search phrases my local customers in [city] might use to find our services. Group them by intent: urgent (need it now), research (comparing options) and question (how, what, why, how much). Mark the 10 I should target first and suggest which page on my site should rank for each."
+      }
+    },
+    {
+      "id": "voice-search",
+      "heading": "Win voice and question searches",
+      "paragraphs": [
+        "Voice assistants like Siri, Google Assistant and Alexa push searches toward questions. People ask the way they talk: who fixes hail damage near me, how long does a repair take.",
+        "Answer those questions directly and briefly on your site, in FAQ sections and on your business profiles. Clear, short answers are what voice assistants and AI search tools read back."
+      ],
+      "prompt": {
+        "label": "Voice-ready FAQs",
+        "text": "Write 10 FAQs for my [service] page in [city] using my Company OS. Phrase each question the way someone would say it out loud to a phone. Answer each in 2 to 3 short sentences, starting with the direct answer. Then give me FAQPage structured data for them."
+      }
+    },
+    {
+      "id": "organic-vs-paid",
+      "heading": "Let organic search carry more of the load",
+      "paragraphs": [
+        "Paid ads stop the moment you stop paying. Strong organic and map rankings keep working. Done well, a mobile-first SEO strategy can take pressure off your ad budget and lower your cost per lead.",
+        "Pair it with optimized business pages, reviews and fast mobile pages, and you give local customers every reason to choose you."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Check your rankings on mobile versus desktop, and where you appear on the results page for your top services.",
+    "optimize": "Build mobile and voice keyword lists, add question-based FAQs, and speed up your mobile pages.",
+    "measure": "Track mobile rankings, map pack visibility, calls, direction requests and cost per lead over time.",
+    "refill": "Shift budget and time from paid ads toward content and pages that keep working."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What is mobile-first indexing?",
+      "a": "Google uses the mobile version of your website to decide rankings. If your mobile site is weak, your rankings suffer everywhere."
+    },
+    {
+      "q": "How do I rank for voice search?",
+      "a": "Answer the questions customers ask out loud, briefly and directly, in FAQs on your site and business profiles, and add FAQ structured data."
+    },
+    {
+      "q": "Can SEO replace paid advertising?",
+      "a": "It can reduce how much you rely on ads. Many businesses use both, with organic search carrying more of the load over time."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/local-seo-optimization-for-market-domination-2022/",
+  "fromTranscript": true
+}

@@ -1,3 +1,4 @@
+import { SMS_CONSENT } from "@/lib/site";
 import { NextResponse } from "next/server";
 import { guardedJson } from "@/lib/guard";
 import { addNote, attributionNote, ghlConfig, leadText, parseAttribution, postSlack, sendEmail, slackConfigured, upsertSafely } from "@/lib/rsn-forms";
@@ -53,6 +54,7 @@ export async function POST(req: Request) {
           ["Annual revenue", str(body.revenue, 50)],
           ["Where the business depends on them most", str(body.bottleneck, 2000)],
           ["What more time and margin would give back", str(body.freedom, 2000)],
+          ["Text messages", phone ? (body.smsConsent === "yes" ? `Consent given at ${new Date().toISOString()}: ${SMS_CONSENT}` : "No consent: call or email only") : ""],
         ]
       : [];
   const title = form === "apply" ? "Work with Jesse application (jesserazo.com)" : "FREEDOM Project signup (jesserazo.com)";

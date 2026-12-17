@@ -1,0 +1,98 @@
+{
+  "slug": "what-is-lead-generation-and-how-can-it-help-your-business-grow",
+  "title": "What Is Lead Generation, and How Can It Help Your Business Grow?",
+  "description": "Answers to the most common lead generation questions: what it is, why it matters, lead magnets, website and social strategy, email, and how to turn leads into customers.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2023-02-06",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "Cpu1cHx1vsc" },
+  "durationMinutes": 12,
+  "intro": [
+    "Lead generation is the first of the five core functions in customer lifecycle automation. If you cannot generate leads predictably, you cannot feed the rest of the business.",
+    "In this training I answer the questions we hear most from clients and our community about lead generation, with practical steps you can use right away."
+  ],
+  "takeaways": [
+    "Lead generation is identifying and building relationships with potential customers.",
+    "Know who you serve and what outcome they want before you create anything.",
+    "Lead magnets are value-based content people trade their contact details for.",
+    "Make lead magnets prominent on your website and easy to opt into.",
+    "Publish on your site, share on social, then pay to promote what people engage with."
+  ],
+  "sections": [
+    {
+      "id": "what-it-is",
+      "heading": "What lead generation is and why it matters",
+      "paragraphs": [
+        "Lead generation is the process of identifying potential customers and starting a relationship with them. It matters because you cannot scale a business without a predictable way to bring in new prospects.",
+        "When lead generation works, sales has conversations to have, and the rest of the customer lifecycle has people to serve."
+      ]
+    },
+    {
+      "id": "lead-magnets",
+      "heading": "Start with who you serve",
+      "paragraphs": [
+        "The most reliable way to generate leads online is a lead magnet: useful content people are willing to exchange their contact details for. A checklist, a guide, a short training or a free audit all work.",
+        "But you can only create something valuable if you know who you are talking to and what challenge they want to overcome. Start there."
+      ],
+      "prompt": {
+        "label": "Lead magnet ideas",
+        "text": "Using my Company OS, list my ideal customer's top 5 desired outcomes. For each, suggest one lead magnet I could create in a day (checklist, guide, short video, calculator or audit), a title that names the outcome, and the one question I should ask on the opt-in form."
+      }
+    },
+    {
+      "id": "three-stages",
+      "heading": "Publish, share, then promote",
+      "paragraphs": [
+        "Once you have a lead magnet, roll it out in three stages."
+      ],
+      "bullets": [
+        "Publish it prominently on your website, with a simple, low-friction opt-in.",
+        "Share it on social media and watch the engagement and feedback.",
+        "Put paid promotion behind the content people respond to most."
+      ]
+    },
+    {
+      "id": "website",
+      "heading": "Optimize your website for lead generation",
+      "paragraphs": [
+        "Make your offers clearly defined and easy to find. Every key page should point to a next step. Do not make people hunt for the form or fill out ten fields.",
+        "Identify your funnels on the website: which pages bring people in, which offer they see, and where they land after they opt in."
+      ]
+    },
+    {
+      "id": "nurture-convert",
+      "heading": "Turn leads into customers",
+      "paragraphs": [
+        "Most leads are not ready to buy right away. Follow up with an email and text sequence that delivers the resource, teaches something useful, and invites them to the next step.",
+        "Track what happens at each step: visitors, opt-ins, replies, booked calls and sales. The numbers show you where to improve."
+      ],
+      "prompt": {
+        "label": "Lead follow-up sequence",
+        "text": "Write a 5-email follow-up sequence for people who download [lead magnet], using my Company OS for voice. Email 1 delivers the resource, emails 2 to 4 each teach one idea and share a short story, and email 5 invites them to book a call. Include subject lines and keep each under 150 words."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "List where your leads come from today and how many arrive each week from each source.",
+    "optimize": "Create one lead magnet, put it on your key pages and automate the follow-up.",
+    "measure": "Track opt-in rate, cost per lead and how many leads become booked calls.",
+    "refill": "Spend the time you save on conversations with the leads most ready to buy."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What is a lead magnet?",
+      "a": "Useful content, like a checklist, guide, training or audit, that people get in exchange for their contact details."
+    },
+    {
+      "q": "How do I get more leads from my website?",
+      "a": "Make one clear offer prominent on every key page, keep the opt-in form short, and follow up automatically."
+    },
+    {
+      "q": "How do I measure lead generation?",
+      "a": "Track visitors, opt-ins, cost per lead, booked calls and sales, so you can see which step needs work."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/2023-what-is-lead-generation-and-how-can-it-help-your-business-grow/",
+  "fromTranscript": true
+}

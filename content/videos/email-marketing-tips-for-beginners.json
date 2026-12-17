@@ -1,0 +1,101 @@
+{
+  "slug": "email-marketing-tips-for-beginners",
+  "title": "Email Marketing for Beginners: How to Build a List That Grows Your Business",
+  "description": "Why an email or text list makes your business more stable, and how to grow one: know who you serve, solve a real problem, and stay in touch with value.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2024-08-20",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "tBGEmiMfbxg" },
+  "durationMinutes": 8,
+  "intro": [
+    "A lot of owners believe their industry does not need an email list. I understand. I get hundreds of emails a day, and email is not my favorite channel either.",
+    "But a list you own, whether it is email or text, is the most cost-effective traffic you can create. It keeps your business steady when marketing slows down, and it lets you talk to the people who already know you.",
+    "In this training I share what has worked for us to break the logjam and grow a list that actually moves the business forward."
+  ],
+  "takeaways": [
+    "A list you own creates stability. It sends traffic to your brand and offers without paying for every click.",
+    "Joining a list is an exchange of value. People give you their contact details when you solve a problem for them.",
+    "Define who you serve first, then name the challenges they face.",
+    "Create resources that help them overcome those challenges.",
+    "Stay in touch on purpose, segment your list, and automate the timing."
+  ],
+  "sections": [
+    {
+      "id": "why-a-list",
+      "heading": "Why a list makes your business more stable",
+      "paragraphs": [
+        "Your list is a channel you own. Social platforms change their rules. Ads get more expensive. A list of people who asked to hear from you stays yours.",
+        "That is why we call it a remarketing list, and it can be email, text or both. When sales or marketing slow down, it is the fastest way to reach people who already trust you. Meet people in the channel they prefer."
+      ]
+    },
+    {
+      "id": "who-you-serve",
+      "heading": "Start with who you serve",
+      "paragraphs": [
+        "The most effective step we have found comes before you build anything: define exactly who you are targeting. Once you know who they are, you can name the challenges they face, often better than they can name them themselves.",
+        "When you can describe someone's problem clearly, you build rapport fast. That is what makes them willing to hear from you."
+      ],
+      "prompt": {
+        "label": "Name their challenges",
+        "text": "Using my Company OS, describe my ideal customer in one paragraph. Then list the 7 biggest challenges they face that my business helps with, written the way they would say them out loud. For each challenge, suggest one free resource I could offer to help, such as a checklist, short guide, video or small tool."
+      }
+    },
+    {
+      "id": "exchange-of-value",
+      "heading": "Joining a list is an exchange of value",
+      "paragraphs": [
+        "Growing a list is hard when you only ask. Every sign-up is a trade: someone gives you their contact details, and you give them something worth more than the inbox space.",
+        "Create resources that help your ideal customer overcome a real challenge: a checklist, a short guide, a training or a small tool. Then put the offer where they already are."
+      ],
+      "bullets": [
+        "Your current customers and contacts: invite them first.",
+        "Your website: sign-up forms, pop-ups and focused landing pages.",
+        "Social media: promote the resource, not the newsletter.",
+        "In person: ask during conversations and at the end of a job."
+      ]
+    },
+    {
+      "id": "stay-in-touch",
+      "heading": "Stay in touch with value",
+      "paragraphs": [
+        "Building the list is the start. Keeping people engaged is the work. Send regular, relevant messages, and use segmentation so each group gets content that fits their interests.",
+        "Personal beats generic. Use what you know about each subscriber to tailor what they receive, and automate the timing so the right message arrives at the right moment in their customer journey."
+      ],
+      "prompt": {
+        "label": "Plan a month of emails",
+        "text": "Plan four weekly emails for my list using my Company OS. Each email should teach one useful idea for my ideal customer, tell one short story from our work, and end with one soft call to action. Give me a subject line, a preview line and a 150-word draft for each."
+      }
+    },
+    {
+      "id": "measure",
+      "heading": "Measure and refine",
+      "paragraphs": [
+        "Review your open rates, click rates and conversions every month. Test subject lines, content and send times, and keep what works.",
+        "Small improvements compound. A list that grows a little every week and hears from you with value becomes one of the steadiest assets in the business."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Look at where your leads come from today and how much of it you rent from platforms versus own.",
+    "optimize": "Create one resource this week that solves a real problem, and connect it to an automated sign-up and welcome email.",
+    "measure": "Track new subscribers per week, open and click rates, and replies.",
+    "refill": "Use what subscribers tell you to shape your next resource and offer."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "Does my type of business really need an email list?",
+      "a": "Almost every business benefits from a list it owns. It can be email or text. It keeps you in touch with people who already know you, at a low cost, and steadies sales in slow months."
+    },
+    {
+      "q": "What should I offer people to join?",
+      "a": "Something that solves one real problem for your ideal customer: a checklist, a short guide, a training or a small tool. The more useful it is, the easier the sign-up."
+    },
+    {
+      "q": "How often should I email my list?",
+      "a": "Pick a rhythm you can keep, such as weekly or monthly, and make every message useful. Consistency matters more than frequency."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/email-marketing-tips-for-beginners/",
+  "fromTranscript": true
+}

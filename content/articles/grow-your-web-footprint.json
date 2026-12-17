@@ -1,0 +1,92 @@
+{
+  "slug": "grow-your-web-footprint",
+  "title": "Grow Your Web Footprint Without Living Online",
+  "description": "Be where your buyers look, keep it fresh, and let one system do the posting. A simple plan to grow your web footprint without giving up your week.",
+  "category": "Local Marketing",
+  "published": "2012-06-25",
+  "intro": [
+    "You have the product. You have the website. Now what? Unless you are lucky, buyers are not lining up on your site with a card in hand. Someone has to get you noticed.",
+    "I wrote the first version of this in 2012. The channels have changed since then. The rule has not: be where your buyers already look, keep it fresh, and make it easy to trust you. What changed is how much of that work a good system can carry for you."
+  ],
+  "takeaways": [
+    "Pick the two or three places your buyers actually use. Do those well before you add more.",
+    "A stale profile looks worse than no profile. Fresh beats everywhere.",
+    "Your business listings and reviews often show up before your website does.",
+    "Write the process down once, then let your system and LEVER AI run the repeat work."
+  ],
+  "sections": [
+    {
+      "id": "be-where-buyers-look",
+      "heading": "Be where your buyers look",
+      "paragraphs": [
+        "The first question is not which platform is hot. It is where your buyers go when they need what you sell. A local service company lives on its Google Business Profile, maps and review sites. A B2B firm lives on LinkedIn and in email.",
+        "Pick the two or three places that matter most and commit to them. Showing up well in a few places beats showing up badly in ten."
+      ],
+      "bullets": [
+        "Google Business Profile and Apple Business Connect for local search and maps",
+        "The one or two social networks your buyers use most",
+        "Industry directories and review sites your buyers trust",
+        "Your own website and email list, the two channels you own"
+      ],
+      "prompt": {
+        "label": "Find where your buyers look",
+        "text": "I run a [type of business] in [city or market]. My best customers are [describe them]. List the 5 places online they are most likely to look before they buy from a business like mine, ranked by importance. For each one, tell me the single most important thing to get right first."
+      }
+    },
+    {
+      "id": "keep-it-fresh",
+      "heading": "Keep it fresh",
+      "paragraphs": [
+        "A page that has not been touched in a year tells buyers you might not be open. Your profiles often show up before your website in a search, so they carry your first impression.",
+        "Post on a steady rhythm. Share useful answers, not just promotions. Reply to every review. Small and steady wins here."
+      ]
+    },
+    {
+      "id": "make-it-easy-to-trust-you",
+      "heading": "Make it easy to trust you",
+      "paragraphs": [
+        "Buyers check what other people say before they check what you say. Reviews, photos of real work and clear answers to common questions do more than any ad.",
+        "Ask happy clients for a review at the moment they are happiest. Make it one tap. Then thank them in public."
+      ]
+    },
+    {
+      "id": "let-the-system-do-the-work",
+      "heading": "Let the system do the repeat work",
+      "paragraphs": [
+        "This is where most owners get stuck. The work is simple. It just never ends. So it lands on your plate at night.",
+        "The fix is to write the process down once in your Company OS: where you post, how often, who replies to reviews and what good looks like. Then your systems run it, and LEVER AI manages and monitors it so you see when something slips. You set the direction. The system keeps it moving."
+      ],
+      "prompt": {
+        "label": "Turn it into a weekly routine",
+        "text": "Create a simple weekly routine for keeping my online presence fresh across [list your 3 channels]. Keep it under 60 minutes a week total. Break it into steps a team member or an AI assistant could follow, and tell me what to measure each week."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "List every place your business shows up online and when each was last updated. Note how many hours a week you spend keeping them current.",
+    "optimize": "Cut to the channels that matter, then hand off, automate or systemize one task each week, starting with review replies.",
+    "measure": "Track calls, form fills and direction requests from each channel, plus the hours you spend on it.",
+    "refill": "Put the hours you win back into the conversations only you can have with buyers."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "How many social networks should a small business be on?",
+      "a": "Start with the two or three your buyers use most. Add more only when those run on a steady rhythm without you."
+    },
+    {
+      "q": "What matters most for a local business?",
+      "a": "Your Google Business Profile, your reviews and a fast website that answers the questions buyers ask before they call."
+    },
+    {
+      "q": "Can AI post for me?",
+      "a": "AI can draft, schedule and remind. You still set the message and the standard. LEVER AI manages and monitors the routine so it does not slip."
+    }
+  ],
+  "sourceUrls": [
+    "https://www.razorsharpnetworks.com/increasing-your-web-footprint/",
+    "https://www.razorsharpnetworks.com/improve-your-web-footprint/"
+  ],
+  "updated": "2026-12-16",
+  "sourceUrl": "https://www.razorsharpnetworks.com/increasing-your-web-footprint/"
+}

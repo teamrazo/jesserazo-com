@@ -1,0 +1,92 @@
+{
+  "slug": "the-power-of-customer-lifecycle-automation",
+  "title": "The Power of Customer Lifecycle Automation: Start With the Customers You Have",
+  "description": "The five stages of customer lifecycle automation, and why we start with retention and ascension: hot traffic first, then warm, then cold.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2023-04-05",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "Pk02OdtKL7Y" },
+  "durationMinutes": 10,
+  "intro": [
+    "Customer lifecycle automation is the framework we use to organize every growth project. It covers the whole journey, from the first time someone hears about you to the day they buy again and send a friend.",
+    "In this training I walk through the five stages and explain why we build them in reverse. We start with the people who already know you, because that is where growth is fastest and cheapest."
+  ],
+  "takeaways": [
+    "The lifecycle has five stages: lead generation, nurturing, acquisition, fulfillment, and retention and ascension.",
+    "Start with retention and ascension. Existing relationships are your fastest path to revenue.",
+    "Reviews, referrals and repeat business all come from customers you already have.",
+    "Work outward: hot traffic first, then warm, then cold.",
+    "Focus on one channel at a time until it works."
+  ],
+  "sections": [
+    {
+      "id": "five-stages",
+      "heading": "The five stages",
+      "paragraphs": [
+        "Every customer moves through the same journey. Automation makes sure each step happens on time, every time, without someone having to remember."
+      ],
+      "bullets": [
+        "Lead generation: attract the right people to your business.",
+        "Lead nurturing: stay in touch with useful content until they are ready.",
+        "Acquisition: make it easy to say yes and become a customer.",
+        "Fulfillment: deliver the product or service on time and as promised.",
+        "Retention and ascension: keep customers, grow the relationship and earn reviews and referrals."
+      ]
+    },
+    {
+      "id": "start-with-retention",
+      "heading": "Why we start with retention and ascension",
+      "paragraphs": [
+        "Most owners want to start with lead generation. We start at the other end. The people who already bought from you know you, trust you and are the most likely to buy again.",
+        "Retention and ascension is where reviews, referrals and repeat business come from. Reviews and referrals bring in new customers, and repeat customers bring steady revenue. Build this first and every lead you generate later is worth more."
+      ],
+      "prompt": {
+        "label": "Retention plan",
+        "text": "Using my Company OS, design a retention and ascension plan for my past customers. Include: a check-in message after delivery, a review request, a referral invitation, and one next offer that fits what they bought. For each, give the timing, the channel (email or text) and a short draft."
+      }
+    },
+    {
+      "id": "hot-warm-cold",
+      "heading": "Work outward: hot, warm, then cold",
+      "paragraphs": [
+        "Hot traffic is people who already know you: past customers, friends, family and your network. Warm traffic is people who follow someone you can partner with. Cold traffic has never heard of you.",
+        "Allocate resources in that order. Re-engage your hottest contacts first, for example with personal LinkedIn messages and updates to former clients. Then reach warm audiences through partners whose followers match your ideal customer. Then convert cold traffic with ads aimed at your ideal customer profile."
+      ]
+    },
+    {
+      "id": "one-channel",
+      "heading": "One channel at a time",
+      "paragraphs": [
+        "LinkedIn, Google Ads, email and social all offer real opportunity. Trying them all at once spreads you thin. Pick one channel, make it work, then add the next.",
+        "That is the heart of the framework: strategic resource allocation. Put your time and money where the return is fastest, and let automation carry the follow-up."
+      ],
+      "prompt": {
+        "label": "Hot list outreach",
+        "text": "Help me build my hot list. Using my Company OS, list the groups of people who already know us (past customers, partners, network). For each group, write one short, personal re-engagement message that shares what is new and offers help, with no hard sell."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Map your five lifecycle stages and mark which ones run by hand today.",
+    "optimize": "Automate retention and ascension first: check-ins, reviews, referrals and repeat offers.",
+    "measure": "Track repeat purchase rate, reviews, referrals and revenue from existing customers.",
+    "refill": "Use the time saved to build the next stage: nurturing, then lead generation."
+  },
+  "inlineOffer": "timeback-audit",
+  "faq": [
+    {
+      "q": "What is customer lifecycle automation?",
+      "a": "Automating each stage of the customer journey, from lead generation and nurturing through acquisition, fulfillment, retention and ascension, so every step happens on time."
+    },
+    {
+      "q": "Why start with existing customers instead of new leads?",
+      "a": "They already trust you, so they are the fastest and cheapest source of revenue, reviews and referrals. That foundation makes every new lead worth more."
+    },
+    {
+      "q": "What is hot, warm and cold traffic?",
+      "a": "Hot traffic already knows you, warm traffic follows someone you can partner with, and cold traffic has never heard of you. Work in that order."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/the-power-of-customer-lifecycle-automation/",
+  "fromTranscript": true
+}

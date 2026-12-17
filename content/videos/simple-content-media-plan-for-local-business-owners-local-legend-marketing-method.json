@@ -1,0 +1,90 @@
+{
+  "slug": "simple-content-media-plan-for-local-business-owners-local-legend-marketing-method",
+  "title": "A Simple Content and Media Plan for Local Business Owners",
+  "description": "A daily media plan built from work you already do: three content pillars, documenting instead of inventing, and syndicating to every channel so all roads lead to you.",
+  "category": "Content and Media",
+  "published": "2022-01-25",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "xDwrW22CJkM" },
+  "durationMinutes": 30,
+  "intro": [
+    "Time is your most valuable asset. Most local owners believe they do not have time for content. The shift is realizing that the work you already do every day is your content.",
+    "In this training I share practical steps from our Media Planning Blueprint so you can create media every day, expand your reach in your local market and build an environment where all roads lead to you."
+  ],
+  "takeaways": [
+    "Media shapes how people see you, and you create the media.",
+    "Document your work instead of inventing content from scratch.",
+    "Create around three pillars: the work you do, the customers you serve, and education.",
+    "Syndicate, do not just publish. Repurpose each piece across channels.",
+    "Build an environment where all roads lead back to you."
+  ],
+  "sections": [
+    {
+      "id": "shift",
+      "heading": "A shift in how you see your business",
+      "paragraphs": [
+        "Everything you do in a day can help market your business: a job completed, a question answered, a happy customer. The goal is a simple routine that captures it.",
+        "This is part of the Local Legend Marketing Method, which runs from client targeting to offer creation, media planning, ad strategy and retargeting. Media planning is where most owners get stuck, so we keep it simple."
+      ]
+    },
+    {
+      "id": "pillars",
+      "heading": "The three pillars",
+      "paragraphs": [
+        "Plan every piece of content around one of three pillars."
+      ],
+      "bullets": [
+        "The work that you do: before and after, behind the scenes, how you solve problems.",
+        "The customers you serve: stories, reviews and results, shared with permission.",
+        "Educating your ideal customer: answers to the questions they ask most."
+      ],
+      "prompt": {
+        "label": "Daily content from your work",
+        "text": "Using my Company OS, give me a 5-minute daily content routine for my business. List what to capture on each job (photos, a short clip, a customer quote), and turn today's work into three posts: one about the work, one about the customer (no private details), and one that teaches something. Include captions."
+      }
+    },
+    {
+      "id": "syndicate",
+      "heading": "Syndicate, do not just publish",
+      "paragraphs": [
+        "One piece of content can live in many places. A short video can go on your Google Business Profile, YouTube, Facebook, Instagram, LinkedIn and your website. A review becomes a social post and a website testimonial.",
+        "Repurpose your best pieces into cornerstone content on your website, where they keep working for search."
+      ],
+      "prompt": {
+        "label": "Repurpose one video",
+        "text": "Here is a transcript of a short video I made: [paste]. Using my Company OS, repurpose it into: a Google Business Profile post, an Instagram caption, a LinkedIn post, a YouTube title and description, and a 300-word website section. Keep the voice consistent."
+      }
+    },
+    {
+      "id": "all-roads",
+      "heading": "Make all roads lead to you",
+      "paragraphs": [
+        "When someone in your area searches, scrolls or asks a friend, they should find you in every place they look: search, maps, directories, social media and reviews.",
+        "Consistent daily media across those channels builds that presence, and with it the familiarity that makes people choose you."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Track how much content you published last month and how long each piece took.",
+    "optimize": "Systematize a daily capture routine and repurpose every piece across your channels.",
+    "measure": "Track pieces published per week, profile views, calls from your listings and leads from content.",
+    "refill": "Let a five-minute habit replace hours of content planning."
+  },
+  "inlineOffer": "webclass",
+  "faq": [
+    {
+      "q": "What should a local business post about?",
+      "a": "The work you do, the customers you serve, and answers to the questions your ideal customers ask."
+    },
+    {
+      "q": "How do I find time to create content?",
+      "a": "Document the work you already do. Capture a photo, clip or quote on each job and turn it into posts."
+    },
+    {
+      "q": "What does syndication mean?",
+      "a": "Sharing and adapting the same content across every channel your customers use, instead of posting it in one place."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/simple-content-media-plan-for-local-business-owners-local-legend-marketing-method/",
+  "fromTranscript": true
+}

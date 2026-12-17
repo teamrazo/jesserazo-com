@@ -1,0 +1,85 @@
+{
+  "slug": "mobile-automotive-technician-growth",
+  "title": "Mobile Automotive Technicians: Grow Past Your Personal Cap",
+  "description": "When you spend most of your day on the road, growth stalls at your personal limit. Here are the systems that let a mobile auto business grow without more hours.",
+  "category": "Industry Playbooks",
+  "published": "2014-07-05",
+  "intro": [
+    "Mobile automotive technicians have a hard growth problem. Most of the day is spent on the road and on the job. Calls, scheduling, quotes and follow-up get squeezed into the edges.",
+    "That puts a cap on growth: the business can only grow as far as your hours stretch. The way past it is not more hours. It is systems that handle the work around the work."
+  ],
+  "takeaways": [
+    "Your growth cap is your calendar. Systems raise it.",
+    "Answer and book leads without stopping work.",
+    "Partners in related trades can be your best source of jobs.",
+    "Reviews and rebooking turn one job into many."
+  ],
+  "sections": [
+    {
+      "id": "the-personal-cap",
+      "heading": "The personal cap",
+      "paragraphs": [
+        "When you are the technician, the dispatcher and the salesperson, every new customer adds to your day. At some point there are no more hours.",
+        "The goal is to take everything that is not the actual repair off your plate."
+      ]
+    },
+    {
+      "id": "book-without-stopping",
+      "heading": "Book jobs without stopping work",
+      "paragraphs": [
+        "Missed calls are missed jobs. Set up an instant text reply for missed calls, online booking with your real availability and automatic reminders.",
+        "Write it into your system so it runs while you work. LEVER AI manages and monitors the flow and flags anything that needs you."
+      ],
+      "prompt": {
+        "label": "Missed call text-back",
+        "text": "Write a short text my mobile auto service sends automatically when I miss a call. Thank them, say I am on a job, include my online booking link placeholder, and ask what vehicle and service they need."
+      }
+    },
+    {
+      "id": "partners",
+      "heading": "Build a partner network",
+      "paragraphs": [
+        "Related trades see your customers first: windshield repair, paintless dent repair, detailing, upholstery and audio. Build simple referral partnerships and send work both ways.",
+        "Track who sends what, and thank them every time."
+      ]
+    },
+    {
+      "id": "reviews-and-rebooking",
+      "heading": "Reviews and rebooking",
+      "paragraphs": [
+        "After each job, send a review request and a reminder for the next service. One good job becomes the next job and a referral."
+      ],
+      "bullets": [
+        "Review request the same day",
+        "Service reminder at the right interval",
+        "Thank-you note to the partner who referred them"
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Track one week: hours on the road, on jobs and on calls, quotes and scheduling.",
+    "optimize": "Turn on missed-call text-back and online booking first. Then automate reviews and reminders.",
+    "measure": "Track missed calls, booked jobs, reviews and rebookings each week.",
+    "refill": "Use the hours you win back to take more jobs or build partnerships."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "How do I stop missing calls while I work?",
+      "a": "Use an automatic text-back for missed calls with your booking link, so the customer can book without waiting for you."
+    },
+    {
+      "q": "Where do new mobile auto customers come from?",
+      "a": "Local search, reviews, repeat customers and partners in related trades are usually the strongest sources."
+    },
+    {
+      "q": "Is there a free audit for my industry?",
+      "a": "Yes. The free 2-minute audit at gitlever.ai has versions built for automotive businesses."
+    }
+  ],
+  "sourceUrls": [
+    "https://www.razorsharpnetworks.com/mobile-automotive-technician/"
+  ],
+  "updated": "2026-12-16",
+  "sourceUrl": "https://www.razorsharpnetworks.com/mobile-automotive-technician/"
+}

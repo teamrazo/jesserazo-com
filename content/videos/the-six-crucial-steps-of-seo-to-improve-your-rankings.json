@@ -1,0 +1,93 @@
+{
+  "slug": "the-six-crucial-steps-of-seo-to-improve-your-rankings",
+  "title": "The Six Steps of SEO We Use on Every Project",
+  "description": "The six-step SEO framework we use on every project: technical audit, keyword and backlink analysis, cornerstone content, business pages and backlinks, all mobile first.",
+  "category": "Local Marketing and SEO",
+  "published": "2022-10-16",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "kxaVmM_EWbI" },
+  "durationMinutes": 5,
+  "intro": [
+    "This short video is an update I recorded for my SEO team. While reviewing keyword rankings across our projects, I noticed we were ranking well on desktop and not as well on mobile.",
+    "So we reset every project around a mobile-first approach and a six-step framework. Here is that framework, so you can use it on your own site or to check the work of whoever handles your SEO."
+  ],
+  "takeaways": [
+    "Mobile search traffic is higher intent and higher value. Rank there first.",
+    "Report desktop and mobile traffic separately so you can see the gap.",
+    "Run every project through the same six steps.",
+    "Optimize business pages and directories with names, descriptions, images and videos.",
+    "Ask your SEO provider what their mobile keyword strategy is."
+  ],
+  "sections": [
+    {
+      "id": "mobile-first",
+      "heading": "Why mobile first",
+      "paragraphs": [
+        "People searching on a phone are usually ready to act: call, get directions or book. That makes mobile traffic more valuable than desktop for most local businesses.",
+        "Ranking on desktop does not mean you rank on mobile. Check both, and segment desktop and mobile in every report so the difference is visible."
+      ]
+    },
+    {
+      "id": "six-steps",
+      "heading": "The six steps",
+      "paragraphs": [
+        "We break every SEO project into the same six areas and work through each one."
+      ],
+      "bullets": [
+        "Technical SEO audit of the website, using search console and SEO tools.",
+        "Keyword competitive analysis, focused on mobile keywords.",
+        "Backlink competitive analysis: who links to your competitors and why.",
+        "Cornerstone content: the keywords you already rank for and related topics to build around.",
+        "Business page optimization: name, description, images and videos for your area.",
+        "Backlink building from relevant, trusted sites."
+      ]
+    },
+    {
+      "id": "business-pages",
+      "heading": "Optimize your business pages and directories",
+      "paragraphs": [
+        "Your business pages, like your Google Business Profile, matter as much as your website for local search. Optimize the business name and description for your area, use real photos with good file names and descriptions, and upload your promotional videos.",
+        "That content gets syndicated across directories and shows people your work before they ever visit your site."
+      ],
+      "prompt": {
+        "label": "Business profile refresh",
+        "text": "Using my Company OS, rewrite my Google Business Profile description for [city/area] in under 750 characters. Mention our main services, who we serve and what makes us different, in plain language. Then suggest 10 photo ideas and file names, and 5 questions and answers to add to the profile."
+      }
+    },
+    {
+      "id": "check-your-seo",
+      "heading": "Check your own SEO",
+      "paragraphs": [
+        "Whether you do SEO yourself or hire it out, use these six steps as a checklist. A good provider should be able to tell you their mobile keyword strategy and how they are working each step.",
+        "Rate your own confidence on each step from 1 to 10. The lowest score is where to learn or get help first."
+      ],
+      "prompt": {
+        "label": "Six-step SEO review",
+        "text": "Review my SEO using these six steps: technical audit, keyword analysis, backlink analysis, cornerstone content, business page optimization and backlink building. My site is [URL], my area is [city], and my main services are in my Company OS. For each step, list what to check, likely gaps and one action for this month. Focus on mobile search."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Compare your mobile and desktop rankings and traffic, and score yourself on each of the six steps.",
+    "optimize": "Work the lowest-scoring step first, and make every keyword choice mobile first.",
+    "measure": "Report mobile and desktop separately: rankings, calls, direction requests and leads.",
+    "refill": "Put the time and ad spend that organic search saves into the next step."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What does mobile-first SEO mean?",
+      "a": "Choosing keywords, content and page design for people searching on phones first, because search engines index the mobile version of your site and mobile searchers are often ready to act."
+    },
+    {
+      "q": "What are the six steps of SEO?",
+      "a": "A technical audit, keyword analysis, backlink analysis, cornerstone content, business page optimization and backlink building."
+    },
+    {
+      "q": "How do I check if my SEO company is doing a good job?",
+      "a": "Ask what mobile keywords they target, ask for separate mobile and desktop reports, and ask how they are working each of the six steps."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/the-six-crucial-steps-of-seo-to-improve-your-rankings/",
+  "fromTranscript": true
+}

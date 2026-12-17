@@ -2,16 +2,17 @@ import type { NextConfig } from "next";
 
 const isDev = process.env.NODE_ENV !== "production";
 
-// Content Security Policy. Only this site, Vercel analytics, and the HighLevel booking calendar are allowed.
+// Content Security Policy. Only this site, Vercel analytics, the HighLevel booking calendar, and the
+// video players (YouTube no-cookie and Loom, loaded only after Play) are allowed.
 // 'unsafe-inline' for scripts is required by Next.js static rendering without per-request nonces.
 const csp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://va.vercel-scripts.com`,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:",
+  "img-src 'self' data: blob: https://i.ytimg.com",
   "font-src 'self'",
   "connect-src 'self' https://vitals.vercel-insights.com https://va.vercel-scripts.com",
-  "frame-src https://app.razorsharpnetworks.com https://api.leadconnectorhq.com https://link.msgsndr.com",
+  "frame-src https://app.razorsharpnetworks.com https://api.leadconnectorhq.com https://link.msgsndr.com https://www.youtube-nocookie.com https://www.loom.com",
   "frame-ancestors 'none'",
   "base-uri 'self'",
   "form-action 'self'",

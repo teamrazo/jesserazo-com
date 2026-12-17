@@ -1,0 +1,94 @@
+{
+  "slug": "universal-re-targeting-framework",
+  "title": "The Universal Retargeting Framework: Stay Top of Mind",
+  "description": "Most visitors do not buy on the first visit. How retargeting and remarketing keep your local business in front of them, and how to set up tracking the right way.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2021-11-09",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "zBqBvYSdaXI" },
+  "durationMinutes": 25,
+  "intro": [
+    "Most people who land on your website do not buy on the first visit. They search, compare providers, check prices and read reviews. If you disappear after that first visit, someone else gets the sale.",
+    "In this training I walk through the universal retargeting framework we use with local businesses to stay in front of prospects across the web, and the difference between retargeting and remarketing."
+  ],
+  "takeaways": [
+    "Only a small share of visitors buy on the first visit. Plan for the rest.",
+    "Retargeting uses ads to reach people who engaged with your site or profiles.",
+    "Remarketing uses channels you own, like email and text, to follow up.",
+    "Tracking tags and conversion tracking make both possible. Get consent right.",
+    "Automate the follow-up so every engaged prospect stays familiar with you."
+  ],
+  "sections": [
+    {
+      "id": "why",
+      "heading": "Why retargeting matters",
+      "paragraphs": [
+        "Buying usually starts with a search. People evaluate providers, look at price, reviews and how easy it is to buy, then decide. That takes time and several touchpoints.",
+        "Bigger brands stay in front of you after you visit their site, YouTube channel or social pages. Local businesses can do the same, and it creates the familiarity that turns a visitor into a customer."
+      ]
+    },
+    {
+      "id": "retargeting-vs-remarketing",
+      "heading": "Retargeting versus remarketing",
+      "paragraphs": [
+        "Retargeting shows ads to people who already engaged with your business: visited your website, watched your videos or interacted with your social pages. It works through tracking pixels and cookies on ad platforms like Google and Meta.",
+        "Remarketing follows up through channels you own once someone shares their contact details: email, text and even direct mail. Use both together."
+      ]
+    },
+    {
+      "id": "tracking",
+      "heading": "Set up tracking",
+      "paragraphs": [
+        "Install your ad platforms' tags, usually through Google Tag Manager, and set up conversion tracking for the actions that matter: calls, form submissions and bookings.",
+        "Respect privacy rules. Use a cookie consent banner, explain tracking in your privacy policy, and only send data people have agreed to share."
+      ],
+      "prompt": {
+        "label": "Tracking checklist",
+        "text": "Using my Company OS for our website platform and ad channels, create a tracking setup checklist: which tags to install through Google Tag Manager, which conversions to track (calls, forms, bookings), how to test each one, and what my cookie consent and privacy policy need to say. Keep it plain language."
+      }
+    },
+    {
+      "id": "audiences",
+      "heading": "Build audiences and messages",
+      "paragraphs": [
+        "Group people by what they did: visited a service page, watched a video, started a form, became a customer. Each group gets a message that fits where they are.",
+        "For example, show reviews to people who visited a service page, a reminder offer to people who started a form, and a referral or review request to customers."
+      ],
+      "prompt": {
+        "label": "Retargeting audience plan",
+        "text": "Using my Company OS, design 5 retargeting audiences for my business based on what people did (visited a service page, watched a video, started a form, booked but did not buy, became a customer). For each, give the ad message, the remarketing email or text, and how long to keep them in the audience."
+      }
+    },
+    {
+      "id": "automate",
+      "heading": "Automate the follow-up",
+      "paragraphs": [
+        "Connect your forms to your CRM so every new contact gets tagged and starts the right remarketing sequence automatically. Pair that with retargeting ads and your brand shows up wherever they look.",
+        "That omnipresence is what keeps you top of mind until they are ready."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Check which tags and conversions are installed, and what happens today after someone visits but does not buy.",
+    "optimize": "Set up tracking with consent, build retargeting audiences and automate remarketing sequences in your CRM.",
+    "measure": "Track return visits, conversion rate from retargeted audiences and cost per booked customer.",
+    "refill": "Let the system follow up so your team only talks to people who are ready."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What is the difference between retargeting and remarketing?",
+      "a": "Retargeting shows ads to people who engaged with you online. Remarketing follows up through email, text or mail once you have their contact details."
+    },
+    {
+      "q": "Is retargeting allowed under privacy rules?",
+      "a": "Yes, when done right. Use a consent banner, disclose tracking in your privacy policy and follow each platform's rules."
+    },
+    {
+      "q": "Does retargeting work for local businesses?",
+      "a": "Yes. Most local buyers compare providers before deciding, and retargeting keeps you in front of them while they do."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/universal-re-targeting-framework/",
+  "fromTranscript": true
+}

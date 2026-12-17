@@ -1,0 +1,94 @@
+{
+  "slug": "how-to-create-and-optimize-content",
+  "title": "How to Create and Optimize Content on Demand",
+  "description": "Turn your videos into long-form cornerstone content, then optimize it with transcripts, chapters, keywords and readability, and syndicate it into posts and stories.",
+  "category": "Content and Media",
+  "published": "2021-11-09",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "s5_hE4HnZt4" },
+  "durationMinutes": 25,
+  "intro": [
+    "Busy owners do not have time to plan content every day. Without a plan for production, post-production, publishing and syndication, content gets overwhelming fast.",
+    "In this training I show the process we use to go from the media plan to published, optimized content: start with long-form cornerstone content, then turn it into everything else. It is the same process this page you are reading came from."
+  ],
+  "takeaways": [
+    "Do not start with stories and posts. Start with long-form cornerstone content.",
+    "Create around your work, your customers and education for your ideal customer.",
+    "Transcribe every video and add chapter markers so it is easy to scan.",
+    "Optimize for keywords and readability before you publish.",
+    "Cut the long piece into posts and stories and syndicate it everywhere."
+  ],
+  "sections": [
+    {
+      "id": "cornerstone",
+      "heading": "Start with cornerstone content",
+      "paragraphs": [
+        "Most people follow the crowd and make short stories and posts that disappear in a day. Instead, create long-form cornerstone content: a video training, a detailed article, a recorded conversation.",
+        "Cornerstone content becomes an online asset that pays dividends over time. Every short post you make afterward comes from it."
+      ]
+    },
+    {
+      "id": "production",
+      "heading": "Produce from your media plan",
+      "paragraphs": [
+        "Use the three pillars of the media plan: the work you do, the customers you serve, and education for your ideal customer. Record a video on one of them.",
+        "Do not over-polish. The value is in the substance and in showing up regularly."
+      ]
+    },
+    {
+      "id": "post-production",
+      "heading": "Post-production: transcripts and chapters",
+      "paragraphs": [
+        "Transcribe the video so search engines and readers can use it. Add chapter markers, which we called spoilers, with timestamps for each topic, so people can jump to what they need.",
+        "Today AI makes this fast: transcription tools turn a video into text in minutes, and AI can draft the summary, headings and FAQs from the transcript."
+      ],
+      "prompt": {
+        "label": "Transcript to article",
+        "text": "Here is the transcript of my video: [paste]. Using my Company OS for voice, turn it into a web article with: a clear title, a 2-sentence intro, 4 to 6 sections with headings, key takeaways, chapter timestamps based on the transcript, and 3 FAQs. Remove filler words, keep my examples, and do not add facts that are not in the transcript."
+      }
+    },
+    {
+      "id": "optimize",
+      "heading": "Optimize before you publish",
+      "paragraphs": [
+        "Pick the main keyword for the piece and use it naturally in the title, headings, description and first paragraph. Check readability with a tool like Yoast or a similar SEO checker: short sentences, clear headings, simple words.",
+        "Add structured data where it fits, like video and FAQ markup, so search engines and AI tools understand the page."
+      ]
+    },
+    {
+      "id": "syndicate",
+      "heading": "Syndicate into posts and stories",
+      "paragraphs": [
+        "Now make the short pieces. Pull quotes, tips and clips from the cornerstone content and share them as posts, stories and short videos, each pointing back to the full piece.",
+        "One recording can fill a week of content across every channel."
+      ],
+      "prompt": {
+        "label": "One week from one video",
+        "text": "From this article or transcript [paste], create a week of social content using my Company OS: 5 short posts (each one idea), 3 short video clip ideas with the timestamp to cut, and 2 story prompts. Each should link back to the full article."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Track how long it takes you to produce, publish and share one piece of content today.",
+    "optimize": "Systematize the flow: record once, transcribe with AI, publish one long piece, then syndicate.",
+    "measure": "Track time per piece, pieces published per week and organic traffic to cornerstone pages.",
+    "refill": "Spend the time you get back on recording more of what your customers need."
+  },
+  "inlineOffer": "coach",
+  "faq": [
+    {
+      "q": "What is cornerstone content?",
+      "a": "A long-form piece, like a video training or detailed article, that covers a topic in depth and serves as the source for shorter posts."
+    },
+    {
+      "q": "Why transcribe videos?",
+      "a": "Transcripts make videos searchable, easier to scan and easy to turn into articles, posts and FAQs."
+    },
+    {
+      "q": "How can I create content faster?",
+      "a": "Record one long piece, use AI to transcribe and draft the article, then cut it into short posts for each channel."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/how-to-create-and-optimize-content/",
+  "fromTranscript": true
+}

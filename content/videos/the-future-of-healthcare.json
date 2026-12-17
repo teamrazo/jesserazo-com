@@ -1,0 +1,90 @@
+{
+  "slug": "the-future-of-healthcare",
+  "title": "The Future of Healthcare: Where Practices Can Grow Next",
+  "description": "What we see in healthcare: diagnostics, preventative care and telehealth remove geographic limits and open new ways for practices to serve patients and grow.",
+  "category": "Coaching and Growth",
+  "published": "2023-02-22",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "BdGeaRMDixM" },
+  "durationMinutes": 12,
+  "intro": [
+    "Over the last few years we have worked with laboratories, at-home diagnostics companies, preventative and integrative doctors, pain management practices and supplement brands. That work gave us a close view of where healthcare is heading.",
+    "In this training I share what we are seeing in the market and what it means for practitioners who want to grow. The short version: diagnostics, preventative care and telehealth, combined, remove the geographic limits that used to cap a practice."
+  ],
+  "takeaways": [
+    "Demand is rising for diagnostics, precision and preventative care, and telehealth.",
+    "Telehealth removes geographic limits, so patients can reach specialists anywhere.",
+    "Buying behavior changed for good: people are comfortable buying and meeting online.",
+    "Practices that combine these services can serve more patients without more locations.",
+    "Growth depends on systems: online scheduling, follow-up and patient lifecycle automation."
+  ],
+  "sections": [
+    {
+      "id": "what-we-see",
+      "heading": "What we are seeing in the market",
+      "paragraphs": [
+        "Our clients include labs and companies offering direct-to-consumer diagnostics, both business-to-business and business-to-consumer. We have built telehealth applications and online stores for practices, including white-label supplement lines based on a doctor's own formulations.",
+        "Across all of it, one pattern stands out. Patients want care that is more personal, more preventative and easier to reach."
+      ]
+    },
+    {
+      "id": "incentives",
+      "heading": "Incentives are slowly shifting",
+      "paragraphs": [
+        "Before I started this company, I worked in financial services and learned how insurance rewards providers. For a long time the system rewarded short visits. It is slowly leaning toward prevention, because prevention saves money over time, but it is not there yet.",
+        "That gap is where integrative and preventative practitioners stand out. They spend more time with patients and take a whole-person approach, and patients are actively looking for that."
+      ]
+    },
+    {
+      "id": "geography",
+      "heading": "Telehealth removes the geographic limit",
+      "paragraphs": [
+        "Care used to be limited by where you lived. Unless you could travel, your choice of primary care, pain management or specialists was whoever was nearby.",
+        "That has changed. The pandemic made online buying, video meetings and telehealth normal. People are now comfortable seeing a provider on a screen. For a practice, that means you can serve patients well beyond your zip code."
+      ]
+    },
+    {
+      "id": "combine",
+      "heading": "Combine services to grow",
+      "paragraphs": [
+        "Put diagnostics and precision care together with preventative care and telehealth, and a practice can grow far beyond what one location allows. Each piece supports the others: testing informs the plan, the plan drives follow-up, and telehealth makes the follow-up easy.",
+        "The practices that grow fastest pair those services with strong systems: online booking, automated reminders, patient education and a clear path from first visit to ongoing care."
+      ],
+      "prompt": {
+        "label": "Map your patient journey",
+        "text": "Using my Company OS, map the patient journey for my practice from first search to ongoing care. For each step (discover, book, first visit, testing, plan, follow-up, renewal) list what happens today, what could be done by telehealth or online, and what could be automated. Do not give medical advice; focus on operations and communication."
+      }
+    },
+    {
+      "id": "next-step",
+      "heading": "Where to start",
+      "paragraphs": [
+        "Start with what slows your team down most: scheduling, intake, follow-up or reminders. Fix one, automate it, then add the next service.",
+        "The goal is a practice where patients find you easily, can reach you from anywhere, and are guided through their care without your team chasing every step."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Track where front-desk and provider time goes in a typical week: scheduling, intake, follow-up and reminders.",
+    "optimize": "Move one step online or automate it, such as booking, intake forms or follow-up reminders.",
+    "measure": "Track no-show rate, time to book, follow-up completion and patients served per week.",
+    "refill": "Give the time back to patient care, the work that only your team can do."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "How is telehealth changing healthcare practices?",
+      "a": "It removes geographic limits, so practices can serve patients beyond their local area and make follow-up easier and more convenient."
+    },
+    {
+      "q": "What growth opportunities do practices have now?",
+      "a": "Combining diagnostics, preventative care and telehealth, supported by systems for booking, reminders and follow-up, lets a practice serve more patients without more locations."
+    },
+    {
+      "q": "What should a practice automate first?",
+      "a": "Start with the task that takes your team the most time, often scheduling, intake forms or follow-up reminders."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/the-future-of-healthcare/",
+  "fromTranscript": true
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "customer-lifecycle-automation-less-friction-shorter-sales-cycles-more-customers",
+  "title": "Less Friction, Shorter Sales Cycles and More Customers",
+  "description": "How customer lifecycle automation builds familiarity at every touchpoint: target, attract and capture leads; engage, offer and close; then reviews, referrals and repeats.",
+  "category": "Customer Lifecycle Automation",
+  "published": "2022-03-29",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "_LPW8S13g5c" },
+  "durationMinutes": 15,
+  "intro": [
+    "I recorded this while preparing to pitch a new client, walking through the framework we use on every engagement. The goal is simple: reduce friction in the sales cycle so more people become customers, faster.",
+    "The key is familiarity. The more comfortable people are with your company, brand and process, the more likely they are to do business with you. Customer lifecycle automation creates that familiarity at every step."
+  ],
+  "takeaways": [
+    "Familiarity reduces friction. Create touchpoints before people ever fill out a form.",
+    "Lead generation: target, attract, capture.",
+    "Customer acquisition: engage, offer, close.",
+    "Customer re-engagement: reviews, referrals and repeat business.",
+    "Daily content documenting your work builds familiarity at scale."
+  ],
+  "sections": [
+    {
+      "id": "familiarity",
+      "heading": "Familiarity reduces friction",
+      "paragraphs": [
+        "People buy from businesses they feel they know. Multiple touchpoints along the way, such as content, reviews and helpful follow-up, build that comfort.",
+        "We encourage clients to create content regularly, often with one person on the team as the champion who documents the work, the customers served and the reviews earned."
+      ]
+    },
+    {
+      "id": "lead-generation",
+      "heading": "Lead generation: target, attract, capture",
+      "paragraphs": [
+        "Target: know exactly who your ideal customer is. Attract: speak to their challenges with useful content and offers. Capture: collect their name, phone and email with a simple, clear opt-in.",
+        "Automation makes sure every captured lead gets an immediate response."
+      ]
+    },
+    {
+      "id": "acquisition",
+      "heading": "Customer acquisition: engage, offer, close",
+      "paragraphs": [
+        "Engage by phone, email or a booked appointment. Present an offer that fits what they told you. Close by making the decision easy and following up consistently.",
+        "Automated reminders and follow-ups keep leads from going cold while your team focuses on conversations."
+      ],
+      "prompt": {
+        "label": "Lead to appointment flow",
+        "text": "Using my Company OS, design the automation from a new web form lead to a booked appointment. Include: instant text and email reply, a booking link, reminders before the appointment, a no-show follow-up, and an after-call offer summary. Give timing and a short draft for each message."
+      }
+    },
+    {
+      "id": "reengagement",
+      "heading": "Customer re-engagement: reviews, referrals, repeat business",
+      "paragraphs": [
+        "After the sale, the lifecycle keeps going. Ask for reviews, invite referrals and give customers reasons to come back.",
+        "Each review and referral adds to the familiarity that makes the next sale easier."
+      ],
+      "prompt": {
+        "label": "Re-engagement sequence",
+        "text": "Write a post-sale sequence using my Company OS: a thank-you message, a review request a few days later, a referral invitation two weeks later, and a check-in at 60 days with a reason to come back. Keep each under 100 words and personal in tone."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Count the touchpoints a typical prospect has with you before buying, and where they stall.",
+    "optimize": "Automate capture, follow-up, reminders and post-sale requests so every contact gets the same experience.",
+    "measure": "Track response time, sales cycle length, close rate, reviews and referrals.",
+    "refill": "Use the shorter sales cycle to spend more time with customers and less time chasing."
+  },
+  "inlineOffer": "timeback-audit",
+  "faq": [
+    {
+      "q": "How do I shorten my sales cycle?",
+      "a": "Build familiarity before the first call with content and reviews, respond to leads instantly, and follow up consistently with automation."
+    },
+    {
+      "q": "What are the three stages of customer lifecycle automation?",
+      "a": "Lead generation (target, attract, capture), customer acquisition (engage, offer, close) and re-engagement (reviews, referrals, repeat business)."
+    },
+    {
+      "q": "Why does familiarity matter in sales?",
+      "a": "People are more comfortable buying from businesses they feel they know, so more touchpoints mean less friction."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/customer-lifecycle-automation-less-friction-shorter-sales-cycles-more-customers/",
+  "fromTranscript": true
+}

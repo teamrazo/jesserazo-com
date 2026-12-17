@@ -1,0 +1,100 @@
+{
+  "slug": "where-people-get-stuck-media-planning-production",
+  "title": "Where People Get Stuck With Media, and How Regular Content Supports Sales",
+  "description": "Why regular content shapes how your market sees you, what happened to my sales when I stopped recording, and the three pillars of a media plan that supports sales.",
+  "category": "Content and Media",
+  "published": "2022-04-25",
+  "updated": "2026-12-10",
+  "video": { "type": "youtube", "id": "E1UMNk2pHCI" },
+  "durationMinutes": 12,
+  "intro": [
+    "Many owners start creating content, then get stuck on how many likes it gets or what to say next. So they stop. I know, because I did it too.",
+    "In this training I share what happened to my own sales when I stopped producing media, and how a simple media plan supports sales, marketing and delivery all at once."
+  ],
+  "takeaways": [
+    "Media shapes how people see you, and you get to create it every day.",
+    "Making content regularly sharpens your message. The work works on you.",
+    "When I stopped recording, sales calls got harder and my message got less clear.",
+    "Build content around three pillars: your work, your customers and education.",
+    "Do not judge early content by likes. Judge it by how it supports sales."
+  ],
+  "sections": [
+    {
+      "id": "my-story",
+      "heading": "What happened when I stopped",
+      "paragraphs": [
+        "During a big move from the Bay Area to the mountains, I stopped recording regularly. I noticed two things. My message to customers was less clear, and closing sales took more effort, even though I consider sales a strength.",
+        "Our positioning had also shifted toward customer lifecycle automation, and we had no content to support it. Prospects arrived with no context about what we did."
+      ]
+    },
+    {
+      "id": "why-regular",
+      "heading": "Why regular media matters",
+      "paragraphs": [
+        "Media shapes people's perception of who you are and what you do. When you create useful content on a regular basis, you also practice your message. As we say, the work does more work on you than you do on the work.",
+        "Good content pre-frames the sales conversation. People get to know you long before they call, which shortens the sales cycle."
+      ]
+    },
+    {
+      "id": "where-stuck",
+      "heading": "Where people get stuck",
+      "paragraphs": [
+        "Most people who stall with content get caught in the same places."
+      ],
+      "bullets": [
+        "Measuring early content by likes and views instead of sales impact.",
+        "Not knowing what to talk about next.",
+        "Waiting for perfect instead of publishing useful.",
+        "No routine or owner, so content happens only when there is spare time.",
+        "Content that is not connected to what the sales team actually needs."
+      ]
+    },
+    {
+      "id": "three-pillars",
+      "heading": "The three pillars of a media plan",
+      "paragraphs": [
+        "Our Media Planning Blueprint keeps content simple. Create around three pillars: the work you do, the customers you serve, and education for your ideal customer.",
+        "That content supports sales by answering questions before calls, supports marketing by building familiarity, and supports delivery by helping current customers get more from what they bought."
+      ],
+      "prompt": {
+        "label": "Weekly media plan",
+        "text": "Using my Company OS, build a one-week media plan with 5 pieces of content: 2 about work we did this week, 1 about a customer we served (no private details), and 2 that educate my ideal customer. For each, give the format, a hook, three talking points and the sales question it helps answer."
+      }
+    },
+    {
+      "id": "support-sales",
+      "heading": "Connect content to sales",
+      "paragraphs": [
+        "Ask your sales team which questions come up on every call. Turn each answer into a piece of content and send it before or after calls.",
+        "Over time you build a library that does part of the selling for you."
+      ],
+      "prompt": {
+        "label": "Sales question library",
+        "text": "Here are the questions prospects ask on sales calls: [list]. Using my Company OS, turn each into a short video script (under 60 seconds) with a hook, a direct answer, one example and a next step. Then tell me which 3 to record first."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Look at how often you published in the last 90 days and how your sales calls felt in the same period.",
+    "optimize": "Systematize a weekly media routine around the three pillars, with one person owning it.",
+    "measure": "Track pieces published per week, content sent in sales conversations and sales cycle length.",
+    "refill": "Let content answer repeat questions so sales calls are shorter and more focused."
+  },
+  "inlineOffer": "webclass",
+  "faq": [
+    {
+      "q": "How does content help sales?",
+      "a": "It builds familiarity before the first call and answers common questions, so prospects arrive ready to talk about working together."
+    },
+    {
+      "q": "What should I post about?",
+      "a": "The work you do, the customers you serve, and education that helps your ideal customer."
+    },
+    {
+      "q": "What if my content gets few likes?",
+      "a": "Judge it by whether it helps sales conversations and brings in the right people, not by early engagement."
+    }
+  ],
+  "sourceUrl": "https://www.razorsharpnetworks.com/where-people-get-stuck-media-planning-production/",
+  "fromTranscript": true
+}
