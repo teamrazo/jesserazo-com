@@ -31,7 +31,7 @@ export default function Home() {
               lines={[{ text: "Faith first." }, { text: "Freedom by design.", accent: true }]}
             />
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/75">
-              Build a business that serves your faith, your family and your future. Stop operating. Start architecting.
+              A better way to build a lifestyle business. Universal models, systems and a plan that gives owners 10+ hours a week back. Stop operating. Start engineering.
             </p>
             <div className="mt-10">
               <Button href="/work-with-jesse" track="hero">Work with Jesse</Button>
@@ -45,7 +45,7 @@ export default function Home() {
       <section aria-label="Track record" className="border-t border-white/10 bg-black">
         <Container className="grid grid-cols-2 gap-8 py-10 md:grid-cols-4">
           {STATS.map((st) => (
-            <div key={st.label} className="flex items-center gap-3">
+            <div key={st.label} className="flex flex-col gap-1 md:flex-row md:items-center md:gap-3">
               <span className="font-display text-4xl text-white md:text-5xl">{st.value}</span>
               <span className="max-w-[9rem] text-xs leading-snug text-white/60">{st.label}</span>
             </div>
@@ -100,7 +100,7 @@ export default function Home() {
         </div>
         <TimeBackStepper steps={TIMEBACK} />
         <div className="mt-10">
-          <Button href={LINKS.timeback} variant="ghost" track="timeback_section">Start with a TimeBACK Audit</Button>
+          <Button href={LINKS.timeback} variant="ghost" track="timeback_section">Deploy LEVER</Button>
         </div>
       </Section>
 
@@ -193,7 +193,7 @@ const STORY: Chapter[] = [
     alt: "Jesse climbing a granite boulder",
   },
   {
-    eyebrow: "The Architect",
+    eyebrow: "The Engineer",
     title: "Building on purpose.",
     body: "Now I help faith-driven founders do the same. Clear direction, the right systems and time back for what matters most.",
     photo: "about-architect.jpg",

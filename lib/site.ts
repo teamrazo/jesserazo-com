@@ -6,7 +6,7 @@ export const SITE = {
   url: "https://www.jesserazo.com",
   title: "Jesse Razo | Faith First. Freedom by Design.",
   description:
-    "Jesse Razo helps faith-driven founders move from Operator to Architect. Build a business that runs on systems, get your time back and build a legacy.",
+    "Jesse Razo helps faith-driven founders move from Operator to Engineer. A better way to build a lifestyle business: universal models, systems and a Freedom Plan that give owners 10+ hours a week back.",
   company: "Legacy Media LLC",
   tagline: "One System. One Flow. One Outcome. FREEDOM.",
 };
@@ -14,7 +14,8 @@ export const SITE = {
 export const LINKS = {
   rsn: "https://www.razorsharpnetworks.com",
   lever: "https://www.gitlever.ai",
-  timeback: "https://freedom.gitlever.ai",
+  timeback: "https://www.gitlever.ai/book",
+  webclass: "https://webclass.razorsharpnetworks.com/",
   partner: "https://partner.razorsharpnetworks.com",
   legacyFund: "https://www.razorsharpnetworks.com/legacy-fund-build-a-lasting-legacy/",
   facebook: "https://facebook.com/getyourtimeback",
@@ -29,12 +30,12 @@ export const NAV = [
   { href: "/legacy", label: "Legacy" },
 ];
 
-// DRAFT: values pending from Jesse. "TBD" shows on preview so nothing is invented.
+// Proof layer, Jesse's numbers (Dec 16, 2026).
 export const STATS = [
-  { value: "TBD", label: "Years building businesses" },
-  { value: "TBD", label: "Founders and teams served" },
-  { value: "TBD", label: "Sites and systems built" },
-  { value: "TBD", label: "Hours returned to clients" },
+  { value: "15+", label: "Years in business" },
+  { value: "120", label: "Founders and teams served" },
+  { value: "1,000+", label: "Sites and systems built" },
+  { value: "5,000+", label: "Hours returned to clients" },
 ];
 
 export const PILLARS = [
@@ -51,7 +52,7 @@ export const PILLARS = [
   {
     name: "Freedom",
     line: "Financial and business freedom by design.",
-    body: "Freedom comes from systems, not hustle. Clear direction, the right automation and time you control.",
+    body: "Freedom comes from systems, not hustle. Clear direction, the right systems and time you control.",
   },
   {
     name: "Legacy",
@@ -69,18 +70,18 @@ export const PATHS = [
     cta: "Join the Challenge",
   },
   {
-    name: "TimeBACK Audit",
+    name: "Deploy LEVER",
     for: "For owners who know they are the bottleneck.",
-    body: "Find where your time and money leak, then get a clear plan to win it back.",
+    body: "Book a 20-minute call. See your models, systems and Freedom Plan, and where your time and money leak.",
     href: LINKS.timeback,
-    cta: "Book an Audit",
+    cta: "Deploy LEVER",
   },
   {
-    name: "LEVER AI",
+    name: "TimeBACK System",
     for: "For teams ready to run on systems.",
-    body: "The AI growth engine behind the TimeBACK System. Clarity in place of chaos.",
+    body: "The TimeBACK System: models, systems and a Freedom Plan that give owners 10+ hours a week back. LEVER AI manages and monitors it.",
     href: LINKS.lever,
-    cta: "Explore LEVER AI",
+    cta: "Explore the TimeBACK System",
   },
   {
     name: "Partner Program",
@@ -105,3 +106,7 @@ export const VALUES = [
   { name: "Continuous Skill Improvement", body: "Get a little better every day." },
   { name: "Feedback-Driven Execution", body: "Listen, measure and let results lead." },
 ];
+
+// Application form: shown under the phone field, unticked by default; texts only go out with consent.
+export const SMS_CONSENT =
+  "Yes, text me about my application from RazoRSharp Networks. Msg and data rates may apply. Msg frequency varies. Reply STOP to opt out, HELP for help. Consent is not required to apply.";

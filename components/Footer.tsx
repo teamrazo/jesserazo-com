@@ -17,7 +17,8 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
     title: "Programs",
     links: [
       [LINKS.proximity, "Proximity Challenge"],
-      [LINKS.timeback, "TimeBACK Audit"],
+      [LINKS.timeback, "Deploy LEVER"],
+      [LINKS.webclass, "Free webclass"],
       [LINKS.lever, "LEVER AI"],
       [LINKS.partner, "Partner Program"],
     ],

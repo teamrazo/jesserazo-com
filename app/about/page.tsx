@@ -9,7 +9,7 @@ import { VALUES } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "My Story: Diver, Navy Veteran, Father, Founder",
   description:
-    "Jesse Razo's story: commercial diver, U.S. Navy aircrewman on the P-3 Orion, single father of three, Christian first, and founder of RazoRSharp Networks. From Operator to Architect.",
+    "Jesse Razo's story: commercial diver, U.S. Navy aircrewman on the P-3 Orion, single father of three, Christian first, and founder of RazoRSharp Networks. From Operator to Engineer.",
   path: "/about",
 });
 
@@ -59,12 +59,12 @@ const CHAPTERS = [
     ],
   },
   {
-    eyebrow: "The Architect",
+    eyebrow: "The Engineer",
     photo: "about-architect.jpg",
     aspect: "aspect-[4/3]",
     title: "Building on purpose.",
     body: [
-      "Today I run RazoRSharp Networks. I design systems instead of carrying them. AI and automation handle the repeatable work, so people can do the meaningful work.",
+      "Today I run RazoRSharp Networks. I design systems instead of carrying them. Your models, systems and Company OS run the repeatable work, so people can do the meaningful work. LEVER AI manages and monitors them.",
       "I wake up every day looking for ways to build a lifestyle business: one that creates freedom instead of stealing time. That is what I help other founders build too.",
     ],
   },
@@ -89,7 +89,7 @@ export default function About() {
         eyebrow="My story"
         photo="about-hero.jpg"
         title="From Operator"
-        accent="to Architect."
+        accent="to Engineer."
         body="Commercial diver. Navy veteran. Single father of three girls. Christian first. I build businesses that create freedom instead of stealing time, and I help faith-driven founders do the same."
       />
 

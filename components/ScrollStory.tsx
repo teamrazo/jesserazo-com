@@ -9,7 +9,7 @@ import { track } from "@/lib/track";
 
 export type Chapter = { eyebrow: string; title: string; body: string; photo: string; alt: string };
 
-// Pinned "Operator to Architect" sequence. Desktop: the section pins and each scroll step
+// Pinned "Operator to Engineer" sequence. Desktop: the section pins and each scroll step
 // swaps the chapter and its photo with a clip-path reveal. Mobile: a simple stacked list.
 export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHref: string }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -22,7 +22,7 @@ export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHre
     if (i !== active) setActive(i);
     if (v > 0.95 && !done) {
       setDone(true);
-      track("story_complete", { section: "operator_to_architect" });
+      track("story_complete", { section: "operator_to_engineer" });
     }
   });
 
@@ -54,7 +54,7 @@ export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHre
               <h2 className="text-7xl lg:text-8xl">
                 From Operator
                 <br />
-                to Architect.
+                to Engineer.
               </h2>
 
               <div className="mt-10 flex gap-2" aria-hidden="true">
@@ -109,7 +109,7 @@ export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHre
         <h2 className="text-6xl">
           From Operator
           <br />
-          to Architect.
+          to Engineer.
         </h2>
         <ol className="mt-10 space-y-12">
           {chapters.map((ch, i) => (

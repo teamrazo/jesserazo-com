@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   keywords: [
     "Jesse Razo",
     "faith-driven founders",
-    "Operator to Architect",
+    "Operator to Engineer",
     "TimeBACK System",
     "LEVER AI",
     "RazoRSharp Networks",
