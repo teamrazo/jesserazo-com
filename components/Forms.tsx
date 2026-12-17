@@ -1,4 +1,5 @@
 "use client";
+import { SMS_CONSENT } from "@/lib/site";
 
 import { useState, type FormEvent } from "react";
 import { readAttribution } from "./ClientBits";
@@ -113,6 +114,10 @@ export function ApplicationForm({ calendarUrl }: { calendarUrl?: string }) {
         <label className={label} htmlFor="phone">Phone</label>
         <input id="phone" name="phone" type="tel" autoComplete="tel" className={field} />
       </div>
+      <label className="flex items-start gap-3 text-sm text-muted md:col-span-2">
+        <input type="checkbox" name="smsConsent" value="yes" className="mt-1 h-4 w-4 shrink-0 accent-purple" />
+        <span>{SMS_CONSENT}</span>
+      </label>
       <div>
         <label className={label} htmlFor="company">Business name</label>
         <input id="company" name="company" autoComplete="organization" className={field} />

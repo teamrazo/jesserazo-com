@@ -6,7 +6,7 @@ export const dynamic = "force-static";
 export function GET() {
   const body = `# Jesse Razo
 
-> Jesse Razo is the founder of RazoRSharp Networks (${SITE.company}). He helps faith-driven founders move from Operator to Architect: build a business that runs on systems, get their time back, and build a legacy. Faith first. Freedom by design.
+> Jesse Razo is the founder of RazoRSharp Networks (${SITE.company}). He helps faith-driven founders move from Operator to Engineer: build a business that runs on systems, get their time back, and build a legacy. Faith first. Freedom by design.
 
 ## Background
 - Trained as a commercial diver at the Divers Institute of Technology in Seattle, Washington, and worked in the diving industry.
@@ -34,14 +34,15 @@ ${VALUES.map((v) => `- ${v.name}: ${v.body}`).join("\n")}
 
 ## Pages
 - [Home](${SITE.url}/): overview, paths, TimeBACK System, legacy.
-- [My Story](${SITE.url}/about): from Operator to Architect, faith foundation, family, values.
+- [My Story](${SITE.url}/about): from Operator to Engineer, faith foundation, family, values.
 - [Work with Jesse](${SITE.url}/work-with-jesse): who it is for, the process, application, FAQ.
 - [Legacy](${SITE.url}/legacy): legacy vision and the Legacy Fund (10% of top-line revenue given forward).
 
 ## Related
 - [RazoRSharp Networks](${LINKS.rsn})
-- [LEVER AI](${LINKS.lever}): the AI growth engine behind the TimeBACK System.
-- [TimeBACK Audit](${LINKS.timeback})
+- [The TimeBACK System powered by LEVER AI](${LINKS.lever}): models, systems and a Freedom Plan that give owners 10+ hours a week back. LEVER AI manages and monitors it.
+- [Deploy LEVER: book a 20-minute call](${LINKS.timeback})
+- [Free webclass](${LINKS.webclass})
 - [Partner Program](${LINKS.partner})
 - The FREEDOM Project: Jesse's updates on faith, family, freedom and systems. Sign up on any page of ${SITE.url}.
 `;

@@ -40,7 +40,7 @@ export const personLd = {
   image: `${SITE.url}/photos/hero-portrait.jpg`,
   jobTitle: "Founder, RazoRSharp Networks",
   description:
-    "Jesse Razo is a commercial diver turned U.S. Navy veteran, single father of three, and Christian business owner. As founder of RazoRSharp Networks he helps faith-driven founders move from Operator to Architect with AI, automation and the TimeBACK System.",
+    "Jesse Razo is a commercial diver turned U.S. Navy veteran, single father of three, and Christian business owner. As founder of RazoRSharp Networks he helps faith-driven founders move from Operator to Engineer with the TimeBACK System: models, systems and a Freedom Plan.",
   alumniOf: { "@type": "EducationalOrganization", name: "Divers Institute of Technology", address: "Seattle, Washington" },
   memberOf: { "@type": "Organization", name: "United States Navy" },
   worksFor: {
@@ -51,7 +51,7 @@ export const personLd = {
   },
   knowsAbout: [
     "AI automation for small business",
-    "Business systems architecture",
+    "Business systems engineering",
     "TimeBACK System",
     "LEVER AI",
     "Faith-driven entrepreneurship",

@@ -17,7 +17,8 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
     title: "Programs",
     links: [
       [LINKS.proximity, "Proximity Challenge"],
-      [LINKS.timeback, "TimeBACK Audit"],
+      [LINKS.timeback, "Deploy LEVER"],
+      [LINKS.webclass, "Free webclass"],
       [LINKS.lever, "LEVER AI"],
       [LINKS.partner, "Partner Program"],
     ],
@@ -84,7 +85,7 @@ export default function Footer() {
           <p className="mt-4 text-sm text-white/60">{SITE.tagline}</p>
           <p className="mt-4 text-sm text-white/60">
             Built using{" "}
-            <a href="https://pillar.razorsharpnetworks.com/webassetfx-smart-sites" target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">WebAssetFX</a>
+            <a href="https://www.razorsharpnetworks.com/" target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">WebAssetFX</a>
             {" "}&amp;{" "}
             <a href={LINKS.lever} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">LEVER AI</a>
           </p>

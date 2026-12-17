@@ -41,7 +41,7 @@ const FAQ = [
   },
   {
     q: "Do I need to be technical?",
-    a: "No. We handle the systems and the AI. You bring the vision and the decisions.",
+    a: "No. We build your models, systems and Freedom Plan with you. LEVER AI manages and monitors them.",
   },
   {
     q: "What if I am not ready to apply?",
@@ -77,7 +77,7 @@ export default function WorkWithJesse() {
         photo="work-hero.jpg"
         title="Build the business"
         accent="on purpose."
-        body="I work with a small number of faith-driven founders at a time. If you are ready to stop operating and start architecting, apply below."
+        body="I work with a small number of faith-driven founders at a time. If you are ready to stop operating and start engineering, apply below."
       >
         <Button href="#apply">Apply now</Button>
       </PageHero>
@@ -130,7 +130,7 @@ export default function WorkWithJesse() {
             <h2 className="text-5xl md:text-7xl">Tell me about your business.</h2>
             <p className="mt-6 leading-relaxed text-muted">
               Honest answers help us make the most of your call. I read every application, and if it is a fit we will
-              map your path from Operator to Architect together.
+              map your path from Operator to Engineer together.
             </p>
             <PhotoSlot label="Jesse Razo" photo="work-apply.jpg" className="mt-10 hidden aspect-[4/3] w-full lg:flex" />
           </div>
