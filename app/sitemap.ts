@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/site";
 import { allVideos, thumbnail } from "@/lib/videos";
+import { allArticles } from "@/lib/articles";
 
 const PAGES: { path: string; priority: number; image: string }[] = [
   { path: "", priority: 1, image: "hero-portrait.jpg" },
@@ -8,6 +9,8 @@ const PAGES: { path: string; priority: number; image: string }[] = [
   { path: "/about", priority: 0.8, image: "about-hero-portrait.jpg" },
   { path: "/legacy", priority: 0.7, image: "legacy-hero-portrait.jpg" },
   { path: "/videos", priority: 0.8, image: "hero-portrait.jpg" },
+  { path: "/articles", priority: 0.7, image: "hero-portrait.jpg" },
+  { path: "/reviews", priority: 0.7, image: "hero-portrait.jpg" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -29,5 +32,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ...(t ? { images: [t] } : {}),
     };
   });
-  return [...pages, ...videos];
+  const articles: MetadataRoute.Sitemap = allArticles().map((a) => ({
+    url: `${SITE.url}/articles/${a.slug}`,
+    lastModified: new Date(`${a.updated}T12:00:00Z`),
+    changeFrequency: "yearly",
+    priority: 0.5,
+  }));
+  return [...pages, ...videos, ...articles];
 }

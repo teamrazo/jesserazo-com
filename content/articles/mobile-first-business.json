@@ -1,0 +1,87 @@
+{
+  "slug": "mobile-first-business",
+  "title": "Mobile Is How Your Buyers Find You",
+  "description": "Most buyers find, check and contact you from a phone. Here is how to make your business easy to find, trust and book from mobile.",
+  "category": "Websites and Content",
+  "published": "2013-05-30",
+  "intro": [
+    "In 2013 I wrote that mobile was eating the world. It did. Today most buyers find you, read your reviews and contact you from a phone, often in the same minute.",
+    "That means your business has to work on a small screen: your site, your forms, your booking and your follow-up. And it means your team should be able to run the business from a phone too."
+  ],
+  "takeaways": [
+    "Most buyers judge you from a phone first. Test everything there.",
+    "Make it one tap to call, text or book.",
+    "Answer fast. Speed to reply wins jobs.",
+    "Run your operations from mobile too: tasks, calendars, approvals."
+  ],
+  "sections": [
+    {
+      "id": "buyers-are-on-phones",
+      "heading": "Your buyers are on their phones",
+      "paragraphs": [
+        "If your site is hard to use on a phone, buyers leave and call the next business. That decision takes seconds.",
+        "Open your own site on your phone today. Try to call, book and find your prices or process. Fix whatever slows you down."
+      ]
+    },
+    {
+      "id": "one-tap",
+      "heading": "Make it one tap",
+      "paragraphs": [
+        "Put call, text and book buttons where a thumb can reach them. Keep forms short. Ask only what you need to follow up."
+      ],
+      "bullets": [
+        "Tap to call and tap to text on every page",
+        "A booking link that works on a phone",
+        "Forms with three to five fields",
+        "Clear next step after someone submits"
+      ]
+    },
+    {
+      "id": "answer-fast",
+      "heading": "Answer fast",
+      "paragraphs": [
+        "On mobile, the first business to reply usually wins. Set up an instant text or email reply, then a human follow-up.",
+        "Write the follow-up steps into your system so they happen even on your busiest day. LEVER AI manages and monitors the follow-up and flags anyone who has not heard back."
+      ],
+      "prompt": {
+        "label": "Write your instant reply",
+        "text": "Write a short, friendly text message my business sends within one minute when a new lead submits a form. My business is [type]. Include their first name, thank them, tell them when a person will reach out, and ask one simple question to start the conversation."
+      }
+    },
+    {
+      "id": "run-it-from-mobile",
+      "heading": "Run your business from mobile too",
+      "paragraphs": [
+        "Mobile is not just for buyers. Your team can check tasks, update jobs, approve work and see the day's numbers from a phone.",
+        "When your system lives in tools your team already uses, the office goes wherever you go."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Test your site, forms and booking on a phone. Time how long a new lead waits for a reply.",
+    "optimize": "Add one-tap contact, shorten forms and turn on an instant reply this week.",
+    "measure": "Track mobile leads, booking rate and time to first reply.",
+    "refill": "Use the time you save chasing leads to serve the ones you won."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "How do I know if my site works on mobile?",
+      "a": "Use it on your own phone like a buyer would. Try to call, book and find key answers. Anything that takes more than a few taps is a leak."
+    },
+    {
+      "q": "Do I need an app?",
+      "a": "Most small businesses do not. A fast mobile site, one-tap contact and quick follow-up matter far more."
+    },
+    {
+      "q": "What is a good reply time?",
+      "a": "As fast as you can. An instant automated reply followed by a person the same day is a strong standard."
+    }
+  ],
+  "sourceUrls": [
+    "https://www.razorsharpnetworks.com/mobile-is-eating-the-world/",
+    "https://www.razorsharpnetworks.com/mobile-solutions-for-small-businesses/"
+  ],
+  "updated": "2026-12-16",
+  "sourceUrl": "https://www.razorsharpnetworks.com/mobile-is-eating-the-world/"
+}

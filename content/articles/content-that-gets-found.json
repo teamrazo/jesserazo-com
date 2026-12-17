@@ -1,0 +1,88 @@
+{
+  "slug": "content-that-gets-found",
+  "title": "Content That Gets Found: A Simple Guide",
+  "description": "How you write is as important as what you write. Structure, links and clear answers help your content get found by search engines and AI assistants.",
+  "category": "Websites and Content",
+  "published": "2012-06-25",
+  "intro": [
+    "Millions of new pages go up every day. The question is not whether you publish. It is whether anyone finds what you publish.",
+    "What we learned years ago still holds: how you structure content matters as much as what it says. Today the reader is a person, a search engine and an AI assistant. Write so all three understand you."
+  ],
+  "takeaways": [
+    "One page, one question, one clear answer near the top.",
+    "Use plain headings that say what each section covers.",
+    "Links from trusted sites still tell search engines you matter.",
+    "Link your own pages to each other with words that describe the page."
+  ],
+  "sections": [
+    {
+      "id": "answer-first",
+      "heading": "Answer first",
+      "paragraphs": [
+        "Put the answer in the first few lines. Then explain. People skim, search engines look for clear answers and AI assistants quote them.",
+        "Use headings that say exactly what the section covers. A heading like How much time does this save is better than a clever one."
+      ]
+    },
+    {
+      "id": "links-still-matter",
+      "heading": "Links still matter",
+      "paragraphs": [
+        "When trusted sites link to you, search engines take that as a vote of confidence. Earn links by publishing things worth pointing to: guides, local resources, real data from your work.",
+        "Inside your own site, link related pages to each other. Use link words that describe the page you are linking to, not click here."
+      ],
+      "bullets": [
+        "Local partners and suppliers who can link to you",
+        "Industry groups and directories",
+        "Guides other people want to share",
+        "Your own related pages, linked with clear words"
+      ]
+    },
+    {
+      "id": "does-content-help",
+      "heading": "Does content really help?",
+      "paragraphs": [
+        "Yes, when it is useful and steady. A site that answers buyer questions well earns more visits over time, and those visits come from people already looking for what you do.",
+        "Thin pages written only for search engines do not work anymore. Write for the buyer first."
+      ],
+      "prompt": {
+        "label": "Tighten a page",
+        "text": "Here is a page from my website: [paste text]. Rewrite the first 3 lines so they answer the main question directly. Suggest clearer headings for each section, and list 3 related pages I should link to from this one."
+      }
+    },
+    {
+      "id": "make-it-repeatable",
+      "heading": "Make it repeatable",
+      "paragraphs": [
+        "Put your content standard in your Company OS: answer first, plain headings, internal links, one call to action. Then every post follows it, whoever writes it.",
+        "LEVER AI can check new pages against the standard and flag what is missing before it goes live."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "List your top 10 pages and check: does each answer its main question in the first 3 lines?",
+    "optimize": "Fix one page a week: answer first, clear headings, two internal links.",
+    "measure": "Track visits and leads per page before and after each fix.",
+    "refill": "Turn your best page into a video, an email and a social post."
+  },
+  "inlineOffer": "free-audit",
+  "faq": [
+    {
+      "q": "What is link authority?",
+      "a": "It is the trust search engines give a page based on the links pointing to it. Links from relevant, trusted sites count most."
+    },
+    {
+      "q": "What is anchor text?",
+      "a": "The clickable words in a link. Words that describe the target page help readers and search engines know what is there."
+    },
+    {
+      "q": "Does this help with AI search too?",
+      "a": "Yes. AI assistants favor clear, well-structured pages that answer a question directly."
+    }
+  ],
+  "sourceUrls": [
+    "https://www.razorsharpnetworks.com/guide-to-content-creation-and-seo/",
+    "https://www.razorsharpnetworks.com/does-content-help-drive-seo-2/"
+  ],
+  "updated": "2026-12-16",
+  "sourceUrl": "https://www.razorsharpnetworks.com/guide-to-content-creation-and-seo/"
+}

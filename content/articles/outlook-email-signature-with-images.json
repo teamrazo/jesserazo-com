@@ -1,0 +1,80 @@
+{
+  "slug": "outlook-email-signature-with-images",
+  "title": "How to Add Images to Your Outlook Email Signature",
+  "description": "A clean email signature with your logo and photo builds trust in every message. Here is how to add images in Outlook on the web and the Outlook app.",
+  "category": "Tools and How-To",
+  "published": "2013-08-31",
+  "intro": [
+    "Every email you send is a small piece of marketing. A clean signature with your logo, photo and one clear link builds trust in every message.",
+    "I first wrote this when Outlook on the web made images hard. It is much easier now. Here is the simple way to do it, and how to make it the standard for your whole team."
+  ],
+  "takeaways": [
+    "Keep the signature simple: name, title, phone, one link and one small image.",
+    "Size images small before you add them.",
+    "Use one template for the whole team.",
+    "Link to one next step, not ten."
+  ],
+  "sections": [
+    {
+      "id": "design-it-first",
+      "heading": "Design it first",
+      "paragraphs": [
+        "Decide what goes in: your name, title, company, phone, website and one image, such as your logo or headshot. Add one link to your main next step.",
+        "Resize the image to about 300 pixels wide or less before you add it, so it does not get clipped or blocked."
+      ]
+    },
+    {
+      "id": "outlook-on-the-web",
+      "heading": "Outlook on the web",
+      "paragraphs": [
+        "Open Settings, then Mail, then Compose and reply. Create a new signature, type your text and use the image button in the editor to insert your picture. Save, then set it as the default for new messages and replies."
+      ]
+    },
+    {
+      "id": "outlook-app",
+      "heading": "The Outlook app",
+      "paragraphs": [
+        "In the new Outlook and Outlook for Windows, open Settings, then Accounts, then Signatures. On a Mac, open Settings, then Signatures. Paste or insert your image, add your text, save and set your defaults.",
+        "If an image will not paste, save it as a file first and use the insert picture option."
+      ]
+    },
+    {
+      "id": "make-it-the-standard",
+      "heading": "Make it the team standard",
+      "paragraphs": [
+        "One signature for everyone looks professional and saves questions. Store the template and these steps in your Company OS, so a new hire sets it up on day one.",
+        "LEVER AI can check new accounts for a missing signature and send the steps."
+      ],
+      "prompt": {
+        "label": "Write your signature",
+        "text": "Create a clean email signature for [name], [title] at [company]. Include phone, website and one link to [next step, for example: book a call]. Give me a plain text version and a short HTML version with a 300 pixel wide logo."
+      }
+    }
+  ],
+  "timeback": {
+    "audit": "Check the signatures your team uses today. Note any that are missing or out of date.",
+    "optimize": "Create one template and the setup steps, and hand them to each person.",
+    "measure": "Track clicks on the signature link if your tools allow it.",
+    "refill": "Add the steps to onboarding so you never do this by hand again."
+  },
+  "inlineOffer": "coach",
+  "faq": [
+    {
+      "q": "Why does my signature image not show?",
+      "a": "Some email apps block images until the reader allows them. Keep images small and make sure your signature still works as text."
+    },
+    {
+      "q": "What size should my logo be?",
+      "a": "About 300 pixels wide or less works well in most email apps."
+    },
+    {
+      "q": "Should I add social media icons?",
+      "a": "Only if those profiles are active. One clear link to your main next step usually works better."
+    }
+  ],
+  "sourceUrls": [
+    "https://www.razorsharpnetworks.com/adding-images-to-office-365-outlook-web-access-signature/"
+  ],
+  "updated": "2026-12-16",
+  "sourceUrl": "https://www.razorsharpnetworks.com/adding-images-to-office-365-outlook-web-access-signature/"
+}

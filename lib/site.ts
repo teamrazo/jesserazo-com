@@ -25,7 +25,8 @@ export const LINKS = {
 
 export const NAV = [
   { href: "/about", label: "My Story" },
-  { href: "/videos", label: "Video Training" },
+  { href: "/videos", label: "Videos" },
+  { href: "/articles", label: "Articles" },
   { href: "/work-with-jesse", label: "Work with Jesse" },
   { href: "/legacy", label: "Legacy" },
 ];

@@ -1,5 +1,6 @@
 import { LINKS, PATHS, PILLARS, SITE, TIMEBACK, VALUES } from "@/lib/site";
 import { allVideos } from "@/lib/videos";
+import { allArticles } from "@/lib/articles";
 
 export const dynamic = "force-static";
 
@@ -39,15 +40,23 @@ ${VALUES.map((v) => `- ${v.name}: ${v.body}`).join("\n")}
 - [Work with Jesse](${SITE.url}/work-with-jesse): who it is for, the process, application, FAQ.
 - [Legacy](${SITE.url}/legacy): legacy vision and the Legacy Fund (10% of top-line revenue given forward).
 - [Video Training](${SITE.url}/videos): free trainings with write-ups, AI playbook prompts and TimeBACK System plans.
+- [Articles](${SITE.url}/articles): guides on local marketing, websites, content and systems.
+- [Client Reviews](${SITE.url}/reviews): testimonials and Google reviews.
 
 ## Video trainings
 ${allVideos().map((v) => `- [${v.title}](${SITE.url}/videos/${v.slug}): ${v.description}`).join("\n")}
+
+## Articles
+${allArticles().map((a) => `- [${a.title}](${SITE.url}/articles/${a.slug}): ${a.description}`).join("\n")}
 
 ## Related
 - [RazoRSharp Networks](${LINKS.rsn})
 - [The TimeBACK System powered by LEVER AI](${LINKS.lever}): models, systems and a Freedom Plan that give owners 10+ hours a week back. LEVER AI manages and monitors it.
 - [Deploy LEVER: book a 20-minute call](${LINKS.timeback})
 - [Free webclass](${LINKS.webclass})
+- [Free 2-minute audit](https://www.gitlever.ai/free-audit)
+- [Company-OS](https://www.gitlever.ai/company-os)
+- [WebAssetFX Smart Sites](https://pillar.razorsharpnetworks.com/webassetfx-smart-sites)
 - [Partner Program](${LINKS.partner})
 - The FREEDOM Project: Jesse's updates on faith, family, freedom and systems. Sign up on any page of ${SITE.url}.
 `;

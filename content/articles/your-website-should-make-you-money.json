@@ -1,0 +1,87 @@
+{
+  "slug": "your-website-should-make-you-money",
+  "title": "Your Website Should Make You Money, Not Cost You Money",
+  "description": "An old website costs you leads, time and peace of mind. Here is what a modern site should do for your business, and when it is time to move.",
+  "category": "Websites and Content",
+  "published": "2013-05-10",
+  "intro": [
+    "In 2013 I wrote about moving old HTML sites to WordPress. The point was simple: a website should make you money, not cost you money.",
+    "The tools have moved on. Many WordPress sites are now the old, slow, hard-to-update site. The point has not moved. Your site should bring in leads, run on your system and not need you to babysit it."
+  ],
+  "takeaways": [
+    "A slow or hard-to-update site quietly costs you leads every day.",
+    "Backups, security and speed should be automatic, not a hope.",
+    "Your site should connect to your CRM so every lead gets followed up.",
+    "Move when the site needs you more than it serves you."
+  ],
+  "sections": [
+    {
+      "id": "what-old-sites-cost",
+      "heading": "What an old site really costs",
+      "paragraphs": [
+        "An old site rarely breaks all at once. It slows down. Forms stop sending. Updates get skipped because they feel risky. Leads leak and nobody notices.",
+        "The real cost is not the hosting bill. It is the buyers who left and the hours you spend fixing things."
+      ]
+    },
+    {
+      "id": "what-a-modern-site-does",
+      "heading": "What a modern site should do",
+      "paragraphs": [
+        "A modern site loads fast on a phone, is easy to update and connects to the rest of your business."
+      ],
+      "bullets": [
+        "Fast on phones, so buyers stay",
+        "Automatic backups and security updates",
+        "Forms that go straight into your CRM with follow-up started",
+        "Easy updates without calling a developer",
+        "Clear answers to buyer questions on every key page"
+      ]
+    },
+    {
+      "id": "built-on-your-system",
+      "heading": "Built on your system",
+      "paragraphs": [
+        "The best site is not a brochure. It is part of your system. It speaks to your models, routes leads to the right follow-up and tracks what works.",
+        "That is why we build WebAssetFX Smart Sites on your Company OS, with LEVER AI managing and monitoring the flow from first visit to booked call."
+      ],
+      "prompt": {
+        "label": "Check your site",
+        "text": "Here is my website: [URL]. Act as a buyer looking for [service]. Tell me the 5 biggest reasons I might leave without contacting the business, and the single fix that would help most."
+      }
+    },
+    {
+      "id": "when-to-move",
+      "heading": "When to move",
+      "paragraphs": [
+        "Move when the site needs you more than it serves you: when updates feel risky, when leads go missing or when you avoid sending people to it.",
+        "Start with an honest check. Then fix the biggest leak first."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Test your site on a phone, submit your own form and time how long a simple update takes.",
+    "optimize": "Fix the biggest leak first: speed, forms or follow-up. Then plan the move to a site that runs on your system.",
+    "measure": "Track page speed, form fills and time to first follow-up.",
+    "refill": "Put the hours you stop spending on site fixes into selling and serving."
+  },
+  "inlineOffer": "webassetfx",
+  "faq": [
+    {
+      "q": "Is WordPress still a good choice?",
+      "a": "It can be, when it is kept fast, secure and updated. Many older WordPress sites are now slow and fragile, which is the same problem old HTML sites had."
+    },
+    {
+      "q": "How do I know my site is losing leads?",
+      "a": "Test it on a phone, fill out your own form and check how long until someone follows up. Most leaks show up in minutes."
+    },
+    {
+      "q": "What is a WebAssetFX Smart Site?",
+      "a": "A website built on your system: fast, connected to your CRM and follow-up, and monitored by LEVER AI."
+    }
+  ],
+  "sourceUrls": [
+    "https://www.razorsharpnetworks.com/why-convert-your-html-site-to-wordpress/"
+  ],
+  "updated": "2026-12-16",
+  "sourceUrl": "https://www.razorsharpnetworks.com/why-convert-your-html-site-to-wordpress/"
+}

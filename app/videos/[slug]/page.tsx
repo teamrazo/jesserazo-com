@@ -189,7 +189,7 @@ export default async function VideoArticle({ params }: { params: Promise<{ slug:
             <div>
               <p className="font-semibold text-charcoal">Jesse Razo</p>
               <p className="mt-1 text-sm leading-relaxed text-muted">
-                Founder of RazoRSharp Networks. Jesse helps faith-driven founders move from Operator to Architect with AI, automation and the TimeBACK System. <Link href="/about" className="text-purple underline underline-offset-4">Read my story</Link>.
+                Founder of RazoRSharp Networks. Jesse helps faith-driven founders move from Operator to Engineer with the TimeBACK System: models, systems and a Freedom Plan, managed and monitored by LEVER AI. <Link href="/about" className="text-purple underline underline-offset-4">Read my story</Link>.
               </p>
             </div>
           </aside>

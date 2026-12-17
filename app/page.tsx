@@ -1,7 +1,11 @@
 import { Button, Container, Eyebrow, PhotoSlot, Section } from "@/components/ui";
 import { HeadlineLines, RevealGroup, RevealItem } from "@/components/Motion";
 import { ScrollStory, TimeBackStepper, type Chapter } from "@/components/ScrollStory";
+import Link from "next/link";
 import { LINKS, PATHS, STATS, TIMEBACK } from "@/lib/site";
+import { allVideos } from "@/lib/videos";
+import { allArticles } from "@/lib/articles";
+import VideoThumb from "@/components/video/VideoThumb";
 
 export default function Home() {
   const [challenge, audit, lever, partner] = PATHS;
@@ -101,6 +105,41 @@ export default function Home() {
         <TimeBackStepper steps={TIMEBACK} />
         <div className="mt-10">
           <Button href={LINKS.timeback} variant="ghost" track="timeback_section">Deploy LEVER</Button>
+        </div>
+      </Section>
+
+      {/* Library: latest videos, articles and reviews */}
+      <Section tone="sand">
+        <Eyebrow>Learn the system</Eyebrow>
+        <h2 className="text-5xl md:text-7xl">
+          Free trainings
+          <br />
+          <span className="text-purple">and articles.</span>
+        </h2>
+        <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          {allVideos().slice(0, 3).map((v) => (
+            <li key={v.slug}>
+              <Link href={`/videos/${v.slug}`} className="group block">
+                <VideoThumb video={v.video} />
+                <span className="mt-4 block text-lg font-semibold leading-snug text-charcoal group-hover:text-purple">{v.title}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <ul className="mt-10 grid gap-4 md:grid-cols-3">
+          {allArticles().slice(0, 3).map((a) => (
+            <li key={a.slug}>
+              <Link href={`/articles/${a.slug}`} className="group block h-full rounded-2xl border border-charcoal/10 bg-white p-5 hover:border-purple">
+                <span className="block text-[11px] font-semibold uppercase tracking-[0.2em] text-purple">{a.category}</span>
+                <span className="mt-1 block font-semibold leading-snug text-charcoal group-hover:text-purple">{a.title}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-10 flex flex-wrap gap-3">
+          <Button href="/videos" track="library_videos">All video trainings</Button>
+          <Button href="/articles" variant="ghost" track="library_articles">All articles</Button>
+          <Button href="/reviews" variant="ghost" track="library_reviews">Client reviews</Button>
         </div>
       </Section>
 

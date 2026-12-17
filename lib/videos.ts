@@ -17,7 +17,15 @@ export type VideoSection = {
   prompt?: { label: string; text: string };
 };
 
-export type OfferId = "free-audit" | "webclass" | "coach" | "timeback-audit";
+export type OfferId =
+  | "free-audit"
+  | "webclass"
+  | "coach"
+  | "timeback-audit" // kept for older pages; shows the Deploy LEVER offer
+  | "deploy-lever"
+  | "company-os"
+  | "webassetfx"
+  | "partner";
 
 export type VideoPage = {
   slug: string;
@@ -78,7 +86,7 @@ export function thumbnail(v: VideoSource): string | null {
   return v.type === "youtube" ? `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` : null;
 }
 
-export function readingMinutes(p: VideoPage): number {
+export function readingMinutes(p: Pick<VideoPage, "intro" | "takeaways" | "sections" | "timeback" | "faq">): number {
   const words = [
     ...p.intro,
     ...p.takeaways,
