@@ -28,12 +28,12 @@ export const NAV = [
   { href: "/legacy", label: "Legacy" },
 ];
 
-// DRAFT: values pending from Jesse. "TBD" shows on preview so nothing is invented.
+// Proof layer, Jesse's numbers (Dec 16, 2026).
 export const STATS = [
-  { value: "TBD", label: "Years building businesses" },
-  { value: "TBD", label: "Founders and teams served" },
-  { value: "TBD", label: "Sites and systems built" },
-  { value: "TBD", label: "Hours returned to clients" },
+  { value: "15+", label: "Years in business" },
+  { value: "120", label: "Founders and teams served" },
+  { value: "1,000+", label: "Sites and systems built" },
+  { value: "5,000+", label: "Hours returned to clients" },
 ];
 
 export const PILLARS = [
