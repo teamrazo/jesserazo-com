@@ -21,10 +21,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const v = getVideo(slug);
   if (!v) return {};
   const meta = pageMeta({ title: v.title, description: v.description, path: `/videos/${v.slug}` });
-  const thumb = thumbnail(v.video);
   return {
     ...meta,
-    openGraph: { ...meta.openGraph, type: "article", publishedTime: v.published, modifiedTime: v.updated, ...(thumb ? { images: [thumb] } : {}) },
+    openGraph: { ...meta.openGraph, type: "article", publishedTime: v.published, modifiedTime: v.updated, authors: [SITE.url], section: v.category },
   };
 }
 
@@ -51,14 +50,16 @@ export default async function VideoArticle({ params }: { params: Promise<{ slug:
         author: { "@id": PERSON_ID },
         publisher: { "@id": PERSON_ID },
         mainEntityOfPage: url,
-        ...(thumb ? { image: thumb } : {}),
+        image: `${url}/opengraph-image`,
+        articleSection: v.category,
+        inLanguage: "en-US",
       },
       {
         "@type": "VideoObject",
         name: v.title,
         description: v.description,
         uploadDate: v.published,
-        thumbnailUrl: thumb || `${SITE.url}/photos/about-hero.jpg`,
+        thumbnailUrl: thumb || `${url}/opengraph-image`,
         embedUrl: v.video.type === "youtube" ? `https://www.youtube-nocookie.com/embed/${v.video.id}` : `https://www.loom.com/embed/${v.video.id}`,
         ...(v.video.type === "youtube" ? { contentUrl: `https://www.youtube.com/watch?v=${v.video.id}` } : {}),
         ...(v.durationMinutes ? { duration: `PT${v.durationMinutes}M` } : {}),

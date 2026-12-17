@@ -17,7 +17,10 @@ export function pageMeta({
   return {
     ...(title ? { title } : {}),
     description,
-    alternates: { canonical: path },
+    alternates: {
+      canonical: path,
+      types: { "application/rss+xml": [{ url: "/feed.xml", title: "Jesse Razo: videos and articles" }] },
+    },
     openGraph: {
       type: path === "/" ? "website" : "profile",
       url: path,
@@ -56,6 +59,9 @@ export const personLd = {
     "LEVER AI",
     "Faith-driven entrepreneurship",
     "Founder time freedom",
+    "Company OS",
+    "Local search marketing",
+    "Websites that generate leads",
   ],
   sameAs: [LINKS.rsn, LINKS.lever, LINKS.facebook],
 };

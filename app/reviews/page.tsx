@@ -7,7 +7,7 @@ import { PERSON_ID, jsonLd, pageMeta } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "Client Reviews",
+  title: "Client Reviews and Testimonials",
   description: "What owners say about working with Jesse Razo and RazoRSharp Networks: written testimonials and Google reviews from clients since 2012.",
   path: "/reviews",
 });

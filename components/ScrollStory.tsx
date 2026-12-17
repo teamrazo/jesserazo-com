@@ -2,10 +2,20 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/react";
+import { AnimatePresence, LazyMotion, MotionConfig, domAnimation, m, useMotionValueEvent, useScroll } from "motion/react";
 import { useRef, useState } from "react";
+import type React from "react";
 import { EASE } from "./Motion";
 import { track } from "@/lib/track";
+
+// motion/react loads only here (Home, My Story). Lazy features, and the visitor's reduce-motion setting.
+function Moto({ children }: { children: React.ReactNode }) {
+  return (
+    <LazyMotion features={domAnimation} strict>
+      <MotionConfig reducedMotion="user">{children}</MotionConfig>
+    </LazyMotion>
+  );
+}
 
 export type Chapter = { eyebrow: string; title: string; body: string; photo: string; alt: string };
 
@@ -29,6 +39,7 @@ export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHre
   const c = chapters[active];
 
   return (
+    <Moto>
     <>
       {/* Desktop: pinned */}
       <div ref={ref} className="relative hidden md:block" style={{ height: `${chapters.length * 90 + 40}vh` }}>
@@ -36,7 +47,7 @@ export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHre
           <div className="mx-auto grid w-full max-w-7xl grid-cols-2 items-center gap-20 px-10">
             <div className="relative aspect-[4/5] max-h-[78vh] w-full overflow-hidden bg-[#dfe4ea]">
               <AnimatePresence initial={false}>
-                <motion.div
+                <m.div
                   key={c.photo}
                   className="absolute inset-0"
                   initial={{ clipPath: "inset(100% 0% 0% 0%)" }}
@@ -45,7 +56,7 @@ export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHre
                   transition={{ duration: 0.8, ease: EASE }}
                 >
                   <Image src={`/photos/${c.photo}`} alt={c.alt} fill sizes="50vw" className="object-cover" />
-                </motion.div>
+                </m.div>
               </AnimatePresence>
             </div>
 
@@ -60,7 +71,7 @@ export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHre
               <div className="mt-10 flex gap-2" aria-hidden="true">
                 {chapters.map((ch, i) => (
                   <span key={ch.title} className="h-1 flex-1 overflow-hidden bg-charcoal/10">
-                    <motion.span
+                    <m.span
                       className="block h-full bg-purple"
                       initial={false}
                       animate={{ scaleX: i <= active ? 1 : 0 }}
@@ -73,7 +84,7 @@ export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHre
 
               <div className="relative mt-8 min-h-[13rem]">
                 <AnimatePresence mode="wait" initial={false}>
-                  <motion.div
+                  <m.div
                     key={c.title}
                     initial={{ opacity: 0, y: 24 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -85,7 +96,7 @@ export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHre
                     </p>
                     <h3 className="mt-3 text-3xl">{c.title}</h3>
                     <p className="mt-4 max-w-lg leading-relaxed text-muted">{c.body}</p>
-                  </motion.div>
+                  </m.div>
                 </AnimatePresence>
               </div>
 
@@ -115,7 +126,7 @@ export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHre
           {chapters.map((ch, i) => (
             <li key={ch.title}>
               <div className="relative aspect-[4/3] w-full overflow-hidden">
-                <Image src={`/photos/${ch.photo}`} alt={ch.alt} fill sizes="100vw" className="object-cover" />
+                <Image src={`/photos/${ch.photo}`} alt={ch.alt} fill sizes="(max-width: 767px) calc(100vw - 48px), 50vw" className="object-cover" />
               </div>
               <p className="mt-5 text-xs font-semibold text-purple">
                 0{i + 1} &middot; {ch.eyebrow}
@@ -134,6 +145,7 @@ export function ScrollStory({ chapters, ctaHref }: { chapters: Chapter[]; ctaHre
         </Link>
       </div>
     </>
+    </Moto>
   );
 }
 
@@ -155,15 +167,16 @@ export function TimeBackStepper({ steps }: { steps: { step: string; body: string
   });
 
   return (
+    <Moto>
     <div className="mt-14">
       <div className="h-1 w-full bg-charcoal/10" aria-hidden="true">
-        <motion.div className="h-full bg-purple" style={{ scaleX: scrollYProgress, originX: 0 }} />
+        <m.div className="h-full bg-purple" style={{ scaleX: scrollYProgress, originX: 0 }} />
       </div>
       <ol ref={ref} className="grid gap-px bg-charcoal/10 md:grid-cols-4">
         {steps.map((t, i) => {
           const on = i <= active;
           return (
-            <motion.li
+            <m.li
               key={t.step}
               className="bg-ivory p-8"
               animate={{ opacity: on ? 1 : 0.35, y: on ? 0 : 8 }}
@@ -172,10 +185,11 @@ export function TimeBackStepper({ steps }: { steps: { step: string; body: string
               <p className="text-xs font-semibold text-purple">0{i + 1}</p>
               <h3 className="mt-3 text-2xl">{t.step}</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted">{t.body}</p>
-            </motion.li>
+            </m.li>
           );
         })}
       </ol>
     </div>
+    </Moto>
   );
 }

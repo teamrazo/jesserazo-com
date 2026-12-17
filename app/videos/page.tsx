@@ -8,7 +8,7 @@ import { allVideos, categories } from "@/lib/videos";
 import VideoThumb from "@/components/video/VideoThumb";
 
 export const metadata: Metadata = pageMeta({
-  title: "Video Training",
+  title: "Free Video Training: AI, Systems and Your Time Back",
   description:
     "Free video trainings from Jesse Razo on AI, automation and running your business on systems. Each one comes with a write-up, AI playbook prompts and a TimeBACK System plan.",
   path: "/videos",
@@ -20,12 +20,18 @@ export default function VideoLibrary() {
   const videos = allVideos();
   const cats = categories();
   const ld = {
+    "@graph": [{
     "@type": "CollectionPage",
     "@id": `${SITE.url}/videos#page`,
     name: "Video Training",
     url: `${SITE.url}/videos`,
     author: { "@id": PERSON_ID },
     hasPart: videos.map((v) => ({ "@type": "Article", headline: v.title, url: `${SITE.url}/videos/${v.slug}` })),
+  },
+  { "@type": "BreadcrumbList", itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
+    { "@type": "ListItem", position: 2, name: "Video Training", item: `${SITE.url}/videos` },
+  ] }],
   };
   return (
     <>

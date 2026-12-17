@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const v = getArticle(slug);
   if (!v) return {};
   const meta = pageMeta({ title: v.title, description: v.description, path: `/articles/${v.slug}` });
-  return { ...meta, openGraph: { ...meta.openGraph, type: "article", publishedTime: v.published, modifiedTime: v.updated } };
+  return { ...meta, openGraph: { ...meta.openGraph, type: "article", publishedTime: v.published, modifiedTime: v.updated, authors: [SITE.url], section: v.category } };
 }
 
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
@@ -45,7 +45,10 @@ export default async function ArticlePageView({ params }: { params: Promise<{ sl
         author: { "@id": PERSON_ID },
         publisher: { "@id": PERSON_ID },
         mainEntityOfPage: url,
-        image: `${SITE.url}/photos/about-hero.jpg`,
+        image: `${url}/opengraph-image`,
+        articleSection: v.category,
+        inLanguage: "en-US",
+        isBasedOn: v.sourceUrls,
       },
       {
         "@type": "FAQPage",

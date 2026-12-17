@@ -59,3 +59,19 @@ body {
     scroll-behavior: auto;
   }
 }
+
+/* ===== Motion (components/Motion.tsx): CSS only, no animation library on most pages ===== */
+@keyframes hl-up { from { transform: translateY(60%); } to { transform: none; } }
+.hl-line { animation: hl-up 0.9s cubic-bezier(0.16, 1, 0.3, 1) both; animation-delay: calc(0.05s + var(--hl-i, 0) * 0.12s); }
+@media (scripting: enabled) {
+  .rv { opacity: 0; transform: translateY(28px); transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+  .rv[data-in="true"] { opacity: 1; transform: none; }
+  .rv-group .rv-item { opacity: 0; transform: translateY(36px) scale(0.98); transition: opacity 0.6s ease, transform 0.7s cubic-bezier(0.22, 1.2, 0.36, 1); transition-delay: calc(var(--rv-i, 0) * 0.09s); }
+  .rv-group[data-in="true"] .rv-item { opacity: 1; transform: none; }
+}
+.magnetic { transition: transform 0.35s cubic-bezier(0.22, 1.2, 0.36, 1); }
+@media (prefers-reduced-motion: reduce) {
+  .hl-line { animation: none; }
+  .rv, .rv-group .rv-item { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .magnetic { transition: none; transform: none !important; }
+}

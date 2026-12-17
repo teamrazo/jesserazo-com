@@ -1,133 +1,103 @@
 "use client";
 
-import {
-  MotionConfig,
-  motion,
-  useMotionValue,
-  useReducedMotion,
-  useSpring,
-  type Variants,
-} from "motion/react";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, type ReactNode } from "react";
+import { Children, cloneElement, isValidElement, useEffect, useRef, type CSSProperties, type ReactElement, type ReactNode } from "react";
 import { track } from "@/lib/track";
 
-// Premium "snap" easing. Animations only use transform and opacity (GPU friendly).
+// Site-wide motion is plain CSS (app/globals.css, "Motion" block) plus one small observer, so
+// pages do not ship an animation library. Only ScrollStory (Home, My Story) loads motion/react.
+// Everything respects the visitor's reduce-motion setting.
+
+// Premium "snap" easing, shared with ScrollStory.
 export const EASE = [0.16, 1, 0.3, 1] as const;
 
-// Wraps the app: honours the visitor's "reduce motion" setting everywhere.
+// Kept for layout.tsx; motion/react's provider now lives inside ScrollStory.
 export function MotionProvider({ children }: { children: ReactNode }) {
-  return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
+  return <>{children}</>;
 }
 
-const fadeUp: Variants = {
-  hidden: { opacity: 0, y: 28 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: EASE } },
-};
+// Adds data-in="true" once the element scrolls into view. CSS does the animation.
+function useInView<T extends HTMLElement>(margin = "0px 0px -12% 0px") {
+  const ref = useRef<T>(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    if (typeof IntersectionObserver === "undefined") { el.dataset.in = "true"; return; }
+    const io = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) { el.dataset.in = "true"; io.disconnect(); }
+    }, { rootMargin: margin });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [margin]);
+  return ref;
+}
 
 // Section-level reveal as it enters the viewport.
 export function Reveal({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return (
-    <motion.div
-      className={className}
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: true, margin: "0px 0px -12% 0px" }}
-      variants={fadeUp}
-    >
-      {children}
-    </motion.div>
-  );
+  const ref = useInView<HTMLDivElement>();
+  return <div ref={ref} className={`rv ${className}`}>{children}</div>;
 }
 
-// Staggered group: children wrapped in <RevealItem> spring in one after another.
+// Staggered group: children wrapped in <RevealItem> rise in one after another.
 export function RevealGroup({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return (
-    <motion.div
-      className={className}
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-      variants={{ hidden: {}, show: { transition: { staggerChildren: 0.09 } } }}
-    >
-      {children}
-    </motion.div>
+  const ref = useInView<HTMLDivElement>("0px 0px -10% 0px");
+  let i = 0;
+  const kids = Children.map(children, (c) =>
+    isValidElement(c) ? cloneElement(c as ReactElement<{ index?: number }>, { index: i++ }) : c,
   );
+  return <div ref={ref} className={`rv-group ${className}`}>{kids}</div>;
 }
 
-export function RevealItem({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return (
-    <motion.div
-      className={className}
-      variants={{
-        hidden: { opacity: 0, y: 36, scale: 0.98 },
-        show: { opacity: 1, y: 0, scale: 1, transition: { type: "spring", stiffness: 300, damping: 30 } },
-      }}
-    >
-      {children}
-    </motion.div>
-  );
+export function RevealItem({ children, className = "", index = 0 }: { children: ReactNode; className?: string; index?: number }) {
+  return <div className={`rv-item ${className}`} style={{ "--rv-i": index } as CSSProperties}>{children}</div>;
 }
 
-// Hero headline: each line slides up. Text stays painted (opacity 1) so it never delays first paint.
+// Hero headline: each line slides up. Text stays painted so it never delays first paint.
 export function HeadlineLines({ lines, className = "" }: { lines: { text: string; accent?: boolean }[]; className?: string }) {
   return (
-    <motion.h1
-      className={className}
-      initial="hidden"
-      animate="show"
-      variants={{ hidden: {}, show: { transition: { staggerChildren: 0.12, delayChildren: 0.05 } } }}
-    >
-      {lines.map((l) => (
+    <h1 className={className}>
+      {lines.map((l, i) => (
         <span key={l.text} className="block overflow-hidden pb-[0.06em]">
-          <motion.span
-            className={`block ${l.accent ? "text-purple" : ""}`}
-            variants={{ hidden: { y: "60%" }, show: { y: 0, transition: { duration: 0.9, ease: EASE } } }}
-          >
+          <span className={`hl-line block ${l.accent ? "text-purple" : ""}`} style={{ "--hl-i": i } as CSSProperties}>
             {l.text}
-          </motion.span>
+          </span>
         </span>
       ))}
-    </motion.h1>
+    </h1>
   );
 }
 
 // Magnetic wrapper for the primary CTA. Desktop pointers only; inert on touch and reduced motion.
 export function Magnetic({ children, strength = 0.35, radius = 60 }: { children: ReactNode; strength?: number; radius?: number }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const reduce = useReducedMotion();
-  const x = useSpring(useMotionValue(0), { stiffness: 300, damping: 20, mass: 0.5 });
-  const y = useSpring(useMotionValue(0), { stiffness: 300, damping: 20, mass: 0.5 });
-
   useEffect(() => {
     const el = ref.current;
-    if (!el || reduce || !window.matchMedia("(pointer: fine)").matches) return;
+    if (!el || !window.matchMedia("(pointer: fine)").matches || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let raf = 0;
+    const set = (x: number, y: number) => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => { el.style.transform = `translate3d(${x}px, ${y}px, 0)`; });
+    };
     const onMove = (e: PointerEvent) => {
       const r = el.getBoundingClientRect();
-      const cx = r.left + r.width / 2;
-      const cy = r.top + r.height / 2;
-      const dx = e.clientX - cx;
-      const dy = e.clientY - cy;
+      const dx = e.clientX - (r.left + r.width / 2);
+      const dy = e.clientY - (r.top + r.height / 2);
       const near = Math.abs(dx) < r.width / 2 + radius && Math.abs(dy) < r.height / 2 + radius;
-      x.set(near ? dx * strength : 0);
-      y.set(near ? dy * strength : 0);
+      set(near ? dx * strength : 0, near ? dy * strength : 0);
     };
-    const reset = () => {
-      x.set(0);
-      y.set(0);
-    };
+    const reset = () => set(0, 0);
     window.addEventListener("pointermove", onMove, { passive: true });
     document.addEventListener("pointerleave", reset);
     return () => {
+      cancelAnimationFrame(raf);
       window.removeEventListener("pointermove", onMove);
       document.removeEventListener("pointerleave", reset);
     };
-  }, [reduce, radius, strength, x, y]);
-
+  }, [radius, strength]);
   return (
-    <motion.span ref={ref} style={{ x, y }} className="inline-block will-change-transform">
+    <span ref={ref} className="magnetic inline-block will-change-transform">
       {children}
-    </motion.span>
+    </span>
   );
 }
 
