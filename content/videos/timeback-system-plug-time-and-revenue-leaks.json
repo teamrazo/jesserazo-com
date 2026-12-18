@@ -1,0 +1,177 @@
+{
+  "slug": "timeback-system-plug-time-and-revenue-leaks",
+  "title": "The TimeBACK System: How to Plug Time and Revenue Leaks Step by Step",
+  "description": "How the TimeBACK System uses a Freedom Plan, a Company OS and universal models to find one time or revenue leak a week and fix it for good.",
+  "category": "AI Company OS",
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "video": { "type": "loom", "id": "0ce266a0c2fc4e2fb183b7316f974672", "thumb": "/videos/timeback-system-stop-the-leaks.jpg" },
+  "durationMinutes": 39,
+  "intro": [
+    "I worked hard for over 15 years so I could provide for my family. Then a conversation with one of my daughters showed me what I had missed. My family did not want more money. They wanted more time with me.",
+    "So I asked a different question. AI was getting powerful. How could I use it to get my time back? Over the next 18 to 24 months I built LEVER AI and the TimeBACK System to answer that question.",
+    "In this training I take down the backdrop and walk the whole system on the whiteboard. Clarity first, then the Company OS, then the universal models that run each part of the business, then the weekly loop that finds a leak and fixes it. Below is the full write-up, with AI playbook prompts you can use today."
+  ],
+  "takeaways": [
+    "You cannot manage what you do not measure. The system starts by measuring where your time actually goes.",
+    "Get clear before you build. Clarity, Alignment, Direction and Execution turn a 25-year vision into this week's actions.",
+    "Your Company OS holds your doctrine, policies, procedures and goals, so work moves forward without you as the bottleneck.",
+    "Universal models run each part of the business: marketing, sales, fulfillment, retention, finance and operations.",
+    "Fix one constraint a week. That is 52 chances a year to plug a time or revenue leak.",
+    "AI can scale chaos as fast as it scales clarity. Take yourself out of the middle of the system."
+  ],
+  "sections": [
+    {
+      "id": "why-i-built-it",
+      "heading": "Why I built the TimeBACK System",
+      "paragraphs": [
+        "Most owners I meet are working hard to provide. That is a good motive. But hard work without a system steals the very thing your family wants most from you, which is your time.",
+        "The TimeBACK System is one operating system you can plug your whole organization into. Its only job is to plug time and revenue leaks. It measures where your time goes, finds the biggest constraint on the owner, and solves for it. Then it does it again next week.",
+        "It works whether you plan to scale and sell in three to five years or you want a lifestyle business you can hand to your family. Either way the goal is the same: build margin and freedom instead of a business that takes your time."
+      ]
+    },
+    {
+      "id": "you-in-the-middle",
+      "heading": "The AI trap: you in the middle",
+      "paragraphs": [
+        "Most people still use AI the traditional way. They copy and paste prompts, or they use it for admin. That is a fine place to start. It is not a system.",
+        "When I started, I spent over 2,000 hours jumping between models. My biggest mistake was putting myself in the middle. Everything ran through me. Nothing ran on its own, and nothing reported back in a simple way I could act on.",
+        "Here is the hard truth: you can scale chaos with AI just as fast as you can scale clarity. So the order matters. Clarity first. Then the system. Then the tools."
+      ],
+      "bullets": [
+        "If every AI task starts with you, AI is costing you time, not saving it.",
+        "If AI is not tracking against your goals, it is busy, not useful.",
+        "If the data it gives you is hard to read, you will not act on it."
+      ]
+    },
+    {
+      "id": "clarity-alignment-direction-execution",
+      "heading": "Step one: Clarity, Alignment, Direction, Execution",
+      "paragraphs": [
+        "Every client starts here. It is a four-step process, and the first step is the one most owners skip.",
+        "Clarity means getting honest about where you are today, where you are going, and the gap between them. We capture your goals, your north star, your priorities and your vision in a written Freedom Plan. It starts with a 25-year vision and distills it down to the next year, the next 6 months, the next 180, 90, 60 and 30 days, and this week.",
+        "Most owners do not have a written business plan, or anywhere to check whether each part of the business is aligned with it. Clarity fixes that. Once you know what to do this week, clarity drives action."
+      ],
+      "bullets": [
+        "Clarity: your Freedom Plan, from the 25-year vision down to this week's actions for you and each team member.",
+        "Alignment: bring your people, software and AI tools in line with that plan, so you are not scattered and disconnected.",
+        "Direction: a written plan with AI playbooks for marketing, sales, fulfillment, operations, finance and client retention.",
+        "Execution: run the plan yourself, with your team, or with our help. The plan is yours either way."
+      ],
+      "prompt": {
+        "label": "Freedom Plan starter",
+        "text": "Act as my business planning partner. Ask me one question at a time until you have: my 25-year vision for faith, family, health, wealth and business; my goal for the next 12 months; and my top three priorities. Then distill it into a Freedom Plan with goals for the next 6 months, 180, 90, 60 and 30 days, and a short list of actions for this week. Keep each action to one sentence and name who owns it."
+      }
+    },
+    {
+      "id": "company-os",
+      "heading": "The Company OS at the center",
+      "paragraphs": [
+        "Once you have clarity and direction, we build your Company Operating System. It is the foundation of the TimeBACK System.",
+        "Your Company OS holds everything that defines how your business runs. It is a living document that keeps evolving. Because it is all written down, your team and your AI tools can move forward on their own instead of waiting on you."
+      ],
+      "bullets": [
+        "Doctrine, policies and procedures.",
+        "The models and systems your business runs on.",
+        "Brand guides, red lines and goal lines from your Freedom Plan.",
+        "Memory scaffolding: how AI works inside your business.",
+        "Standard operating procedures for every department head."
+      ]
+    },
+    {
+      "id": "universal-models",
+      "heading": "Universal models for every part of the business",
+      "paragraphs": [
+        "From the Company OS we build universal models. Each one is simple on purpose. Each one has a reward and penalty system built in. When a model gets a positive return, it helps you scale it. When it does not, it keeps you from putting good resources after bad.",
+        "Here are the models I walk through on the whiteboard. I go deeper on each one in the companion article, Universal Business Models."
+      ],
+      "bullets": [
+        "Marketing: attention, demonstration of expertise, monetization. Need more leads? Start here.",
+        "Sales: fit, gap and belief. Is this a dream client? Can you bridge the gap? Do they believe you can?",
+        "Fulfillment: promise, deliver, verify. If it is not verified, it did not happen.",
+        "Retention and ascension: reviews, referrals, repeat business and partners. Do clients stay past 90 days?",
+        "Finance: know your numbers. Cost to acquire a customer, gross margin and lifetime value.",
+        "Operations: find the biggest time or revenue constraint and fix one per week."
+      ],
+      "prompt": {
+        "label": "Find your weakest model",
+        "text": "Here is a short description of my business: [describe it]. Score each of these models from 1 to 10 for my business and explain each score in one sentence: Marketing (attention, expertise, monetization), Sales (fit, gap, belief), Fulfillment (promise, deliver, verify), Retention and ascension (reviews, referrals, repeat business), Finance (cost to acquire a customer, gross margin, lifetime value), Operations (one constraint fixed per week). Then name the single weakest stage and the one action I should take this week to improve it."
+      }
+    },
+    {
+      "id": "weekly-loop",
+      "heading": "The weekly loop: keep, drop or fix",
+      "paragraphs": [
+        "Most businesses do not fix a time or revenue constraint once a month, or even once a year. They build something, get a little revenue, stop doing what worked, and coast until it fades. Then they start over.",
+        "The TimeBACK System runs on one simple rule: find the biggest constraint and fix it this week. Delegate it, automate it or systematize it, so it no longer needs you. That is 52 chances a year to plug a leak.",
+        "The weekly optimization runs in the background. LEVER AI manages and monitors it and surfaces what it finds in each part of the business. You look at the result and decide to keep, drop or fix. Over time it becomes a self-improving loop."
+      ],
+      "prompt": {
+        "label": "This week's constraint",
+        "text": "Here is how I spent my time this week: [paste your calendar or time log]. Sort each block into proactive or reactive, and mark whether it moves my Freedom Plan forward. Then name the single biggest constraint on my time or revenue, and tell me whether to delegate it, automate it or systematize it this week. Give me the first three steps."
+      }
+    },
+    {
+      "id": "five-layers",
+      "heading": "How we deploy it: five layers",
+      "paragraphs": [
+        "When we deploy the TimeBACK System for a client, we build it in five layers. Each layer feeds the one above it.",
+        "If you already have software, we deploy into what you have. If you need the infrastructure, we use the AI Growth Engine: RazoRSharp-CRM for contacts and communication, WebAssetFX Smart Sites that move people through the client journey before a human steps in, and LEVER AI agents inside each part of the business."
+      ],
+      "bullets": [
+        "Visualization: a heads-up display of the numbers that matter, so you make better decisions.",
+        "Communication: how your systems, team, managers and vendors talk, with the right information surfaced in real time.",
+        "Operation: where decisions are made, frameworks and models are set up, and the Company OS is kept current.",
+        "Execution: where the work happens, by people and by AI.",
+        "Optimization: looks at the whole system from the bottom up for inefficiencies across every part of the business."
+      ]
+    },
+    {
+      "id": "models-systems-playbooks",
+      "heading": "Models, systems, frameworks and playbooks",
+      "paragraphs": [
+        "It helps to see how the pieces stack. Models are the big picture. Systems run inside every stage of each model. Frameworks train your team and your AI faster. Playbooks are your standard operating procedures with prompts built in, so anyone can run them with their favorite AI model.",
+        "One system. One flow. One outcome: freedom built into your life."
+      ]
+    },
+    {
+      "id": "next-step",
+      "heading": "See it from the inside",
+      "paragraphs": [
+        "You can judge the TimeBACK System from the outside. It is better to see it from the inside. Book a Founders Brief and we will check whether it is a good fit, map the gap from where you are to where you want to go, and show you how the system works firsthand.",
+        "If it is a fit, we will help you start your Freedom Plan and your Company OS. If you want to build it yourself, the plan is yours. Either way, protect your time. It is one of the most valuable assets you have."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Measure where your time goes for a week, from your phone and your calendar, and mark each block proactive or reactive.",
+    "optimize": "Pick the single biggest time or revenue constraint and delegate it, automate it or systematize it this week.",
+    "measure": "Track the hours and revenue each fix returns against your Freedom Plan, and keep, drop or fix each change.",
+    "refill": "Put the time you win back into faith, family, health and the work only you can do, then run the loop again next week."
+  },
+  "inlineOffer": "deploy-lever",
+  "faq": [
+    {
+      "q": "What is the TimeBACK System?",
+      "a": "An operating system for your business that measures where your time goes, finds the biggest time or revenue constraint, and fixes one each week. It runs on a Freedom Plan, a Company OS and universal models, managed and monitored by LEVER AI."
+    },
+    {
+      "q": "Do I need to be technical or use a specific AI tool?",
+      "a": "No. The plan and the playbooks work with your favorite AI model, such as ChatGPT, Claude or Gemini. If you need the software side, the AI Growth Engine provides the CRM, smart sites and agents."
+    },
+    {
+      "q": "Is it for owners who want to sell, or for lifestyle businesses?",
+      "a": "Both. If you want to scale and sell, it builds a business that runs without you. If you want a legacy lifestyle business, it builds margin and freedom you can pass to your family."
+    },
+    {
+      "q": "What is a Founders Brief?",
+      "a": "A short call to see if we are a good fit, map the gap between where you are and where you want to go, and show you the system from the inside."
+    },
+    {
+      "q": "Can I do this on my own?",
+      "a": "Yes. If you like to build it yourself, the Freedom Plan and the playbooks give you everything you need. If you want it faster and with better results, we can help you implement it."
+    }
+  ],
+  "sourceUrl": "",
+  "fromTranscript": true
+}

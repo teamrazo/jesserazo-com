@@ -1,0 +1,146 @@
+{
+  "slug": "universal-business-models",
+  "title": "Universal Business Models: One Simple Model for Every Part of Your Business",
+  "description": "Six simple models for marketing, sales, fulfillment, retention, finance and operations, and how to use them to find and fix one leak a week.",
+  "category": "Systems and Growth",
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "video": "timeback-system-plug-time-and-revenue-leaks",
+  "intro": [
+    "Most owners run each part of their business by feel. Marketing is whatever worked last month. Sales is whoever answers the phone. Fulfillment is a promise and a hope.",
+    "A universal model fixes that. It is a simple, repeatable way to run one part of the business, with a clear test for whether it is working. Because it is simple, your team can run it. Because it is written down, your AI tools can run it too.",
+    "These are the six models at the heart of the TimeBACK System. I walk through them on the whiteboard in the training video. This article goes one level deeper, with a prompt for each model you can use this week."
+  ],
+  "takeaways": [
+    "Each model is simple on purpose: two to three stages you can measure.",
+    "A reward and penalty system tells you when to scale a model and when to stop feeding it.",
+    "Fulfillment is where a business lives or dies. Reviews, referrals and repeat business are born there.",
+    "If you do not know your numbers, you do not know your business.",
+    "Fix one constraint per week, and you get 52 chances a year to plug a leak."
+  ],
+  "sections": [
+    {
+      "id": "why-universal",
+      "heading": "Why universal models work",
+      "paragraphs": [
+        "A model is the big picture of how one part of the business should work. Systems run inside each stage of the model. Frameworks train your team and AI to run those systems. Playbooks are the step-by-step procedures, with prompts built in.",
+        "Every model has a reward and penalty system. The reward side measures performance. When a model gets a positive return, you scale it across people, tools and business units. The penalty side protects you. When a model is not working, it stops you from putting good resources after bad.",
+        "All six models live in your Company OS and point at the same north star: your Freedom Plan."
+      ]
+    },
+    {
+      "id": "marketing",
+      "heading": "Marketing: attention, expertise, monetization",
+      "paragraphs": [
+        "If you need more leads, start here. The universal marketing model has three stages. First, how much attention do your products and services get? Second, how clearly do you demonstrate your expertise? Third, how do you turn that attention into revenue?",
+        "The third stage is where most owners leak money. Is it low cost and low friction to start working with you? Or is it hard? The easier you are to do business with, the more of your attention turns into clients."
+      ],
+      "prompt": {
+        "label": "Marketing model check",
+        "text": "Here is how my business gets attention today: [list channels]. Here is how I show expertise: [content, reviews, case studies]. Here is how a new client starts working with me: [describe the first step]. Score attention, expertise and monetization from 1 to 10, name the weakest stage, and give me one low-friction change I can make this week."
+      }
+    },
+    {
+      "id": "sales",
+      "heading": "Sales: fit, gap and belief",
+      "paragraphs": [
+        "The universal sales model has three ingredients. Fit, gap and belief.",
+        "Fit comes first. Is this your dream client, or are you trying to close everyone? I used to take everybody. I was not clear on who I served. When I got clear, the people I attracted changed. If they are not a fit, stop trying to sell them.",
+        "Then measure the gap. Where are they today, and where do they want to go? If you can say their challenge clearly and show a clear path across it, you bridge the gap in the conversation first and then with your product.",
+        "Then work on belief. Use proof: reviews, case studies and client results. When fit is right and the gap is clear, belief is what closes the deal."
+      ],
+      "prompt": {
+        "label": "Fit, gap and belief script",
+        "text": "My ideal client is: [describe]. My offer solves: [problem]. Write me five questions that test fit, five questions that uncover the gap between where they are and where they want to go, and a short list of the proof I should show to build belief. Keep every question plain and conversational."
+      }
+    },
+    {
+      "id": "fulfillment",
+      "heading": "Fulfillment: promise, deliver, verify",
+      "paragraphs": [
+        "Marketing and sales win the client. Fulfillment decides whether your business lives or dies. You made a promise, and now you have to keep it.",
+        "The model has three stages. Promise: set clear expectations. Deliver: run a sound process in the shortest time you can. If delivery takes a while, add touch points along the way so the client feels good about the decision. Verify: confirm the result. If it is not verified, it did not happen.",
+        "If fulfillment is weak, you sell new clients and lose them, over and over. You are only as good as your last sales month. Strong fulfillment feeds everything else: reviews, referrals, repeat business and partners."
+      ],
+      "bullets": [
+        "Write the promise in one sentence and share it with every client.",
+        "Map each step of delivery and how long it takes.",
+        "Add a verify step at the end: a check-in, a result and a request for a review."
+      ]
+    },
+    {
+      "id": "retention-ascension",
+      "heading": "Retention and ascension",
+      "paragraphs": [
+        "Most owners spend most of their effort winning new clients and earning their trust. That trust is the hardest gap to cross. Once you have it, protect it.",
+        "Referred clients usually buy more and stay longer. So measure what happens after the sale. How many reviews do you get? How many referrals? How many clients come back? Do they stay more than 90 days? Do they become partners and raving fans?",
+        "All of this is decided in fulfillment. Retention is the reward for keeping your promise."
+      ],
+      "prompt": {
+        "label": "Retention review",
+        "text": "Here are my last 20 clients with start dates, whether they bought again, and whether they left a review or sent a referral: [paste list]. Tell me my 90-day retention rate, my review rate and my referral rate. Then suggest one change to my delivery process that would raise each one."
+      }
+    },
+    {
+      "id": "finance",
+      "heading": "Finance: know your numbers",
+      "paragraphs": [
+        "If you do not know your numbers, you do not know your business. The finance model keeps the important ones in front of you every week, tied to your Company OS and aligned with your Freedom Plan."
+      ],
+      "bullets": [
+        "Cost to acquire a customer: what you spend to win one new client.",
+        "Gross margin: what you keep after the direct cost of delivery.",
+        "Lifetime value: what an average client is worth over the whole relationship.",
+        "Cash flow: what comes in and goes out each week."
+      ]
+    },
+    {
+      "id": "operations",
+      "heading": "Operations: one constraint per week",
+      "paragraphs": [
+        "The operations model ties the other five together. Each week, find the biggest time or revenue constraint in the business. Then delegate it, automate it or systematize it, so it no longer needs you.",
+        "Most businesses never do this. They build something, get lucky, stop doing what worked, and coast until it fades. Fixing one constraint a week gives you 52 chances a year to make the business healthier.",
+        "In the TimeBACK System this loop runs in the background. LEVER AI manages and monitors it, surfaces what it finds, and you decide to keep, drop or fix."
+      ],
+      "prompt": {
+        "label": "Weekly constraint finder",
+        "text": "Here is what took my time this week and what slowed revenue: [paste notes]. Name the single biggest constraint. Tell me whether to delegate it, automate it or systematize it, who or what should own it, and the first three steps to finish this week."
+      }
+    },
+    {
+      "id": "start-here",
+      "heading": "Where to start",
+      "paragraphs": [
+        "Do not try to install all six at once. Score each model, pick the weakest one, and fix one thing in it this week. Then do it again next week.",
+        "If you want to see how the models fit into the whole system, watch the TimeBACK System training. If you want help building them into your business, book a Founders Brief."
+      ]
+    }
+  ],
+  "timeback": {
+    "audit": "Score each of the six models from 1 to 10 and note where time or revenue leaks today.",
+    "optimize": "Pick the weakest stage and delegate it, automate it or systematize it this week.",
+    "measure": "Track the number that model is meant to move, such as leads, close rate, reviews or margin.",
+    "refill": "Put the time you win back into the work only you can do, then pick next week's constraint."
+  },
+  "inlineOffer": "deploy-lever",
+  "faq": [
+    {
+      "q": "What is a universal business model?",
+      "a": "A simple, repeatable way to run one part of your business, with two or three stages you can measure and a clear test for whether it is working."
+    },
+    {
+      "q": "Which model should I start with?",
+      "a": "The weakest one. Score all six, pick the lowest, and fix one thing in it this week. If you need more leads, start with marketing."
+    },
+    {
+      "q": "Do these models work with AI?",
+      "a": "Yes. Each model is written into your Company OS with playbooks and prompts, so your team and your favorite AI model can run them the same way every time."
+    },
+    {
+      "q": "How do the models connect to the TimeBACK System?",
+      "a": "They are the engine inside it. The TimeBACK System measures where time and revenue leak, and the models show where to fix it, one constraint per week."
+    }
+  ],
+  "sourceUrls": [],
+  "sourceUrl": ""
+}

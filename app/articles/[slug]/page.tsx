@@ -8,6 +8,8 @@ import { PERSON_ID, jsonLd, pageMeta } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import { readingMinutes } from "@/lib/videos";
 import { allArticles, getArticle, relatedArticles } from "@/lib/articles";
+import { getVideo } from "@/lib/videos";
+import VideoThumb from "@/components/video/VideoThumb";
 
 export const dynamicParams = false;
 
@@ -29,6 +31,7 @@ export default async function ArticlePageView({ params }: { params: Promise<{ sl
   const { slug } = await params;
   const v = getArticle(slug);
   if (!v) notFound();
+  const watch = v.video ? getVideo(v.video) : undefined;
   const url = `${SITE.url}/articles/${v.slug}`;
   const more = relatedArticles(v);
   const mid = Math.ceil(v.sections.length / 2);
@@ -98,6 +101,17 @@ export default async function ArticlePageView({ params }: { params: Promise<{ sl
               ))}
             </ul>
           </section>
+
+          {watch && (
+            <Link href={`/videos/${watch.slug}`} className="group mt-10 grid items-center gap-5 rounded-2xl border border-charcoal/10 bg-white p-4 hover:border-purple sm:grid-cols-[14rem_1fr]" data-track="article_watch_video">
+              <VideoThumb video={watch.video} />
+              <span>
+                <span className="block text-[11px] font-semibold uppercase tracking-[0.2em] text-purple">Watch the training</span>
+                <span className="mt-1 block text-lg font-semibold leading-snug text-charcoal group-hover:text-purple">{watch.title}</span>
+                {watch.durationMinutes && <span className="mt-1 block text-sm text-muted">{watch.durationMinutes} minute video</span>}
+              </span>
+            </Link>
+          )}
 
           {/* Contents */}
           <nav aria-label="On this page" className="mt-10 border-l-2 border-charcoal/10 pl-5">
