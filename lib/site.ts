@@ -6,7 +6,7 @@ export const SITE = {
   url: "https://www.jesserazo.com",
   title: "Jesse Razo | Faith First. Freedom by Design.",
   description:
-    "Jesse Razo helps faith-driven founders move from Operator to Engineer. A better way to build a lifestyle business: universal models, systems and a Freedom Plan that give owners 10+ hours a week back.",
+    "Jesse Razo helps founders move from Operator to Engineer: universal models, systems and a Freedom Plan that give owners 10+ hours a week back.",
   company: "Legacy Media LLC",
   tagline: "One System. One Flow. One Outcome. FREEDOM.",
 };

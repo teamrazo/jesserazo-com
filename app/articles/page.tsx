@@ -7,7 +7,7 @@ import { SITE } from "@/lib/site";
 import { allArticles, articleCategories } from "@/lib/articles";
 
 export const metadata: Metadata = pageMeta({
-  title: "Articles",
+  title: "Articles: Local Marketing, Websites and Systems",
   description:
     "Articles from Jesse Razo on local marketing, websites, content and running your business on systems. Each one comes with AI playbook prompts and a TimeBACK System plan.",
   path: "/articles",
@@ -19,12 +19,18 @@ export default function ArticleLibrary() {
   const videos = allArticles();
   const cats = articleCategories();
   const ld = {
+    "@graph": [{
     "@type": "CollectionPage",
     "@id": `${SITE.url}/articles#page`,
     name: "Articles",
     url: `${SITE.url}/articles`,
     author: { "@id": PERSON_ID },
     hasPart: videos.map((v) => ({ "@type": "Article", headline: v.title, url: `${SITE.url}/articles/${v.slug}` })),
+  },
+  { "@type": "BreadcrumbList", itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
+    { "@type": "ListItem", position: 2, name: "Articles", item: `${SITE.url}/articles` },
+  ] }],
   };
   return (
     <>

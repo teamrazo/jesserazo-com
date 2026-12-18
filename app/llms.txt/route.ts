@@ -1,4 +1,4 @@
-import { LINKS, PATHS, PILLARS, SITE, TIMEBACK, VALUES } from "@/lib/site";
+import { LINKS, PATHS, PILLARS, SITE, STATS, TIMEBACK, VALUES } from "@/lib/site";
 import { allVideos } from "@/lib/videos";
 import { allArticles } from "@/lib/articles";
 
@@ -31,6 +31,9 @@ ${TIMEBACK.map((t, i) => `${i + 1}. ${t.step}: ${t.body}`).join("\n")}
 - [Work with Jesse](${SITE.url}/work-with-jesse): apply, talk through goals on a call, then get a 30, 60 and 90 day FREEDOM Plan.
 ${PATHS.map((p) => `- ${p.name}: ${p.body} ${p.href.startsWith("http") ? p.href : SITE.url + p.href}`).join("\n")}
 
+## Proof
+${STATS.map((s) => `- ${s.value} ${s.label.toLowerCase()}`).join("\n")}
+
 ## Values
 ${VALUES.map((v) => `- ${v.name}: ${v.body}`).join("\n")}
 
@@ -42,6 +45,8 @@ ${VALUES.map((v) => `- ${v.name}: ${v.body}`).join("\n")}
 - [Video Training](${SITE.url}/videos): free trainings with write-ups, AI playbook prompts and TimeBACK System plans.
 - [Articles](${SITE.url}/articles): guides on local marketing, websites, content and systems.
 - [Client Reviews](${SITE.url}/reviews): testimonials and Google reviews.
+- [Full library text](${SITE.url}/llms-full.txt): every article and video write-up in plain text.
+- [RSS feed](${SITE.url}/feed.xml)
 
 ## Video trainings
 ${allVideos().map((v) => `- [${v.title}](${SITE.url}/videos/${v.slug}): ${v.description}`).join("\n")}
