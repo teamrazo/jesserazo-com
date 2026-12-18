@@ -100,7 +100,7 @@ export function PhotoSlot({
   if (src) {
     return (
       <div className={`${className.includes("absolute") ? "" : "relative "}overflow-hidden ${className}`}>
-        <Image src={src} alt={label} fill priority={priority} sizes={sizes} className={`${fit === "contain" ? "object-contain" : "object-cover"} ${{ center: "object-center", bottom: "object-bottom", "right-bottom": "object-right-bottom" }[position]} ${fit === "contain" ? "" : "transition-transform duration-[1200ms] ease-out hover:scale-[1.04]"}`} />
+        <Image src={src} alt={label} fill {...(priority ? { loading: "eager" as const, fetchPriority: "high" as const } : {})} sizes={sizes} className={`${fit === "contain" ? "object-contain" : "object-cover"} ${{ center: "object-center", bottom: "object-bottom", "right-bottom": "object-right-bottom" }[position]} ${fit === "contain" ? "" : "transition-transform duration-[1200ms] ease-out hover:scale-[1.04]"}`} />
       </div>
     );
   }
