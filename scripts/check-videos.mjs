@@ -46,7 +46,7 @@ for (const f of files) {
   need(v.timeback && ["audit", "optimize", "measure", "refill"].every((k) => typeof v.timeback[k] === "string" && v.timeback[k].length > 20), "timeback needs audit, optimize, measure and refill");
   need(OFFERS.has(v.inlineOffer), "unknown inlineOffer");
   need(Array.isArray(v.faq) && v.faq.length >= 3 && v.faq.every((q) => q.q && q.a), "3+ FAQ entries with answers");
-  need(/^https:\/\/www\.razorsharpnetworks\.com\//.test(v.sourceUrl || ""), "sourceUrl must be the old razorsharpnetworks.com post");
+  need(v.sourceUrl === "" || /^https:\/\/www\.razorsharpnetworks\.com\//.test(v.sourceUrl || ""), "sourceUrl must be the old razorsharpnetworks.com post, or \"\" for new content");
   const text = JSON.stringify(v);
   for (const [re, name] of RULES) if (re.test(text)) errors.push(`${where}: copy rule broken (${name}): ${text.match(re)[0]}`);
 }

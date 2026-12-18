@@ -8,6 +8,8 @@ import type { VideoPage } from "./videos";
 export type ArticlePage = Omit<VideoPage, "video" | "durationMinutes" | "fromTranscript"> & {
   /** Every old post that now redirects here (some articles merge two posts). */
   sourceUrls: string[];
+  /** Slug of a video page this article goes with, shown as a "Watch the training" card. */
+  video?: string;
 };
 
 const DIR = join(process.cwd(), "content", "articles");

@@ -9,6 +9,7 @@ import { PERSON_ID, jsonLd, pageMeta } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import { allVideos, getVideo, readingMinutes, related, thumbnail } from "@/lib/videos";
 import VideoThumb from "@/components/video/VideoThumb";
+import { allArticles } from "@/lib/articles";
 
 export const dynamicParams = false;
 
@@ -34,6 +35,7 @@ export default async function VideoArticle({ params }: { params: Promise<{ slug:
   const { slug } = await params;
   const v = getVideo(slug);
   if (!v) notFound();
+  const companion = allArticles().find((a) => a.video === v.slug);
   const url = `${SITE.url}/videos/${v.slug}`;
   const thumb = thumbnail(v.video);
   const more = related(v);
@@ -116,6 +118,14 @@ export default async function VideoArticle({ params }: { params: Promise<{ slug:
               ))}
             </ul>
           </section>
+
+          {companion && (
+            <Link href={`/articles/${companion.slug}`} className="group mt-10 block rounded-2xl border border-charcoal/10 bg-white p-6 hover:border-purple" data-track="video_companion_article">
+              <span className="block text-[11px] font-semibold uppercase tracking-[0.2em] text-purple">Read the companion article</span>
+              <span className="mt-1 block text-lg font-semibold leading-snug text-charcoal group-hover:text-purple">{companion.title}</span>
+              <span className="mt-1 block text-sm text-muted">{companion.description}</span>
+            </Link>
+          )}
 
           {/* Contents */}
           <nav aria-label="On this page" className="mt-10 border-l-2 border-charcoal/10 pl-5">

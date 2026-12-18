@@ -1,6 +1,6 @@
 "use client";
 
-// Click-to-play video. Shows a thumbnail (YouTube) or a plain frame (Loom) and
+// Click-to-play video. Shows a thumbnail (YouTube, or a Loom poster when set) and
 // loads the player only after Play, so pages stay fast and nothing is sent to
 // YouTube or Loom until the visitor chooses to watch.
 import { useState } from "react";
@@ -13,7 +13,7 @@ export default function VideoEmbed({ video, title }: { video: VideoSource; title
     video.type === "youtube"
       ? `https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&rel=0&modestbranding=1`
       : `https://www.loom.com/embed/${video.id}?autoplay=1&hide_owner=true&hide_share=true&hideEmbedTopBar=true`;
-  const thumb = video.type === "youtube" ? `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg` : null;
+  const thumb = video.type === "youtube" ? `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg` : video.thumb ?? null;
 
   return (
     <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-charcoal shadow-xl">
@@ -37,7 +37,7 @@ export default function VideoEmbed({ video, title }: { video: VideoSource; title
         >
           {thumb ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={thumb} alt="" width={480} height={360} fetchPriority="high" className="absolute inset-0 h-full w-full object-cover opacity-80 transition-opacity group-hover:opacity-100" />
+            <img src={thumb} alt="" width={video.type === "youtube" ? 480 : 1280} height={video.type === "youtube" ? 360 : 645} fetchPriority="high" className={`absolute inset-0 h-full w-full ${video.type === "youtube" ? "object-cover" : "bg-black object-contain"} opacity-80 transition-opacity group-hover:opacity-100`} />
           ) : (
             <span className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_45%,rgba(168,58,196,.35),#0a0a0f_70%)]" aria-hidden="true" />
           )}

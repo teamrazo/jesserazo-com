@@ -3,10 +3,11 @@
 // razorsharpnetworks.com), adapted to the TimeBACK System and the Company OS.
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
+import { SITE } from "./site";
 
 export type VideoSource =
   | { type: "youtube"; id: string }
-  | { type: "loom"; id: string };
+  | { type: "loom"; id: string; /** Poster image in /public, e.g. /videos/x.jpg */ thumb?: string };
 
 export type VideoSection = {
   id: string;
@@ -83,7 +84,8 @@ export function related(page: VideoPage, n = 3): VideoPage[] {
 }
 
 export function thumbnail(v: VideoSource): string | null {
-  return v.type === "youtube" ? `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` : null;
+  if (v.type === "youtube") return `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
+  return v.thumb ? `${SITE.url}${v.thumb}` : null;
 }
 
 export function readingMinutes(p: Pick<VideoPage, "intro" | "takeaways" | "sections" | "timeback" | "faq">): number {
