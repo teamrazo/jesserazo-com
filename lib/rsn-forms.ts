@@ -187,3 +187,68 @@ export function leadText(title: string, rows: [string, string | null | undefined
   for (const [label, value] of rows) if (value) lines.push(`- *${label}:* ${String(value).slice(0, 1500)}`);
   return lines.join("\n");
 }
+
+// ---------- Owner alerts (same standard as the free audit and WebAssetFX sites) ----------
+// Every form submission reaches Jesse right away, three ways, in parallel:
+//   1. A text to his own HighLevel contact (GHL_ALERT_CONTACT_ID).
+//   2. An email to that same contact with every answer and a link to the lead in HighLevel.
+//   3. A follow-up task on the lead's contact in HighLevel, due soon (GHL_ALERT_USER_ID assigns it).
+// Slack stays the durable fallback. None of these ever throw.
+const ALERT_CONTACT = () => env("GHL_ALERT_CONTACT_ID") || "5s5PtRxe6fr9KS3Ooiqk";
+const CRM_APP = "https://app.razorsharpnetworks.com";
+
+export function contactLink(c: Cfg, contactId: string) {
+  return `${CRM_APP}/v2/location/${c.locationId}/contacts/detail/${contactId}`;
+}
+
+async function post(c: Cfg, path: string, body: object, event: string, version?: string) {
+  try {
+    const r = await fetch(`${GHL}${path}`, {
+      method: "POST",
+      headers: { ...headers(c), ...(version ? { Version: version } : {}) },
+      signal: timeout(6000),
+      body: JSON.stringify(body),
+    });
+    if (!r.ok) console.warn(JSON.stringify({ event: `${event}_failed`, status: r.status, detail: (await r.text().catch(() => "")).slice(0, 200) }));
+    return r.ok;
+  } catch {
+    console.warn(JSON.stringify({ event: `${event}_error` }));
+    return false;
+  }
+}
+
+const esc = (s: string) => s.replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]!);
+
+export type LeadAlert = {
+  title: string;
+  name: string;
+  rows: [string, string | null | undefined][];
+  contactId: string | null;
+  /** Hours until the follow-up task is due. */
+  dueHours: number;
+};
+
+export async function alertOwner(c: Cfg | null, a: LeadAlert) {
+  if (!c) return { sms: false, email: false, task: false };
+  const rows = a.rows.filter(([, v]) => v) as [string, string][];
+  const link = a.contactId ? contactLink(c, a.contactId) : "";
+  const owner = ALERT_CONTACT();
+
+  const sms = [a.title, ...rows.slice(0, 6).map(([k, v]) => `${k}: ${v.length > 140 ? v.slice(0, 137) + "..." : v}`), link].filter(Boolean).join("\n").slice(0, 600);
+  const html =
+    `<p><strong>${esc(a.title)}</strong></p>` +
+    `<table cellpadding="4" style="border-collapse:collapse">${rows.map(([k, v]) => `<tr><td style="vertical-align:top;color:#666">${esc(k)}</td><td>${esc(v).replace(/\n/g, "<br>")}</td></tr>`).join("")}</table>` +
+    (link ? `<p><a href="${link}">Open ${esc(a.name)} in HighLevel</a></p>` : "<p>Not saved in HighLevel. Check Slack for the full lead.</p>");
+  const due = new Date(Date.now() + a.dueHours * 3600_000).toISOString();
+  const assignedTo = env("GHL_ALERT_USER_ID");
+
+  const [smsOk, emailOk, taskOk] = await Promise.all([
+    post(c, "/conversations/messages", { type: "SMS", contactId: owner, message: sms }, "owner_sms", "2021-04-15"),
+    post(c, "/conversations/messages", { type: "Email", contactId: owner, subject: `New lead: ${a.title}`, html, emailFrom: "jrazo@razorsharpnetworks.com", emailFromName: "jesserazo.com" }, "owner_email", "2021-04-15"),
+    a.contactId
+      ? post(c, `/contacts/${a.contactId}/tasks`, { title: `Follow up: ${a.name}, ${a.title}`, body: rows.map(([k, v]) => `${k}: ${v}`).join("\n").slice(0, 2000), dueDate: due, completed: false, ...(assignedTo ? { assignedTo } : {}) }, "lead_task")
+      : Promise.resolve(false),
+  ]);
+  console.log(JSON.stringify({ event: "owner_alert_sent", sms: smsOk, email: emailOk, task: taskOk }));
+  return { sms: smsOk, email: emailOk, task: taskOk };
+}

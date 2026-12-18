@@ -1,11 +1,12 @@
 import { SMS_CONSENT } from "@/lib/site";
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
 import { guardedJson } from "@/lib/guard";
-import { addNote, attributionNote, ghlConfig, leadText, parseAttribution, postSlack, sendEmail, slackConfigured, upsertSafely } from "@/lib/rsn-forms";
+import { addNote, alertOwner, attributionNote, ghlConfig, leadText, parseAttribution, postSlack, sendEmail, slackConfigured, upsertSafely } from "@/lib/rsn-forms";
 
 // POST /api/forms   body.form = "freedom" | "apply"
 //   freedom: FREEDOM Project signup. Same list, tags and confirmation email as the gitlever.ai pop-up.
 //   apply:   Work with Jesse application. Answers saved as a contact note and posted to Slack.
+// Every submission also texts and emails Jesse and adds a follow-up task in HighLevel (see alertOwner).
 // The visitor sees success only when HighLevel or Slack stored the lead.
 
 const SITE = "jesserazo.com";
@@ -93,15 +94,25 @@ export async function POST(req: Request) {
     console.warn(JSON.stringify({ event: "ghl_env_missing", form }));
   }
 
-  const slackOk = await postSlack(
-    leadText(title + (contactId ? "" : " (not saved in GHL)"), [
-      ["Name", `${firstName} ${lastName}`.trim()],
-      ["Email", email],
-      ["Phone", phone],
-      ...answers,
-      ["Source", `${attribution.last.source} / ${attribution.last.medium}${attribution.last.campaign ? " / " + attribution.last.campaign : ""}`],
-      ["GHL contact", contactId],
-    ]),
+  const rows: [string, string | null][] = [
+    ["Name", `${firstName} ${lastName}`.trim()],
+    ["Email", email],
+    ["Phone", phone],
+    ...answers,
+    ["Source", `${attribution.last.source} / ${attribution.last.medium}${attribution.last.campaign ? " / " + attribution.last.campaign : ""}`],
+    ["Page", pageUrl],
+  ];
+  const slackOk = await postSlack(leadText(title + (contactId ? "" : " (not saved in GHL)"), [...rows, ["GHL contact", contactId]]));
+
+  // Text, email and a follow-up task for Jesse, after the visitor gets their answer.
+  after(() =>
+    alertOwner(cfg, {
+      title,
+      name: `${firstName} ${lastName}`.trim(),
+      rows,
+      contactId,
+      dueHours: form === "apply" ? 1 : 24,
+    }),
   );
 
   if (!contactId && !slackOk) {
