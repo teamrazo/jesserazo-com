@@ -80,7 +80,7 @@ function OfferLink({ id, variant = "primary" }: { id: OfferId; variant?: "primar
 export function InlineOffer({ id }: { id: OfferId }) {
   const o = OFFERS[id];
   return (
-    <aside className="my-10 rounded-2xl bg-charcoal p-7 text-white md:p-8" aria-label={o.eyebrow}>
+    <aside className="glass-dark my-10 overflow-hidden rounded-2xl bg-charcoal p-7 text-white md:p-8" aria-label={o.eyebrow}>
       <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.25em] text-gold">{o.eyebrow}</p>
       <p className="font-display text-3xl uppercase leading-tight text-white">{o.title}</p>
       <p className="mt-3 max-w-xl text-white/75">{o.body}</p>
@@ -103,7 +103,7 @@ export function OfferGrid() {
       {ids.map((id, i) => {
         const o = OFFERS[id];
         return (
-          <div key={id} className="flex flex-col rounded-2xl border border-charcoal/10 bg-ivory p-6">
+          <div key={id} className="lift flex flex-col rounded-2xl border border-charcoal/10 bg-ivory p-6 hover:border-purple/40">
             <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-purple">{o.eyebrow}</p>
             <p className="text-xl font-bold text-charcoal">{o.title}</p>
             <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{o.body}</p>

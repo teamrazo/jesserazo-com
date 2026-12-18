@@ -26,7 +26,8 @@ export function Section({
     dark: "bg-charcoal text-white/75 [&_h1]:text-white [&_h2]:text-white [&_h3]:text-white",
   };
   return (
-    <section id={id} className={`py-20 md:py-28 ${tones[tone]} ${className}`}>
+    <section id={id} className={`py-20 md:py-28 ${tones[tone]} ${tone === "dark" ? "orbs-host relative overflow-hidden" : ""} ${className}`}>
+      {tone === "dark" && <div className="orbs" aria-hidden="true"><i /><i /><i /></div>}
       <Container>
         <Reveal>{children}</Reveal>
       </Container>
@@ -42,7 +43,7 @@ export function Eyebrow({ children, className = "" }: { children: ReactNode; cla
 
 export function Button({
   href,
-  children,
+  children: label,
   variant = "primary",
   track,
 }: {
@@ -55,12 +56,21 @@ export function Button({
   const base =
     "inline-flex items-center justify-center rounded-full px-7 py-3 text-sm font-semibold transition-colors";
   const styles = {
-    primary: "bg-purple text-white hover:bg-purple-deep",
-    ghost: "border border-charcoal/25 text-charcoal hover:border-purple hover:text-purple",
-    light: "border border-white/40 text-white hover:border-gold hover:text-gold",
+    primary: "btn-sig bg-purple text-white",
+    ghost: "btn-soft border border-charcoal/25 text-charcoal hover:border-purple hover:text-purple",
+    light: "btn-soft border border-white/40 text-white hover:border-gold hover:text-gold",
   };
   const cls = `${base} ${styles[variant]}`;
-  const dataTrack = track || variant === "primary" ? `cta_click:${track || String(children)}` : undefined;
+  const dataTrack = track || variant === "primary" ? `cta_click:${track || String(label)}` : undefined;
+  const children =
+    variant === "primary" ? (
+      <>
+        {label}
+        <span className="btn-arrow" aria-hidden="true"><span>&nbsp;&rarr;</span></span>
+      </>
+    ) : (
+      label
+    );
   const el = href.startsWith("http") ? (
     <a href={href} target="_blank" rel="noopener noreferrer" className={cls} data-track={dataTrack}>
       {children}
@@ -136,7 +146,8 @@ export function PageHero({
   children?: ReactNode;
 }) {
   return (
-    <section className="relative overflow-hidden bg-charcoal">
+    <section className="orbs-host relative overflow-hidden bg-charcoal">
+      <div className="orbs" aria-hidden="true"><i /><i /><i /></div>
       {photo && (
         <>
           <PhotoSlot label="Jesse Razo" photo={photo} priority sizes="(min-width: 768px) 50vw, 1px" dark className="absolute inset-y-0 right-0 hidden w-1/2 md:flex" />

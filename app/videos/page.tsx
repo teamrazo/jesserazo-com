@@ -60,7 +60,7 @@ export default function VideoLibrary() {
                 {videos.filter((v) => v.category === c).map((v) => {
                   return (
                     <li key={v.slug}>
-                      <Link href={`/videos/${v.slug}`} className="group block">
+                      <Link href={`/videos/${v.slug}`} className="lift group block rounded-xl">
                         <VideoThumb video={v.video} />
                         <span className="mt-4 block text-lg font-semibold leading-snug text-charcoal group-hover:text-purple">{v.title}</span>
                         <span className="mt-2 block text-sm leading-relaxed text-muted">{v.description}</span>

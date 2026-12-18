@@ -59,7 +59,7 @@ export default function ArticleLibrary() {
                 {videos.filter((v) => v.category === c).map((v) => {
                   return (
                     <li key={v.slug}>
-                      <Link href={`/articles/${v.slug}`} className="group block h-full rounded-2xl border border-charcoal/10 p-6 hover:border-purple">
+                      <Link href={`/articles/${v.slug}`} className="lift group block h-full rounded-2xl border border-charcoal/10 p-6 hover:border-purple">
                         <span className="block text-lg font-semibold leading-snug text-charcoal group-hover:text-purple">{v.title}</span>
                         <span className="mt-2 block text-sm leading-relaxed text-muted">{v.description}</span>
                       </Link>
