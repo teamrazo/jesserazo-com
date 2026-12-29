@@ -72,14 +72,16 @@ const timeout = (ms: number) => AbortSignal.timeout(ms);
 
 export async function upsertSafely(
   c: Cfg,
-  payload: Record<string, unknown> & { email: string },
+  payload: Record<string, unknown> & { email?: string; phone?: string },
   tags: string[],
   attribution: Attribution,
 ): Promise<{ contactId: string | null; existed: boolean }> {
   let contactId: string | null = null;
   let existed = false;
   try {
-    const f = await fetch(`${GHL}/contacts/search/duplicate?locationId=${encodeURIComponent(c.locationId)}&email=${encodeURIComponent(payload.email)}`, {
+    // Match on email when we have one, otherwise on phone (lead magnets accept either).
+    const key = payload.email ? `email=${encodeURIComponent(payload.email)}` : `number=${encodeURIComponent(String(payload.phone || ""))}`;
+    const f = await fetch(`${GHL}/contacts/search/duplicate?locationId=${encodeURIComponent(c.locationId)}&${key}`, {
       headers: headers(c),
       signal: timeout(6000),
     });

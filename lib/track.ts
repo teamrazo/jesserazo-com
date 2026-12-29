@@ -16,7 +16,9 @@ export type EngagementEvent =
   | "scroll_depth"
   | "video_play"
   | "prompt_copy"
-  | "offer_click";
+  | "offer_click"
+  | "playbook_unlock"
+  | "playbook_open";
 
 type Props = Record<string, string | number | boolean | null>;
 
