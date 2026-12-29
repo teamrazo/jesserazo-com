@@ -26,7 +26,8 @@ CAP = 320
 
 def clean(md: str) -> str:
     md = md.replace("\r", "")
-    md = re.sub(r"\\([*\-_.#\[\]()!>|`])", r"\1", md)         # Google's markdown escapes
+    md = re.sub(r"\\+([*\-_.#\[\]()!>|`~])", r"\1", md)       # Google's markdown escapes
+    md = re.sub(r"^You commented [A-Z]+, so here it is\.\s*$", "", md, flags=re.M)  # social-only opener
     md = re.sub(r"^\|\s*\|\s*$\n^\|\s*:?-+:?\s*\|\s*$\n", "", md, flags=re.M)  # empty table header
     md = re.sub(r"^\s+$", "", md, flags=re.M)
     md = re.sub(r"\n{3,}", "\n\n", md)

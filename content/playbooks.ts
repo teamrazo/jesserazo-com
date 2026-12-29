@@ -1,4 +1,4 @@
-// Approved RSN AI Playbooks: the 13 Jesse listed on Dec 29, 2026 (CLIENT SHARE in Drive).
+// Approved RSN AI Playbooks: Jesse's list of Dec 29, 2026 (CLIENT SHARE in Drive), plus DISTILL (added by Jesse Dec 29).
 // keyword: Instagram DM keyword, only where RSN - Keyword Map (Master) marks it LIVE.
 // Source of truth for the copy inside each playbook is its Google Doc.
 // docUrl is server-only: it is returned by /api/forms after the visitor's
@@ -37,7 +37,7 @@ export const GROUPS: { id: PlaybookGroup; title: string; body: string }[] = [
   {
     id: "leader",
     title: "Lead yourself first",
-    body: "The habit behind everything else: how you start the day.",
+    body: "The habits behind everything else: how you start the day and how you learn.",
   },
 ];
 
@@ -59,6 +59,7 @@ export const PLAYBOOKS: Playbook[] = [
     inside: MODEL_INSIDE,
     forWho: "Owners who spend on posts, email or ads and cannot tell what worked.",
     docId: "1r9fAxWpVlLVJwLMoOwdnU202iElShd0QTWGqNohp3ao",
+    keyword: "MARKETING",
   },
   {
     slug: "universal-sales-model",
@@ -69,6 +70,7 @@ export const PLAYBOOKS: Playbook[] = [
     inside: MODEL_INSIDE,
     forWho: "Owners who get leads and calls but too many maybes.",
     docId: "1Cd3FYoXCiIt8yqWHsiV9fENz-0rbKMW0v0Mdf6DItUc",
+    keyword: "BELIEF",
   },
   {
     slug: "universal-fulfillment-model",
@@ -79,6 +81,7 @@ export const PLAYBOOKS: Playbook[] = [
     inside: MODEL_INSIDE,
     forWho: "Owners whose work piles up after the sale.",
     docId: "1pnMZqRwGZUmNNTQKl5uTslWRmvYw4qqs1CKQbII_I4o",
+    keyword: "DELIVER",
   },
   {
     slug: "universal-retention-ascension-model",
@@ -89,6 +92,7 @@ export const PLAYBOOKS: Playbook[] = [
     inside: MODEL_INSIDE,
     forWho: "Owners who win a client, finish the job and start over.",
     docId: "1HvgeqRqHoD4_znP_QQmloyPlsLqP1Lj7l4m7JF0F7OI",
+    keyword: "RETAIN",
   },
   {
     slug: "universal-finance-cash-model",
@@ -99,6 +103,7 @@ export const PLAYBOOKS: Playbook[] = [
     inside: MODEL_INSIDE,
     forWho: "Owners who guess what a customer costs and which customers make money.",
     docId: "1W5rvVUBPm4vhLWgdnJi88eaSYCOmqGSsvUDHMj3JnyY",
+    keyword: "CASH",
   },
   {
     slug: "universal-operations-os-model",
@@ -109,6 +114,7 @@ export const PLAYBOOKS: Playbook[] = [
     inside: MODEL_INSIDE,
     forWho: "Owners who work all day while the business feels stuck.",
     docId: "1LdzqxihbqV7YDCoUR535jzS00lely-thsEiU0NvKsvM",
+    keyword: "CONSTRAINT",
   },
   {
     slug: "sell-by-messaging",
@@ -158,6 +164,7 @@ export const PLAYBOOKS: Playbook[] = [
     ],
     forWho: "Owners who hear \"maybe later\" and stop.",
     docId: "1M8m9iRJJBqovqAPd8_oJOnRRVL93L45Ov7LCq5CadOY",
+    keyword: "OBJECTION",
   },
   {
     slug: "influence-levers",
@@ -190,6 +197,7 @@ export const PLAYBOOKS: Playbook[] = [
     ],
     forWho: "Owners whose leads go cold before anyone reaches them.",
     docId: "13KrE2wy65m-oLn45OLNHE-bU2tFmVay7Laeo1QA8f1c",
+    keyword: "TEXT",
   },
   {
     slug: "sales-swarm",
@@ -221,6 +229,21 @@ export const PLAYBOOKS: Playbook[] = [
     forWho: "Faith-driven owners who want to start the day grounded.",
     docId: "1HCcqPGylOlN5bD_qau3LgVP6gRucTROdId_H--mDwFc",
     keyword: "SPIRIT",
+  },
+  {
+    slug: "distill",
+    title: "DISTILL",
+    group: "leader",
+    category: "Systems",
+    hook: "Turn what you learn into a system. Seven steps to stop consuming and start producing.",
+    inside: [
+      "Seven steps from a lesson to a working system",
+      "A copy-and-paste DISTILL AI prompt",
+      "A checklist and template",
+    ],
+    forWho: "Owners who take in a lot of training and change very little.",
+    docId: "1hocJAEJbP2qsIUYJC3phUUoi0LqyfgIwjPeiqLT3j2w",
+    keyword: "DISTILL",
   },
 ];
 

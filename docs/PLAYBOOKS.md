@@ -20,6 +20,6 @@ Each playbook page shows a preview and offers the complete playbook.
    This updates `content/playbook-previews.json`. Prompts (START ... END) never go into a preview.
 4. `npx next build`, then open a PR. The sitemap and llms.txt pick the new page up automatically.
 
-## Current set (13, Jesse's list on Dec 29, 2026)
+## Current set (14: Jesse's list on Dec 29, 2026, plus DISTILL)
 Universal Marketing, Sales, Fulfillment, Retention & Ascension, Finance & Cash, and Operations & OS Models;
-Objection CRAFT; Spirit First; Sell By Messaging; Questions That Close; Influence Levers; Text Messaging; Sales Swarm v2.
+Objection CRAFT; Spirit First; Sell By Messaging; Questions That Close; Influence Levers; Text Messaging; Sales Swarm v2; DISTILL.
