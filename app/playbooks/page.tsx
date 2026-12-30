@@ -8,7 +8,7 @@ import { GROUPS, PLAYBOOKS } from "@/content/playbooks";
 export const metadata: Metadata = pageMeta({
   title: "Free TimeBACK Playbooks",
   description:
-    "Free TimeBACK Playbooks from Jesse Razo. Each one is an SOP you can hand to a person and a prompt your AI can run, built on the TimeBACK System.",
+    "Free TimeBACK Playbooks from Jesse Razo. Each one shows you one simple fix, the gap it closes, and the steps to do it this week, built on the TimeBACK System.",
   path: "/playbooks",
 });
 
@@ -37,9 +37,9 @@ export default function PlaybookLibrary() {
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(ld)} />
       <PageHero
         eyebrow="Free TimeBACK Playbooks"
-        title="Systems you can"
-        accent="hand off today."
-        body="Each TimeBACK Playbook is two things: an SOP you can train a person on, and a prompt your AI can run. Pick one. Fix one thing this week."
+        title="Get your time back,"
+        accent="one fix a week."
+        body="Each free playbook shows you one simple fix, the gap it closes, and the steps to do it this week."
       />
       {GROUPS.map((g) => {
         const items = PLAYBOOKS.filter((p) => p.group === g.id);

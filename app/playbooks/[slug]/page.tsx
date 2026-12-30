@@ -94,7 +94,7 @@ export default async function PlaybookPage({ params }: { params: Promise<{ slug:
               <strong className="text-charcoal">Built for:</strong> {p.forWho}
             </p>
             <p className="mt-4 text-muted">
-              Every TimeBACK Playbook is an SOP you can hand to a person and a prompt your AI can run. It is part of the TimeBACK System Powered by LEVER AI, built to give owners 10+ hours a week back.
+              Every playbook is one simple fix you can hand to a person. It is part of the TimeBACK System Powered by LEVER AI.
             </p>
           </div>
           <div>
