@@ -54,7 +54,7 @@ async function domainResolves(domain) {
   return r !== false; // only a definite "does not exist" fails
 }
 
-export async function screenLead(body) {
+export async function screenLead(body, { honeypot = true } = {}) {
   if (!body || typeof body !== "object") return { ok: true };
   const emails = []; const phones = []; const texts = []; let honey = false;
   walk(body, (k, v) => {
@@ -65,7 +65,7 @@ export async function screenLead(body) {
     else if (PHONE_KEY.test(k)) phones.push(val);
     else if (!SKIP_TEXT_KEY.test(k) && val.length <= 5000) texts.push(val);
   });
-  if (honey) return { ok: false, silent: true, status: 200, reason: "honeypot" };
+  if (honey && honeypot) return { ok: false, silent: true, status: 200, reason: "honeypot" };
   if (texts.some(isFiller)) return { ok: false, silent: true, status: 200, reason: "filler_text" };
   for (const p of phones) if (!validPhone(p)) return { ok: false, status: 400, reason: "invalid_phone", error: "Please enter a valid phone number." };
   for (const e of emails) {
@@ -93,8 +93,8 @@ export async function botVerdict() {
 function mask(e) { const [u, d] = String(e || "").split("@"); return d ? `${u.slice(0, 2)}***@${d}` : ""; }
 
 // One call for route handlers: returns a Response to send back when the request is blocked, or null.
-export async function leadGate(body, { form = "form", bot = true } = {}) {
-  const verdict = await screenLead(body);
+export async function leadGate(body, { form = "form", bot = true, honeypot = true } = {}) {
+  const verdict = await screenLead(body, { honeypot });
   let botv = { isBot: false, mode: "off" };
   if (bot) botv = await botVerdict();
   const emailField = (() => { let x = ""; walk(body, (k, v) => { if (!x && typeof v === "string" && EMAIL_KEY.test(k)) x = v; }); return x; })();
