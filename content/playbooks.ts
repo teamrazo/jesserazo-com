@@ -32,7 +32,7 @@ export const GROUPS: { id: PlaybookGroup; title: string; body: string }[] = [
   {
     id: "growth",
     title: "Grow your reach",
-    body: "Build trust, reach more people safely and put AI agents to work.",
+    body: "Build trust, reach more people safely and keep every lead moving.",
   },
   {
     id: "leader",
@@ -201,10 +201,10 @@ export const PLAYBOOKS: Playbook[] = [
   },
   {
     slug: "sales-swarm",
-    title: "How to Build a Sales Swarm",
+    title: "Keep Sales Moving When You're Busy",
     group: "growth",
-    category: "AI Agents",
-    hook: "Build a small team of AI agents, each with one clear job, on one CRM hub, using the TimeBACK System.",
+    category: "Sales",
+    hook: "Stop being the whole sales team. Give every lead a reply and a follow-up, even on your busiest days.",
     inside: [
       "Why a sales swarm, and what it is not",
       "How the TimeBACK System fits: Audit, Optimize, Measure, Refill",
@@ -235,7 +235,7 @@ export const PLAYBOOKS: Playbook[] = [
     title: "DISTILL",
     group: "leader",
     category: "Systems",
-    hook: "Turn what you learn into a system. Seven steps to stop consuming and start producing.",
+    hook: "Turn what you learn into action. Seven steps to stop consuming and start producing.",
     inside: [
       "Seven steps from a lesson to a working system",
       "A copy-and-paste DISTILL AI prompt",
