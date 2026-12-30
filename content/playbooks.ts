@@ -1,4 +1,4 @@
-// Approved RSN TimeBACK Playbooks: Jesse's list of Dec 29, 2026 (CLIENT SHARE in Drive), plus DISTILL (added by Jesse Dec 29).
+// Approved RSN AI Playbooks: Jesse's list of Dec 29, 2026 (CLIENT SHARE in Drive), plus DISTILL (added by Jesse Dec 29).
 // keyword: Instagram DM keyword, only where RSN - Keyword Map (Master) marks it LIVE.
 // Source of truth for the copy inside each playbook is its Google Doc.
 // docUrl is server-only: it is returned by /api/forms after the visitor's
