@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = playbookBySlug(slug);
   if (!p) return {};
   return pageMeta({
-    title: `${p.title} TimeBACK Playbook (free)`,
+    title: `${p.title} AI Playbook (free)`,
     description: p.hook,
     path: `/playbooks/${p.slug}`,
   });
@@ -38,7 +38,7 @@ export default async function PlaybookPage({ params }: { params: Promise<{ slug:
       {
         "@type": "CreativeWork",
         "@id": `${url}#playbook`,
-        name: `${p.title} TimeBACK Playbook`,
+        name: `${p.title} AI Playbook`,
         description: p.hook,
         url,
         author: { "@id": PERSON_ID },
@@ -49,7 +49,7 @@ export default async function PlaybookPage({ params }: { params: Promise<{ slug:
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-          { "@type": "ListItem", position: 2, name: "TimeBACK Playbooks", item: `${SITE.url}/playbooks` },
+          { "@type": "ListItem", position: 2, name: "AI Playbooks", item: `${SITE.url}/playbooks` },
           { "@type": "ListItem", position: 3, name: p.title, item: url },
         ],
       },
@@ -58,7 +58,7 @@ export default async function PlaybookPage({ params }: { params: Promise<{ slug:
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(ld)} />
-      <PageHero eyebrow={`Free TimeBACK Playbook · ${p.category}`} title={p.title} body={p.hook} />
+      <PageHero eyebrow={`Free AI Playbook · ${p.category}`} title={p.title} body={p.hook} />
       {previewOf(p.slug) && (
         <section className="bg-white py-16 md:py-20" aria-labelledby="preview">
           <Container>

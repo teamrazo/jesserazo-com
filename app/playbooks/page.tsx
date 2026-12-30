@@ -6,9 +6,9 @@ import { SITE } from "@/lib/site";
 import { GROUPS, PLAYBOOKS } from "@/content/playbooks";
 
 export const metadata: Metadata = pageMeta({
-  title: "Free TimeBACK Playbooks",
+  title: "Free AI Playbooks",
   description:
-    "Free TimeBACK Playbooks from Jesse Razo. Each one shows you one simple fix, the gap it closes, and the steps to do it this week, built on the TimeBACK System.",
+    "Free AI Playbooks from Jesse Razo. Each one shows you one simple fix, the gap it closes, and the steps to do it this week, built on the TimeBACK System.",
   path: "/playbooks",
 });
 
@@ -18,16 +18,16 @@ export default function PlaybookLibrary() {
       {
         "@type": "CollectionPage",
         "@id": `${SITE.url}/playbooks#page`,
-        name: "Free TimeBACK Playbooks",
+        name: "Free AI Playbooks",
         url: `${SITE.url}/playbooks`,
         author: { "@id": PERSON_ID },
-        hasPart: PLAYBOOKS.map((p) => ({ "@type": "CreativeWork", name: `${p.title} TimeBACK Playbook`, url: `${SITE.url}/playbooks/${p.slug}` })),
+        hasPart: PLAYBOOKS.map((p) => ({ "@type": "CreativeWork", name: `${p.title} AI Playbook`, url: `${SITE.url}/playbooks/${p.slug}` })),
       },
       {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-          { "@type": "ListItem", position: 2, name: "TimeBACK Playbooks", item: `${SITE.url}/playbooks` },
+          { "@type": "ListItem", position: 2, name: "AI Playbooks", item: `${SITE.url}/playbooks` },
         ],
       },
     ],
@@ -36,7 +36,7 @@ export default function PlaybookLibrary() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(ld)} />
       <PageHero
-        eyebrow="Free TimeBACK Playbooks"
+        eyebrow="Free AI Playbooks"
         title="Get your time back,"
         accent="one fix a week."
         body="Each free playbook shows you one simple fix, the gap it closes, and the steps to do it this week."
