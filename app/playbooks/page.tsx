@@ -6,9 +6,9 @@ import { SITE } from "@/lib/site";
 import { GROUPS, PLAYBOOKS } from "@/content/playbooks";
 
 export const metadata: Metadata = pageMeta({
-  title: "Free AI Playbooks",
+  title: "Free TimeBACK Playbooks",
   description:
-    "Free AI Playbooks from Jesse Razo. Each one is an SOP you can hand to a person and a prompt your AI can run, built on the TimeBACK System.",
+    "Free TimeBACK Playbooks from Jesse Razo. Each one is an SOP you can hand to a person and a prompt your AI can run, built on the TimeBACK System.",
   path: "/playbooks",
 });
 
@@ -18,16 +18,16 @@ export default function PlaybookLibrary() {
       {
         "@type": "CollectionPage",
         "@id": `${SITE.url}/playbooks#page`,
-        name: "Free AI Playbooks",
+        name: "Free TimeBACK Playbooks",
         url: `${SITE.url}/playbooks`,
         author: { "@id": PERSON_ID },
-        hasPart: PLAYBOOKS.map((p) => ({ "@type": "CreativeWork", name: `${p.title} AI Playbook`, url: `${SITE.url}/playbooks/${p.slug}` })),
+        hasPart: PLAYBOOKS.map((p) => ({ "@type": "CreativeWork", name: `${p.title} TimeBACK Playbook`, url: `${SITE.url}/playbooks/${p.slug}` })),
       },
       {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-          { "@type": "ListItem", position: 2, name: "AI Playbooks", item: `${SITE.url}/playbooks` },
+          { "@type": "ListItem", position: 2, name: "TimeBACK Playbooks", item: `${SITE.url}/playbooks` },
         ],
       },
     ],
@@ -36,10 +36,10 @@ export default function PlaybookLibrary() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(ld)} />
       <PageHero
-        eyebrow="Free AI Playbooks"
+        eyebrow="Free TimeBACK Playbooks"
         title="Systems you can"
         accent="hand off today."
-        body="Each AI Playbook is two things: an SOP you can train a person on, and a prompt your AI can run. Pick one. Fix one thing this week."
+        body="Each TimeBACK Playbook is two things: an SOP you can train a person on, and a prompt your AI can run. Pick one. Fix one thing this week."
       />
       {GROUPS.map((g) => {
         const items = PLAYBOOKS.filter((p) => p.group === g.id);
