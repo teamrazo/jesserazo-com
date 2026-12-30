@@ -27,7 +27,7 @@ const NOT_FOR = [
 const STEPS = [
   { name: "Apply", body: "Tell us where you are and where you want to go. It takes about five minutes." },
   { name: "Call", body: "We talk through your goals and see if there is a fit. No pressure." },
-  { name: "FREEDOM Plan", body: "If it is a fit, we map your 30, 60 and 90 day path and get to work." },
+  { name: "FREEDOM Plan", body: "If it is a fit, we map your 30, 90, 180 and 365 day milestones and get to work." },
 ];
 
 const FAQ = [

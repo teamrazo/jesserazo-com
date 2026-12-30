@@ -1,7 +1,7 @@
 "use client";
 import { SMS_CONSENT } from "@/lib/site";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { readAttribution } from "./ClientBits";
 import { track } from "@/lib/track";
 
@@ -33,8 +33,8 @@ function rsnTouch(t: Touch) {
   };
 }
 
-async function post(form: "apply" | "freedom", el: HTMLFormElement) {
-  const data = Object.fromEntries(new FormData(el).entries());
+async function post(form: "apply" | "freedom" | "playbook", el: HTMLFormElement, extra: Record<string, string> = {}) {
+  const data = { ...Object.fromEntries(new FormData(el).entries()), ...extra };
   const a = readAttribution();
   const res = await fetch(FORMS_ENDPOINT, {
     method: "POST",
@@ -46,7 +46,9 @@ async function post(form: "apply" | "freedom", el: HTMLFormElement) {
       attribution: { site: "jesserazo.com", first: rsnTouch(a.first), last: rsnTouch(a.last) },
     }),
   });
-  if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || "Something went wrong. Please try again.");
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(json.error || "Something went wrong. Please try again.");
+  return json as { ok: boolean; url?: string };
 }
 
 const field =
@@ -201,5 +203,135 @@ export function NewsletterForm({ dark = false }: { dark?: boolean }) {
       </button>
       {status === "error" && <p className="w-full text-sm text-red-400" role="alert">{error}</p>}
     </form>
+  );
+}
+
+// AI Playbook lead magnet. First name plus a phone or an email. The playbook
+// link comes back from the server only after the lead is saved. Contact details
+// are remembered on this device so the next playbook is one click.
+const PB_KEY = "jr_playbook_contact";
+type PbContact = { firstName: string; email: string; phone: string };
+
+export function PlaybookForm({ slug, title, keyword }: { slug: string; title: string; keyword?: string }) {
+  const [status, setStatus] = useState<Status>("idle");
+  const [error, setError] = useState("");
+  const [url, setUrl] = useState("");
+  const [emailed, setEmailed] = useState(false);
+  const [hasPhone, setHasPhone] = useState(false);
+  const [saved, setSaved] = useState<PbContact | null>(null);
+
+  useEffect(() => {
+    try {
+      const v = JSON.parse(localStorage.getItem(PB_KEY) || "null");
+      if (v && v.firstName && (v.email || v.phone)) {
+        setSaved({ firstName: v.firstName, email: v.email || "", phone: v.phone || "" });
+        setHasPhone(!!v.phone);
+      }
+    } catch {
+      /* storage unavailable */
+    }
+  }, []);
+
+  async function onSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const el = e.currentTarget;
+    const fd = new FormData(el);
+    const contact: PbContact = {
+      firstName: String(fd.get("firstName") || "").trim(),
+      email: String(fd.get("email") || "").trim(),
+      phone: String(fd.get("phone") || "").trim(),
+    };
+    if (!contact.email && !contact.phone) {
+      setError("Enter a phone or an email.");
+      setStatus("error");
+      return;
+    }
+    setStatus("sending");
+    setError("");
+    try {
+      const out = await post("playbook", el, { playbook: slug });
+      if (!out.url) throw new Error("We could not open the playbook. Please try again.");
+      try {
+        localStorage.setItem(PB_KEY, JSON.stringify(contact));
+      } catch {
+        /* storage unavailable */
+      }
+      setEmailed(!!contact.email);
+      setUrl(out.url);
+      setStatus("done");
+      track("playbook_unlock", { playbook: slug });
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Please try again.");
+      setStatus("error");
+    }
+  }
+
+  if (status === "done" && url) {
+    return (
+      <div className="rounded-2xl border border-purple/20 bg-white p-6 md:p-8" role="status">
+        <h3 className="text-2xl">Your playbook is ready.</h3>
+        <p className="mt-3 text-muted">{emailed ? "We also emailed you the link, so it is there when you need it." : "Bookmark it so it is there when you need it."}</p>
+        <a
+          href={url}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => track("playbook_open", { playbook: slug })}
+          className="btn-sig mt-6 inline-flex items-center justify-center rounded-full bg-purple px-7 py-3 text-sm font-semibold text-white"
+        >
+          Open {title}
+        </a>
+      </div>
+    );
+  }
+
+  return (
+    <div className="grid gap-4">
+      <form onSubmit={onSubmit} className="grid gap-4 rounded-2xl border border-charcoal/10 bg-white p-6 md:p-8">
+        <div>
+          <label htmlFor="pb-first" className={label}>First name</label>
+          <input id="pb-first" name="firstName" required autoComplete="given-name" defaultValue={saved?.firstName} key={`f-${saved?.firstName || ""}`} className={field} />
+        </div>
+        <div>
+          <label htmlFor="pb-email" className={label}>Email</label>
+          <input id="pb-email" name="email" type="email" autoComplete="email" defaultValue={saved?.email} key={`e-${saved?.email || ""}`} className={field} />
+        </div>
+        <p className="-my-1 text-center text-xs font-semibold uppercase tracking-[0.2em] text-muted">or</p>
+        <div>
+          <label htmlFor="pb-phone" className={label}>Mobile phone</label>
+          <input
+            id="pb-phone"
+            name="phone"
+            type="tel"
+            autoComplete="tel"
+            defaultValue={saved?.phone}
+            key={`p-${saved?.phone || ""}`}
+            onChange={(ev) => setHasPhone(!!ev.target.value.trim())}
+            className={field}
+          />
+        </div>
+        {hasPhone && (
+          <label className="flex gap-3 text-xs leading-relaxed text-muted">
+            <input type="checkbox" name="smsConsent" value="yes" className="mt-0.5 h-4 w-4 shrink-0 accent-purple" />
+            <span>{SMS_CONSENT}</span>
+          </label>
+        )}
+        <input type="text" name="company_website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
+        <button
+          type="submit"
+          disabled={status === "sending"}
+          className="rounded-full bg-purple px-7 py-3 text-sm font-semibold text-white hover:bg-purple-deep disabled:opacity-60"
+        >
+          {status === "sending" ? "Sending..." : "Send me the playbook"}
+        </button>
+        <p className="text-xs text-muted">Free. Your first name and a phone or an email. We never sell your information.</p>
+        {status === "error" && <p className="text-sm text-red-600" role="alert">{error}</p>}
+      </form>
+      {keyword && (
+        <p className="rounded-2xl border border-charcoal/10 bg-sand px-6 py-4 text-sm text-charcoal">
+          On Instagram? DM <strong className="font-semibold text-purple">{keyword}</strong> to{" "}
+          <a href="https://www.instagram.com/getyour_timeback/" target="_blank" rel="noopener noreferrer" className="underline">@getyour_timeback</a> and we will send it to you.
+        </p>
+      )}
+    </div>
   );
 }

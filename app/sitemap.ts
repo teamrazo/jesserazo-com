@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/site";
 import { allVideos, thumbnail } from "@/lib/videos";
 import { allArticles } from "@/lib/articles";
+import { PLAYBOOKS } from "@/content/playbooks";
 
 const PAGES: { path: string; priority: number; image: string }[] = [
   { path: "", priority: 1, image: "hero-portrait.jpg" },
@@ -10,6 +11,7 @@ const PAGES: { path: string; priority: number; image: string }[] = [
   { path: "/legacy", priority: 0.7, image: "legacy-hero-portrait.jpg" },
   { path: "/videos", priority: 0.8, image: "hero-portrait.jpg" },
   { path: "/articles", priority: 0.7, image: "hero-portrait.jpg" },
+  { path: "/playbooks", priority: 0.8, image: "hero-portrait.jpg" },
   { path: "/reviews", priority: 0.7, image: "hero-portrait.jpg" },
 ];
 
@@ -38,5 +40,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "yearly",
     priority: 0.5,
   }));
-  return [...pages, ...videos, ...articles];
+  const playbooks: MetadataRoute.Sitemap = PLAYBOOKS.map((p) => ({
+    url: `${SITE.url}/playbooks/${p.slug}`,
+    lastModified,
+    changeFrequency: "monthly",
+    priority: 0.6,
+  }));
+  return [...pages, ...videos, ...articles, ...playbooks];
 }
