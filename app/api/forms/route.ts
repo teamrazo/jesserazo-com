@@ -1,6 +1,7 @@
 import { SMS_CONSENT } from "@/lib/site";
 import { NextResponse, after } from "next/server";
 import { guardedJson } from "@/lib/guard";
+import { leadGate } from "@/lib/lead-guard";
 import { playbookBySlug, playbookUrl } from "@/content/playbooks";
 import { addNote, alertOwner, attributionNote, ghlConfig, leadText, parseAttribution, postSlack, sendEmail, slackConfigured, upsertSafely } from "@/lib/rsn-forms";
 
@@ -35,6 +36,9 @@ export async function POST(req: Request) {
   const body = parsed;
 
   if (str(body.company_website, 200)) return NextResponse.json({ ok: true }); // honeypot
+  // Bot screen (Dec 30, 2026): BotID plus throwaway email, fake phone and filler-text checks.
+  const blocked = await leadGate(body, { form: str(body.form, 20) || "form" });
+  if (blocked) return blocked;
 
   const form = body.form === "apply" ? "apply" : body.form === "playbook" ? "playbook" : "freedom";
   const playbook = form === "playbook" ? playbookBySlug(str(body.playbook, 80)) : undefined;
