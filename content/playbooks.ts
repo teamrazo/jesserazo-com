@@ -1,4 +1,4 @@
-// Approved RSN AI Playbooks: Jesse's list of Dec 29, 2026 (CLIENT SHARE in Drive), plus DISTILL (added by Jesse Dec 29).
+// Approved RSN TimeBACK Playbooks: Jesse's list of Dec 29, 2026 (CLIENT SHARE in Drive), plus DISTILL (added by Jesse Dec 29).
 // keyword: Instagram DM keyword, only where RSN - Keyword Map (Master) marks it LIVE.
 // Source of truth for the copy inside each playbook is its Google Doc.
 // docUrl is server-only: it is returned by /api/forms after the visitor's
@@ -59,7 +59,7 @@ export const PLAYBOOKS: Playbook[] = [
     inside: MODEL_INSIDE,
     forWho: "Owners who spend on posts, email or ads and cannot tell what worked.",
     docId: "1r9fAxWpVlLVJwLMoOwdnU202iElShd0QTWGqNohp3ao",
-    keyword: "MARKETING",
+    keyword: "ATTENTION",
   },
   {
     slug: "universal-sales-model",
@@ -70,7 +70,7 @@ export const PLAYBOOKS: Playbook[] = [
     inside: MODEL_INSIDE,
     forWho: "Owners who get leads and calls but too many maybes.",
     docId: "1Cd3FYoXCiIt8yqWHsiV9fENz-0rbKMW0v0Mdf6DItUc",
-    keyword: "BELIEF",
+    keyword: "FITGAP",
   },
   {
     slug: "universal-fulfillment-model",

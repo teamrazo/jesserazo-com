@@ -1,4 +1,4 @@
-# AI Playbooks on jesserazo.com
+# TimeBACK Playbooks on jesserazo.com
 
 Process (Jesse, Dec 29, 2026): create and approve a playbook, then deploy it on the sites as a lead magnet.
 Each playbook page shows a preview and offers the complete playbook.

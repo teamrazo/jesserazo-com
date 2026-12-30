@@ -45,7 +45,7 @@ ${VALUES.map((v) => `- ${v.name}: ${v.body}`).join("\n")}
 - [Legacy](${SITE.url}/legacy): legacy vision and the Legacy Fund (10% of top-line revenue given forward).
 - [Video Training](${SITE.url}/videos): free trainings with write-ups, AI playbook prompts and TimeBACK System plans.
 - [Articles](${SITE.url}/articles): guides on local marketing, websites, content and systems.
-- [Free AI Playbooks](${SITE.url}/playbooks): SOPs you can hand to a person plus prompts your AI can run. Free with your email.
+- [Free TimeBACK Playbooks](${SITE.url}/playbooks): SOPs you can hand to a person plus prompts your AI can run. Free with your email.
 - [Client Reviews](${SITE.url}/reviews): testimonials and Google reviews.
 - [Full library text](${SITE.url}/llms-full.txt): every article and video write-up in plain text.
 - [RSS feed](${SITE.url}/feed.xml)
@@ -53,7 +53,7 @@ ${VALUES.map((v) => `- ${v.name}: ${v.body}`).join("\n")}
 ## Video trainings
 ${allVideos().map((v) => `- [${v.title}](${SITE.url}/videos/${v.slug}): ${v.description}`).join("\n")}
 
-## Free AI Playbooks
+## Free TimeBACK Playbooks
 ${PLAYBOOKS.map((p) => `- [${p.title}](${SITE.url}/playbooks/${p.slug}): ${p.hook}`).join("\n")}
 
 ## Articles
