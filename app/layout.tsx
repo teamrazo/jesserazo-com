@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import { Attribution, BackToTop } from "@/components/ClientBits";
 import { EngagementTracker, MotionProvider } from "@/components/Motion";
 import { Analytics } from "@vercel/analytics/next";
+import { GoogleTagManagerHead, GoogleTagManagerNoScript } from "@/components/GoogleTagManager";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { SITE } from "@/lib/site";
 import { jsonLd, pageMeta, personLd, websiteLd } from "@/lib/seo";
@@ -58,6 +59,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${anton.variable} ${inter.variable}`}>
       <body>
+        <GoogleTagManagerNoScript />
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2">
           Skip to content
         </a>
@@ -71,6 +73,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <EngagementTracker />
         <Analytics />
         <SpeedInsights />
+        <GoogleTagManagerHead />
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd({ "@graph": [personLd, websiteLd] })} />
       </body>
     </html>
