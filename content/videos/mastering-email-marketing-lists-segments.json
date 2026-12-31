@@ -61,7 +61,7 @@
       "id": "in-the-crm",
       "heading": "Set it up in your CRM",
       "paragraphs": [
-        "We built the original version in Keap. Most email platforms can do this, including Constant Contact, Mailchimp and HighLevel, which powers RazoRSharp-CRM. Tag contacts, segment them, and only send to people who opted in to that kind of message.",
+        "We built the original version in Keap. Most email platforms can do this, including Constant Contact, Mailchimp and RazoRSharp-CRM. Tag contacts, segment them, and only send to people who opted in to that kind of message.",
         "Respecting the inbox is what moved our open and response rates. People who chose to be there read what you send."
       ],
       "prompt": {
